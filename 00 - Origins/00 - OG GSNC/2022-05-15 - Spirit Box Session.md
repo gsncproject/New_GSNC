@@ -26,4 +26,4 @@ Mary
 Closer 
 Something 
 I‘ve got me 
-My name is [[Chris (pers)]]/Kris 
+My name is [[Chris (pers. Inv.)|Chris]]/Kris 
