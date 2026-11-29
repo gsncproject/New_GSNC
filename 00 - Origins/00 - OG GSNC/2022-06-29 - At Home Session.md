@@ -28,4 +28,15 @@ Pretent
 Time 
 Think 
 End / And 
-What if she's walking to 
+What if she's walking to hell? 
+I'm losing
+If you 
+Need this 
+It's all again 
+Against [[Lucy]]
+Thinking 
+We're losing our job 
+
+>Lucy 
+>Is she 
+>One of them
