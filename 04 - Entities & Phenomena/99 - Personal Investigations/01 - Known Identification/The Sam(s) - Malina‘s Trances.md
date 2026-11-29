@@ -25,21 +25,21 @@
 - Appears in Malina's basement / basement-related stuff
 ## Sam 2
 - Looks like [[Sam Golbach]] but with:
-  - Brown hair
-  - Brown eyes
+	- Brown hair
+	- Brown eyes
 - Apparently the only kind/good Sam
 - Is scared of the basement
 - Unlike Sam 1, 3 and 4, Sam 2 does not seem to be evil
 ## Sam 3
 - Looks like [[Sam Golbach]] but with:
-  - Brown hair
-  - Blue eyes
+	- Brown hair
+	- Blue eyes
 - One of the evil Sams
 - Appears in Malina's basement / basement-related stuff
 ## Sam 4
 - Looks like [[Sam Golbach]] but with:
 	- Blonde hair
-		- Brown eyes
+	- Brown eyes
 - One of the evil Sams
 - Appears in Malina's basement / basement-related stuff
 - Malina saw Sam 4 during one of her trances
