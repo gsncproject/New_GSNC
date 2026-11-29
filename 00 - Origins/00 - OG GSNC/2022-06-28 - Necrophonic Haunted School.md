@@ -31,3 +31,8 @@ Cat
 A number 
 It is 
 Losing / [[Daisy (pers. Inv.)|Daisy]]
+Losing 
+Very smooth here 
+My house 
+Don't drink 
+Regret this 
