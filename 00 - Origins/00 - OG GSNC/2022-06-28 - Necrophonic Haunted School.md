@@ -6,7 +6,7 @@ Sam and ?
 I witch 
 How 
 Germany 
-Lucy is the one that you keep hate 
+[[Lucy]] is the one that you keep hate 
 Dude
 Hello 
 She is here 
@@ -43,8 +43,17 @@ A lie
 Portal 
 I'll be here with 
 Red 
-Aaron 
+[[Aaron (pers. I)]] 
 A band 
 Remember 
 Church 
 Talk to [[Sam Golbach|Sam]]
+I remember 
+In the night 
+[[Katrina Stuart|Katrina]]
+Ryan 
+Him 
+He's easy 
+[[Sallie]] 
+I need to talk 
+I don't talk
