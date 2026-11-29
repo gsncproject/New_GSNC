@@ -62,4 +62,12 @@ Now
 Going 
 Into the portal 
 The path 
-Redrum 2
+Redrum 2x
+You guys are wrong
+
+To the building 
+Let's just say 
+We don't taught her this 
+Christian 
+Time 
+Name 
