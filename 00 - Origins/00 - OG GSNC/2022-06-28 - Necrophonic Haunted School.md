@@ -14,4 +14,12 @@ Sam and Colby
 [[Colby Brock|Colby]]
 [[Sam Golbach|Sam]] 
 Shoots
-W
+With the shadow 
+Go to be see 
+Find Sam 
+You can't hide 
+Team 
+Question 
+They knew 
+A group 
+[[Colby Brock|Colby]]
