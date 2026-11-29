@@ -96,3 +96,18 @@ Guess
 German 
 Frensel 
 Fuck 
+Good idea 
+Unfinished 
+You see 
+Bowers 
+[[Sam Golbach|Sam]] 
+Leave me 
+Guilty 
+Queen Mary 
+Bowers Mansion 
+[[Colby Brock|Colby]]
+[[Sam Golbach|Sam]] 
+Take 
+[[Colby Brock|Colby]] with 
+[[Thirteen]]
+[[Sam Golbach|Sam]] 
