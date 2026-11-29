@@ -84,4 +84,15 @@ Mary Ship / Marison
 The human 
 
 --- 
-###### At H
+###### At Home after [[Haunted School]]
+Decision 
+You 
+This 
+Bower 
+[[Colby Brock|Colby]]
+[[Sam Golbach|Sam]] 2x 
+It's me 
+Guess 
+German 
+Frensel 
+Fuck 
