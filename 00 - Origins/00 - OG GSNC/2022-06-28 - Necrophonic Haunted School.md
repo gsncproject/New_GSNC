@@ -118,4 +118,4 @@ Joline
 ###### Notes Lena took aside:
 - Needs to finish
 - Is guilty and stuck 
-- We have 
+- We have to go to the BW, that way we can probably help her 
