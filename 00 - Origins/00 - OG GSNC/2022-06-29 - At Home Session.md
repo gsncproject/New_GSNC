@@ -14,4 +14,18 @@ I wish
 > [[Lucy]]
 
 *It's not [[Lucy]]*
-
+France 
+You 
+Her 
+Term 
+This bitch 
+Be 
+Yeah, that's us 
+Go on 
+I saw us 
+You think 
+Pretent 
+Time 
+Think 
+End / And 
+What if she's walking to 
