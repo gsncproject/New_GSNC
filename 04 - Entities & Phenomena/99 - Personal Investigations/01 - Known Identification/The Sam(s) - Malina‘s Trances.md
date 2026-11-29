@@ -7,7 +7,7 @@
 >
 >There are at least 5 different versions of Sam connected to Malina's trance stuff, although we don't actually have information about Sam 5 yet.
 >
->They all look like Sam Golbach, but they have different combinations of hair + eye colour.
+>They all look like [[Sam Golbach]], but they have different combinations of hair + eye colour.
 >
 >Sam 1, Sam 3 and Sam 4 are supposedly evil, while Sam 2 is the only one that is actually kind.
 >
@@ -18,28 +18,28 @@
 >
 >I DID NOT REALISE IT WAS SAM FOUR UNTIL NOW AHHHHHHHH.
 ## Sam 1
-- Looks like the "real" Sam Golbach
+- Looks like the "real" [[Sam Golbach]]
 - Blonde hair
 - Blue eyes
 - One of the evil Sams
 - Appears in Malina's basement / basement-related stuff
 ## Sam 2
-- Looks like Sam Golbach but with:
+- Looks like [[Sam Golbach]] but with:
   - Brown hair
   - Brown eyes
 - Apparently the only kind/good Sam
 - Is scared of the basement
 - Unlike Sam 1, 3 and 4, Sam 2 does not seem to be evil
 ## Sam 3
-- Looks like Sam Golbach but with:
+- Looks like [[Sam Golbach]] but with:
   - Brown hair
   - Blue eyes
 - One of the evil Sams
 - Appears in Malina's basement / basement-related stuff
 ## Sam 4
-- Looks like Sam Golbach but with:
-  - Blonde hair
-  - Brown eyes
+- Looks like [[Sam Golbach]] but with:
+	- Blonde hair
+		- Brown eyes
 - One of the evil Sams
 - Appears in Malina's basement / basement-related stuff
 - Malina saw Sam 4 during one of her trances
@@ -80,15 +80,3 @@ But I don't know yet if the appearance differences actually MEAN anything or if 
 For now, Sam 1–5 = separate identities/figures reported within the Malina material.
 
 And Sam 4 is especially important because we have an actual trance event connected to a specific one of them.
-## Questions
-- What exactly happened during the Sam 4 trance?
-- How did Malina know it was Sam 4?
-- Did she describe his appearance herself?
-- Did someone tell her which Sam it was?
-- Did Sam 1–5 ever identify themselves?
-- Why are their hair/eye combinations different?
-- Why is Sam 2 the only kind one?
-- Why is Sam 2 scared of the basement?
-- Why are Sam 1, 3 and 4 in the basement?
-- What exactly is Walter's relationship to them?
-- What the fuck is Sam 5?
