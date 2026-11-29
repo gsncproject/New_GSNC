@@ -37,7 +37,7 @@ Against [[Lucy]]
 Thinking 
 We're losing our job 
 
->Lucy 
+>[[Lucy]] 
 >Is she 
 >One of them 
 
@@ -56,3 +56,12 @@ What
 You know 
 He 
 He is
+He is 
+[[Fire]]
+The entire time 
+Haunts 
+Remember 
+[[Sam Golbach|Golbach]]  
+Come
+[[Lucy]]
+You know
