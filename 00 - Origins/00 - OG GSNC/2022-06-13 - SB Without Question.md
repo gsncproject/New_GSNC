@@ -19,7 +19,7 @@ Come on
 Joline 
 You
 About you
-Only (*or [[Tony ]]*)
+Only (*or [[Tony (pers. Inv.)|Tony]]*)
 [[Sam Golbach|Sam]] 
 Under 
 Go on 
@@ -51,6 +51,6 @@ Soon
 Assaulted
 Sure 
 Lower 
-[[Mark (pers. Inv.)|Mark]] 
+[[Mark (pers. Inv.)|Mark]]  
 [[Gabriel (pers. Inv.)|Gabriel]]
 Rose 
