@@ -84,7 +84,7 @@ Mary Ship / Marison
 The human 
 
 --- 
-###### At Home after [[Haunted School]]
+## At Home after [[Haunted School]]
 Decision 
 You 
 This 
@@ -111,3 +111,11 @@ Take
 [[Colby Brock|Colby]] with 
 [[Thirteen]]
 [[Sam Golbach|Sam]] 
+Pretty Andrew 
+Possibly yes
+Joline 
+[[Sam Golbach|Sam]] 2x
+###### Notes Lena took aside:
+- Needs to finish
+- Is guilty and stuck 
+- We have 
