@@ -43,7 +43,7 @@ A lie
 Portal 
 I'll be here with 
 Red 
-[[Aaron (pers. I)]] 
+[[Aaron (pers. Inv.)|Aaron]] 
 A band 
 Remember 
 Church 
@@ -51,9 +51,15 @@ Talk to [[Sam Golbach|Sam]]
 I remember 
 In the night 
 [[Katrina Stuart|Katrina]]
-Ryan 
+[[Ryan (pers. Inv.)|Ryan]] 
 Him 
 He's easy 
 [[Sallie]] 
 I need to talk 
 I don't talk
+For me 
+Now 
+Going 
+Into the portal 
+The path 
+Redrum 2
