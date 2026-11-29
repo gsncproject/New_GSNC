@@ -140,5 +140,5 @@ After lunch
 Sam and Colby 
 Damnit 
 [[Seven]]
-With Dylan and Steve 
+With [[Dylan Stevens|Dylan]] and [[Steve Brodt|Steve]] 
 It's time 
