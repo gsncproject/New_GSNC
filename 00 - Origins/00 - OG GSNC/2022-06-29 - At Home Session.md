@@ -39,4 +39,17 @@ We're losing our job
 
 >Lucy 
 >Is she 
->One of them
+>One of them 
+
+[[Sam Golbach|Sam]]  
+Feel 
+Same / [[Sam Golbach|Sam]]  
+Just 
+Who's [[Lucy]]?
+Bound 
+This 
+You 
+[[Bill (pers. Inv.)|Bill]]
+He may be 
+What 
+[[Lucy]]
