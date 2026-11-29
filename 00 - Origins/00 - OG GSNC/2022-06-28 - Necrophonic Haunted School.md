@@ -68,7 +68,7 @@ You guys are wrong
 To the building 
 Let's just say 
 We don't taught her this 
-Christian 
+[[Christian (pers. Inv.)|Christian]]  
 Time 
 Name 
 Crack me 
