@@ -71,3 +71,13 @@ We don't taught her this
 Christian 
 Time 
 Name 
+Crack me 
+Sam and ?
+You won't regret talking 
+Keep calm 
+Queen Anne 
+Go through the portal 
+You kind of 
+I am the Lord 
+Are the Queen 
+Mary Ship / Marison 
