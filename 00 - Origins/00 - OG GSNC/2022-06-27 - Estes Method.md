@@ -30,7 +30,7 @@ War
 Same 
 [[Seven]]
 Borden 
-Seth 
+[[Seth Borden|Seth]] 
 [[Sam Golbach|Sam]] 
 [[Sam Golbach|Sam]]  
 Yes 
