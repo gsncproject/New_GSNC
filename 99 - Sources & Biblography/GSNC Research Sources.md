@@ -70,3 +70,4 @@
 - [Facts abt. the Biltmore Hotel](https://hauteliving.com/2019/10/los-angeles-most-haunted-iconic-hotel-the-millennium-biltmore/674379/) 
 - [TikTok: Little Devil Theory](https://vm.tiktok.com/ZGdXvsK59/) 
 - [TikTok: Personal Experience vs. Farrar Elementary School](https://vm.tiktok.com/ZGd4LDrco/) 
+- [Michael the Stonemason (Crescent Hotel)](https://onlyinark.com/places-and-travel/touched-by-a-ghost-a-spine-tingling-true-story-of-the-crescent-hotel/) 
