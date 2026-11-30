@@ -12,7 +12,7 @@
 - [ ] - Witches Forest 
 - [ ] - The Origin Series 
 - [ ] - The Graveyard Series
-	- [ ] - Langham Hotel 
+	- [ ] - Langham Hotel [in progress]
 	- [ ] - St. Andrews Church 
 - [ ] - Neidpath Castle 
 - [ ] - Return of the Shadow Man 
