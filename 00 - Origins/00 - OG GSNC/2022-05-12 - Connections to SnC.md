@@ -9,7 +9,7 @@ Now we can focus on the things with the Mary
 NAH ACTUALLY SHE STILL IS OUR ATTACHMENT!!!
 
 ---
->SnC = Sam and Colby 
+>SnC = [[Sam Golbach|Sam]] and Colby 
 >LnJ = Lena and Joline 
 
 „I can‘t tell them“ - SnC

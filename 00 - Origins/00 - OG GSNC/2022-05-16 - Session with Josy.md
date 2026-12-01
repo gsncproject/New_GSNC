@@ -5,7 +5,7 @@ You/Me
 It‘s me - *„Whats your name?“*
 Me 
 [[Sam Golbach|Sam]]
-*„Do you know Sam and Colby?* - Yes, we do
+*„Do you know [[Sam Golbach|Sam]] and Colby?* - Yes, we do
 That‘s the reason 
 Worst 
 Simple 
