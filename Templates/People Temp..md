@@ -2,6 +2,4 @@
 
 # {{Name}}
 #### Basic Info:
-- **Full Name**:
-- 
 #### Appeared in:
