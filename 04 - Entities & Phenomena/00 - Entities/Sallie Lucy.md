@@ -20,4 +20,4 @@
 - Sallie/Lucy is one entity with over fifty names ranging from everything to nothing. But the most interactive ‘names’ are Sallie and Lucy.
 #### Multiple Alleged Hosts:
 (*This is a theory proposed in the 2025 GSNC Version „GSNC -- For real Now.pdf“*)
-- Sallie/Lucy is attached to Sam, Malina and me.
+- Sallie/Lucy is attached to Sam, [[Malina H.|Malina]] and me.

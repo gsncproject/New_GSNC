@@ -1,20 +1,20 @@
 #gsnc 
 
-# The Sam(s) - Malina Trances
+# The Sam(s) - [[Malina H.|Malina]] Trances
 
 >[!Quick Summary]
 >Apparently there isn't just ONE Sam.
 >
->There are at least 5 different versions of Sam connected to Malina's trance stuff, although we don't actually have information about Sam 5 yet.
+>There are at least 5 different versions of Sam connected to [[Malina H.|Malina]]'s trance stuff, although we don't actually have information about Sam 5 yet.
 >
 >They all look like [[Sam Golbach]], but they have different combinations of hair + eye colour.
 >
 >Sam 1, Sam 3 and Sam 4 are supposedly evil, while Sam 2 is the only one that is actually kind.
 >
->Apparently all of them were summoned by someone named Walter, who is also in Malina's basement and is... yeah. Not exactly a nice guy.
+>Apparently all of them were summoned by someone named Walter, who is also in [[Malina H.|Malina]]'s basement and is... yeah. Not exactly a nice guy.
 >
 >AND THIS IS IMPORTANT:
->Malina actually saw Sam 4 during one of her trances.
+>[[Malina H.|Malina]] actually saw Sam 4 during one of her trances.
 >
 >I DID NOT REALISE IT WAS SAM FOUR UNTIL NOW AHHHHHHHH.
 ## Sam 1
