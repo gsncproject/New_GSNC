@@ -3,7 +3,7 @@
 # Liam
 **Related Notes**:
 - [[Lindsey K.]] 
-- [[Joline F]]
+- [[Joline F.]]
 - [[Malina H]]
 - [[Joline‘s Attachments]]
 - [[Malina‘s Attachments]]

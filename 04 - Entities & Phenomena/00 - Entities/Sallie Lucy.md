@@ -8,7 +8,7 @@
 - [[Sallie Lucy Attachment Theory]]
 - [[Attachment-Web Theory]]
 - [[Sam Golbach]]
-- [[Joline F]]
+- [[Joline F.]]
 - [[Malina H]]
 #### Entity Identity Uncertain:
 (*This is a theory proposed in the eighth draft of the GSNC*)

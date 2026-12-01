@@ -127,7 +127,7 @@ By then
 
 ---
 # It began with a lass, it will end with a lass
-(*This is what [[Lena B]] wrote*)
+(*This is what [[Lena B.]] wrote*)
 
 Mary Stewarts father was dying on his deathbed, when he received the news, he had gotten a daughter, he simply said: „It began with a lass, it will end with a lass“
 

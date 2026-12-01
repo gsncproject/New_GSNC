@@ -1,8 +1,8 @@
 #version_I #gsnc 
 
 **Related Notes**:
-- [[Joline F]]
-- [[Lena B]]
+- [[Joline F.]]
+- [[Lena B.]]
 - [[Sam Golbach]]
 - [[Colby Brock]]
 - [[Jake Webber]]

@@ -6,7 +6,7 @@
 - [[Betty (pers. Inv.)]]
 - [[Minions 1]]
 - [[Minions 2]]
-- [[Joline F]]
+- [[Joline F.]]
 ## What do we know about Billy?
 - It originates from [[Haunted School]].
 - Knows [[Sam Golbach|Sam]] and [[Colby Brock|Colby]]

@@ -2,7 +2,7 @@
 
 (*This is just a summary bcuz I am to lazy to copy the entire session*)
 
-While [[Lena B]] and I were at the [[Hohes Arsenal]] we did an [[Estes Method]] sitting in the tree on the inner yard. The only important thing said during the entire session was:
+While [[Lena B.]] and I were at the [[Hohes Arsenal]] we did an [[Estes Method]] sitting in the tree on the inner yard. The only important thing said during the entire session was:
 
 „Yes, after you told Jake“
 
