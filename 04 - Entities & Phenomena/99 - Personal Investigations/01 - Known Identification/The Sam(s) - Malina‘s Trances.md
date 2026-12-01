@@ -11,7 +11,7 @@
 >
 >Sam 1, Sam 3 and Sam 4 are supposedly evil, while Sam 2 is the only one that is actually kind.
 >
->Apparently all of them were summoned by someone named Walter, who is also in [[Malina H.|Malina]]'s basement and is... yeah. Not exactly a nice guy.
+>Apparently all of them were summoned by someone named Walter, who is also in Malina's basement and is... yeah. Not exactly a nice guy.
 >
 >AND THIS IS IMPORTANT:
 >[[Malina H.|Malina]] actually saw Sam 4 during one of her trances.
