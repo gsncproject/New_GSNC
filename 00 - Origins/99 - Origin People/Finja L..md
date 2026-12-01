@@ -2,3 +2,4 @@
 aliases:
   - Finja
 ---
+#person #gsnc 

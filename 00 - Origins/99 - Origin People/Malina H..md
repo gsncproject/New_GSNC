@@ -2,3 +2,4 @@
 aliases:
   - Malina
 ---
+#person #gsnc 

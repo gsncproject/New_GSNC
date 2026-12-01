@@ -2,3 +2,4 @@
 aliases:
   - Lindsey
 ---
+#person #gsnc 

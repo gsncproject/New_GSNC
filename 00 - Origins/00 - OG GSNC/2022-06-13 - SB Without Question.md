@@ -16,7 +16,7 @@ I am
 Goatman 
 Come on 
 [[Sam Golbach|Sam]] 
-Joline 
+[[Joline F.|Joline]] 
 You
 About you
 Only (*or [[Tony (pers. Inv.)|Tony]]*)
@@ -37,7 +37,7 @@ You
 You get 
 Awake
 [[Sam Golbach|Sam]] 
-Jojo 
+[[Joline F.|Jojo]] 
 You 
 Goodbye 
 Listen 

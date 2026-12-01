@@ -10,7 +10,7 @@ NAH ACTUALLY SHE STILL IS OUR ATTACHMENT!!!
 
 ---
 >SnC = [[Sam Golbach|Sam]] and [[Colby Brock|Colby]] 
->LnJ = Lena and Joline 
+>LnJ = Lena and [[Joline F.|Joline]] 
 
 „I can‘t tell them“ - SnC
 „I can‘t say it“ - LnJ

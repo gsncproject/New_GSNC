@@ -3,7 +3,7 @@
 It's a mystery 
 It's like 
 Remembering 
-Joline 
+[[Joline F.|Joline]] 
 Us 
 Remember 
 You know 
@@ -14,10 +14,10 @@ Neverends
 Coming for you 
 Leave 
 It's a dream 
-Joline 
+[[Joline F.|Joline]] 
 [[John (pers. Inv.)|John]] 
 Change 
-Joline 
+[[Joline F.|Joline]] 
 Do we mention just 
 Beyond you 
 
