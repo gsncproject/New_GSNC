@@ -115,7 +115,7 @@ Pretty Andrew
 Possibly yes
 [[Joline F.|Joline]] 
 [[Sam Golbach|Sam]] 2x
-###### Notes Lena took aside:
+###### Notes [[Lena B.|Lena]] took aside:
 - Needs to finish
 - Is guilty and stuck 
 - We have to go to the BW, that way we can probably help her 

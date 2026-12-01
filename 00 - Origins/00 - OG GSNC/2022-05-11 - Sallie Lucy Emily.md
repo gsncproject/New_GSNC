@@ -4,7 +4,7 @@ If [[Lucy]] is actually the same as [[Sallie]], [[Emily (Bellaire House)|Emily]]
 
 
 Also [[Sam Golbach|Sam]] is easy to get.
-	Like obviously Lena and I too, wow.
+	Like obviously [[Lena B.|Lena]] and I too, wow.
 
 Maybe we can get rid of it the next days, if so yeah, we‘ve won, yes!
 

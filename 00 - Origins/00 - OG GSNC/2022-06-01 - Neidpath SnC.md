@@ -11,11 +11,11 @@
 - [[Queen Mary Tudor]]
 - [[Queen Mary Stuart]]
 
-(Mini-Me = Lena as 6y.o)
+(Mini-Me = [[Lena B.|Lena]] as 6y.o)
 
 **10:20** – Colby recognizes something what the others don’t/he sees a lady.
 **14:10*** – Colby senses/hears something. Mini-Me is sitting on a chair.
-**14:38** – The dance, Lena does it when she’s nervous.
+**14:38** – The dance, [[Lena B.|Lena]] does it when she’s nervous.
 **15:00** – Mini-Me feels uncomfortable.
 **15:25** – EMF spikes, Mini-Me is standing between Colby and Corey.
 **15:40** – Mini-Me standing in circle.

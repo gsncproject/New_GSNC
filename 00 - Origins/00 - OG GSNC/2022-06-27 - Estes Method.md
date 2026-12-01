@@ -40,7 +40,7 @@ Freedom
 Conjuring 
 [[Sam Golbach|Sam]] 2x 
 All of us 
-###### Notes that Lena aside
+###### Notes that [[Lena B.|Lena]] aside
 - *It likes the EMF*
 - *[[Sam‘s Attachment]] has something to do with Conjuring* 
 - *Seth's gonna be important* 

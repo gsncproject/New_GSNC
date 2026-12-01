@@ -11,7 +11,7 @@ This connects directly to [[Neidpath Castle Connection]] and [[Jake Webber]]. Th
 (*After consideration here is the full session*)
 ### Estes at the [[Hohes Arsenal]]
 I like you 
-Lena 
+[[Lena B.|Lena]] 
 Fear / [[Four|Vier]] 
 They're [[Twenty|twenty]] 
 I'm here 
@@ -25,7 +25,7 @@ No
 Prisoner 
 You better 
 Stay 
-Lena 
+[[Lena B.|Lena]] 
 Empty 
 I'm all 
 This bitch 

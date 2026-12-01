@@ -5,4 +5,4 @@
 - [[Lindsey K.]]
 - [[Lindsey‘s Attachment]]
 
-- Thinks Lindsey is nice. 
+- Thinks [[Lindsey K.|Lindsey]] is nice. 

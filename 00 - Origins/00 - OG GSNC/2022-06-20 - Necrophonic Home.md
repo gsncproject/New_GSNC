@@ -16,7 +16,7 @@ Really
 Me 
 Journey
 Feel 
-*Lena felt a touch on her leg*
+*[[Lena B.|Lena]] felt a touch on her leg*
 Buried 
 Redrum 
 Scared of

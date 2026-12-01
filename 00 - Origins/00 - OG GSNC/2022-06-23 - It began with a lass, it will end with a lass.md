@@ -39,7 +39,7 @@ Mary
 [[Lucy]]
 Here 
 They talk 
-Lena 
+[[Lena B.|Lena]] 
 The words 
 pass my 
 Mary 
@@ -94,7 +94,7 @@ Person
 Me 
 Sir 
 Poor 
-Lena 
+[[Lena B.|Lena]] 
 Person 
 Men's losing 
 One home 

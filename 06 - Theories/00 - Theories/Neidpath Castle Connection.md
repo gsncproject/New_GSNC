@@ -1,2 +1,2 @@
-- Lena‘s dream 
+- [[Lena B.|Lena]]‘s dream 
 - Memory Ritual
