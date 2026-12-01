@@ -137,7 +137,7 @@ Be kind
 Free 
 Brave 
 After lunch 
-[[Sam Golbach|Sam]] and Colby 
+[[Sam Golbach|Sam]] and [[Colby Brock|Colby]] 
 Damnit 
 [[Seven]]
 With [[Dylan Stevens|Dylan]] and [[Steve Brodt|Steve]] 

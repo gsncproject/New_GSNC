@@ -123,7 +123,7 @@ A [[Friend]]
 I'm with you 
 [[Lucy]]'s back 
 By then 
-[[Sam Golbach|Sam]] and Colby 
+[[Sam Golbach|Sam]] and [[Colby Brock|Colby]] 
 
 ---
 # It began with a lass, it will end with a lass
