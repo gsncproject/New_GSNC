@@ -46,7 +46,7 @@ Estes Method ; *Ovilus*
 „Borden“ — *Could be referencing Seth Borden, who was there at the house when they arrived and he’s friends with Josh.*
 **Sam: Is there any spirit here that wants to talk to us?** — ???
 **Sam: Can you please like move something?** — „Not Colby“
-„*Kill*“ — *„Not Colby“ „Kill“ — The first thing that sprang to my mind was when me and my friends ([[Malina H.|Malina]], Neele, [[Finja L.|Finja]] and I) did an investigation in [[Malina H.|Malina]]’s basement. [[Finja L.|Finja]] did the Estes Method and said: „Colby“ „Dies“. Could mean absolutely nothing, but you never know.*
+„*Kill*“ — *„Not Colby“ „Kill“ — The first thing that sprang to my mind was when me and my friends ([[Malina H.|Malina]], [[Neele J.|Neele]], [[Finja L.|Finja]] and I) did an investigation in [[Malina H.|Malina]]’s basement. [[Finja L.|Finja]] did the Estes Method and said: „Colby“ „Dies“. Could mean absolutely nothing, but you never know.*
 **Sam: Are you a bad spirit?** — „All“ 
 „Only“
 „Here“
