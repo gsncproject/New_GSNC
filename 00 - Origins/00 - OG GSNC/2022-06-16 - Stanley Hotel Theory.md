@@ -86,7 +86,7 @@ That's why
 [[Steve (pers. Inv.)|Steve]]
 It's free will 
 Power 
-Sam and Colby 
+[[Sam Golbach|Sam]] and Colby 
 Gone 
 [[Four]] 
 Focus

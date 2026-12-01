@@ -96,7 +96,7 @@ Please
 Team 
 [[Four]]
 Lizzie 
-Golbach 
+[[Sam Golbach|Golbach]] 
 Windsor 
 So 
 No angel fell to 
@@ -137,7 +137,7 @@ Be kind
 Free 
 Brave 
 After lunch 
-Sam and Colby 
+[[Sam Golbach|Sam]] and Colby 
 Damnit 
 [[Seven]]
 With [[Dylan Stevens|Dylan]] and [[Steve Brodt|Steve]] 
