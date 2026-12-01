@@ -2,4 +2,5 @@
 
 # {{Name}}
 #### Basic Info:
+
 #### Appeared in:
