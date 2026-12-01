@@ -4,7 +4,7 @@
 **Related Notes**:
 - [[Lindsey K.]] 
 - [[Joline F.]]
-- [[Malina H]]
+- [[Malina H.]]
 - [[Joline‘s Attachments]]
 - [[Malina‘s Attachments]]
 - [[Lindsey‘s Attachment]]

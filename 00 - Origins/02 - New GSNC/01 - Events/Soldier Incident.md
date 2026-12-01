@@ -1,7 +1,7 @@
 # Red Door, Yellow Door — Arthur Lionel Brown???
 **Related Notes**:
 - [[Veronique N]]
-- [[Neele J]]
+- [[Neele J.]]
 - [[Joline F.]]
 - [[Arthur Lionel Brown (pers. Inv.)]]
 - [[Red Door Yellow Door]] 

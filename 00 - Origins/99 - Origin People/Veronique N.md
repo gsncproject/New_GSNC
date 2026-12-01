@@ -1,2 +1,6 @@
+---
+aliases:
+  - Veronique
+---
 #person #gsnc 
 

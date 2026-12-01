@@ -9,7 +9,7 @@
 - [[Attachment-Web Theory]]
 - [[Sam Golbach]]
 - [[Joline F.]]
-- [[Malina H]]
+- [[Malina H.]]
 #### Entity Identity Uncertain:
 (*This is a theory proposed in the eighth draft of the GSNC*)
 - I am honestly not sure what to believe in.
