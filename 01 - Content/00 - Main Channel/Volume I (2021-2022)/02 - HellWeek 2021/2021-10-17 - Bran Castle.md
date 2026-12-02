@@ -11,9 +11,9 @@ type: video
 # Our Horrifying Night at Haunted DRACULA'S CASTLE (Real Vampire)
 
 >[!information] 
->**Title / URL:**
->**Published:**
->**Featuring:**
+>**Title / URL:** [Our Horrifying Night at Haunted DRACULA'S CASTLE (Real Vampire)](https://youtu.be/YVGwnroncDY?si=AOvs5NZ6BGnof50C)
+>**Published:** October 17th, 2021
+>**Featuring:** Note
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
 >**Series / Volume:**
 
