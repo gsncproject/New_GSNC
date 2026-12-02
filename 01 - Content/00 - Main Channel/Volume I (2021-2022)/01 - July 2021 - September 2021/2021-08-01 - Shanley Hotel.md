@@ -6,7 +6,6 @@ tags:
   - gsnc
 type: video
 ---
-
 # Video Title
 
 >[!information] 
