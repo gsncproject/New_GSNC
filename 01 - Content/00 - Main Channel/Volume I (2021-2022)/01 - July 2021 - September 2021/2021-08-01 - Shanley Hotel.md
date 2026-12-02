@@ -1,15 +1,16 @@
 ---
 category: sam_and_colby
-last_updated: 2026-12-02
+last_updated: 2026-04-03
 status: in_progress
 tags:
   - gsnc
+  - vol_I
 type: video
 ---
 # Video Title
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [Our Unforgettable Haunted Experience | Shanley Hotel](https://youtu.be/MXLtFE0MiiU?si=Kl5mK_03BVa799T1)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
