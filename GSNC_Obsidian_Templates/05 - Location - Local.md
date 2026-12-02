@@ -1,18 +1,20 @@
 ---
 category: local_location
-created: YYYY-MM-DD
 last_updated: YYYY-MM-DD
 status: in_progress
 tags:
-- location
-- local_research
+  - location
+  - local_research
 type: location
 ---
-
 # Location Name
 
-> \[!information\] **Name:** **Location Type:** **Town / City:**
-> **Region:** **Country:** **Current Status / Use:** **Public Access:**
+>[!information] 
+>**Name:** 
+>**Location Type:** 
+>**Town / City:**
+>**Region:** 
+>**Country:** **Current Status / Use:** **Public Access:**
 > (only if verified)
 
 > \[!Quick Overview\] Brief description of the place and why it is
