@@ -18,8 +18,8 @@ type: location
 >**Current Status / Use:** 
 >**Public Access:** (only if verified)
 
-> \[!Quick Overview\] Brief description of the place and why it is
-> included in your local research.
+>[!Quick Overview] 
+>Brief description of the place and why it is included in your local research.
 
 ------------------------------------------------------------------------
 
