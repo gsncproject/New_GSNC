@@ -11,7 +11,7 @@ type: video
 # Video Title
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [The Night We Talked To Demons. | REAL Conjuring House]()
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
@@ -24,7 +24,7 @@ type: video
 >**Patterns:**
 
 >[!information]
->https://youtu.be/E6mwC6UwZ_c?si=s9lKOlzIK-1s1t6c 
+>https://youtu.be/E6mwC6UwZ_c?si=s9lKOlzIK-1s1t6c
 >Title: The Night We Talked To Demons. | REAL Conjuring House 
 >Published: July 25th 2021 
 >feat. [[Stas Silver]], [[Katrina Stuart]], [[Amanda Raye]] 
