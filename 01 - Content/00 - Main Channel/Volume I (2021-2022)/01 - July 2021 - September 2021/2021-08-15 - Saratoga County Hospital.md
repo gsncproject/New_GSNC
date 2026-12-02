@@ -8,11 +8,11 @@ tags:
 type: video
 ---
 
-# Investigating MASSIVE Haunted Hos
+# Investigating MASSIVE Haunted Hospital (PEOPLE CAME IN!)
 
 >[!information] 
->**Title / URL:**
->**Published:**
+>**Title / URL:** [Investigating MASSIVE Haunted Hospital (PEOPLE CAME IN!)](https://youtu.be/JtJjHcvNvIQ?si=DIz8iDHrboGrENMp)
+>**Published:** August 15th, 2021
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
 >**Series / Volume:**
