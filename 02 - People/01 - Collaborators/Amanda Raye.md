@@ -1,3 +1,7 @@
+---
+aliases:
+  - Amanda
+---
 #person #gsnc 
 
 # Amanda Raye 
