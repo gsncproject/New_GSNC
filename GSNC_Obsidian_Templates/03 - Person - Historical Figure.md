@@ -26,12 +26,7 @@ type: person
 ## Connection to Location / Investigation 
 ## Public or Historical Accounts
 ### Claims, Legends & Disputed Details
-## Clearly distinguish documented history from folklore or later claims.
-
 ### Related People
-
--   \[\[ \]\]
-
-## \### Sources
-
-## \### Additional Notes
+-  
+## Sources
+## Additional Notes

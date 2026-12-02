@@ -1,11 +1,10 @@
 ---
 category: public_figure
-created: YYYY-MM-DD
 last_updated: YYYY-MM-DD
 status: in_progress
 tags:
-- gsnc
-- person
+  - gsnc
+  - person
 type: person
 ---
 # Full Name
