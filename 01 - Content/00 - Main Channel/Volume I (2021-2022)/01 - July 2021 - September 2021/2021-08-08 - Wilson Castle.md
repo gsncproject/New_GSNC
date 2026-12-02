@@ -12,14 +12,15 @@ type: video
 
 >[!information] 
 >**Title / URL:** [OVERNIGHT in USA's Most Haunted Castle (scary)](https://youtu.be/nOsSHug9uBw?si=D0BAjqIGGnaEyXgs)
->**Published:**
->**Featuring:**
+>**Published:** August 8th, 2021 
+>**Featuring:** [[ExploringWithJosh]], [[Seth Borden]], [[Steve Brodt]] and [[Dylan Stevens]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** N/A
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Wilson Castle]]
 >**Entities / Spirits:**
+>
 >**Important Events:**
 >**Patterns:**
 
