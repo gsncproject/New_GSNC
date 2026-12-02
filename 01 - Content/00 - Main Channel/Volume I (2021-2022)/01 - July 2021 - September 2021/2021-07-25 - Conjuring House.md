@@ -1,7 +1,7 @@
 ---
 category: sam_and_colby
 last_updated: 2026-12-02
-status: in_progress
+status: finished
 tags:
   - gsnc
   - vol_I
@@ -34,6 +34,7 @@ type: video
 >	- Amanda says it‘s not a kid
 >- First mention of the number seven (repeatedly)
 >- After the investigation in the basement the door was locked as Sam and Colby went back upstairs 
+>
 >**Patterns:**
 
 ### History:
