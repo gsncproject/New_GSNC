@@ -22,8 +22,7 @@ type: person
 >**Official Links:** [Sam Golbach](https://youtube.com/@samgolbach?si=KslhaFjYvmifaThI) / [Sam and Colby](https://youtube.com/@samandcolby?si=f4FxUJn9jILfV9gx) / [Sam and Colby React](https://youtube.com/@samandcolbyreacts?si=LQJrgOKVe8Pf-bW7) / [Sam and Colby Top Videos](https://youtube.com/@samandcolbyreacts?si=LQJrgOKVe8Pf-bW7) / 
 
 >[!Quick Overview] 
->Brief introduction: who this person is, what they
-> are publicly known for, and why they are relevant to this archive.
+>Samuel John Golbach, professionally known as Sam Golbach, is an American YouTuber, content creator, and paranormal investigator. He is best known as one half of the YouTube duo Sam & Colby, alongside his longtime friend Colby Brock. The two initially gained popularity through the social media platform Vine before transitioning to YouTube, where they became known for their exploration videos, abandoned locations, and paranormal investigations. Their content focuses primarily on exploring reportedly haunted places, documenting unusual experiences, and investigating paranormal claims.
 
 ## Background
 ### Career & Projects
