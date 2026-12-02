@@ -1,18 +1,19 @@
 ---
 category: reported_spirit
-created: YYYY-MM-DD
 last_updated: YYYY-MM-DD
 status: in_progress
 tags:
-- gsnc
-- entity
+  - gsnc
+  - entity
 type: entity
 ---
-
 # Entity / Reported Name
 
-> \[!information\] **Name / Label:** **Associated Location(s):** \[\[
-> \]\] **First Mentioned In:** \[\[ \]\] **Associated People:** \[\[
+>[!information] 
+>**Name / Label:** 
+>**Associated Location(s):**
+>**First Mentioned In:** 
+>**Associated People:**
 > \]\] **Source of Report:**
 
 > \[!Quick Overview\] Summarize how this entity is described in the
