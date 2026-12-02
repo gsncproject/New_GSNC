@@ -1,0 +1,5 @@
+---
+aliases:
+  - Stas
+  - Anastasia
+---
