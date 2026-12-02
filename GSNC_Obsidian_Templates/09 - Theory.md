@@ -27,9 +27,5 @@ type: theory
 ## Questions to Investigate
 ### Current Assessment 
 ### Related Notes
-
--   \[\[ \]\]
-
-## \### Sources
-
-**Last Reviewed:** YYYY-MM-DD
+- 
+## Sources

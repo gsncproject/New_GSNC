@@ -1,11 +1,10 @@
 ---
 category: topic
-created: YYYY-MM-DD
 last_updated: YYYY-MM-DD
 status: in_progress
 tags:
-- gsnc
-- research
+  - gsnc
+  - research
 type: research
 ---
 
@@ -17,15 +16,10 @@ type: research
 > \[!Quick Overview\] Short explanation of the subject and why it
 > matters to the archive.
 
-------------------------------------------------------------------------
-
-## \### Background
-
-## \### Key Information
-
-## \### Different Accounts / Perspectives
-
-## \### Relevant Terminology
+## Background
+## Key Information
+## Different Accounts / Perspectives
+## Relevant Terminology
 
 ## \### Connection to Sam & Colby
 
