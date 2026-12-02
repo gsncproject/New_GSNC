@@ -18,24 +18,13 @@ type: location
 >**Public Website:** 
 >**Sam & Colby Visit:** Yes / No / Unconfirmed
 
-> \[!Quick Overview\] Brief description of the location and why it is
-> relevant to the archive. Do not include private access details or
-> security-sensitive information.
+>[!Quick Overview] 
+>Brief description of the location and why it is relevant to the archive. Do not include private access details or security-sensitive information.
 
-------------------------------------------------------------------------
-
-## \### History
-
+## History
 ### Sam & Colby Appearances
-
-  Date   Video       Context
-  ------ ----------- ---------
-         \[\[ \]\]   
-
-## \### Other Investigations
-
-### Reported Paranormal Activity
-
+## Other Investigations 
+### Reported Paranormal Activity 
 ## Record as reports or claims, not established fact.
 
 ### Associated People
