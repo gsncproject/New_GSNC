@@ -22,19 +22,10 @@ type: entity
 ## Reported Identity / Description 
 ## Reported History
 ### Reported Activity
-
-### Appearances in Sam & Colby Content
-
--   \[\[ \]\]
-
-## \### Other Public Reports
-
+### Appearances in Sam & Colby Content 
+- 
+## Other Public Reports
 ### Similarities / Possible Connections
-
-## Clearly label speculation and alternative explanations.
-
-## \### Contradicting Information
-
-## \### Sources
-
-## \### Additional Notes
+## Contradicting Information
+## Sources
+## Additional Notes

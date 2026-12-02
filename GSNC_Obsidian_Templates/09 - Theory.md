@@ -1,13 +1,11 @@
 ---
-created: YYYY-MM-DD
 last_updated: YYYY-MM-DD
 status: unverified
 tags:
-- gsnc
-- theory
+  - gsnc
+  - theory
 type: theory
 ---
-
 # Theory Title
 
 > \[!information\] **Status:** Unverified / Under Research / Supported /
