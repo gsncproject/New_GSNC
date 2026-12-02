@@ -13,9 +13,9 @@ type: video
 >[!information] 
 >**Title / URL:** [Our Horrifying Night at Haunted DRACULA'S CASTLE (Real Vampire)](https://youtu.be/YVGwnroncDY?si=AOvs5NZ6BGnof50C)
 >**Published:** October 17th, 2021
->**Featuring:** Note
+>**Featuring:** [[Nate Hardy]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** HellWeek21 / Volume I
 
 >[!Quick Summary] 
 >**Locations:**
