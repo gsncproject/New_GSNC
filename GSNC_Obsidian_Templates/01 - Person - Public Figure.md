@@ -11,24 +11,21 @@ type: person
 
 # Full Name
 
->[!information\] 
-> **Full Name**: 
-> **Known As**: 
-> **Occupation**:
-> **Nationality**: (only if publicly confirmed) 
-> **Date of Birth**: (only if publicly disclosed) 
-> **Known For**: 
-> **Active Since**: 
-> **Official Links:**
+>[!information] 
+>**Full Name**: 
+>**Known As**: 
+>**Occupation**:
+>**Nationality**: (only if publicly confirmed) 
+>**Date of Birth**: (only if publicly disclosed) 
+ >**Known For**: 
+>**Active Since**: 
+>**Official Links:**
 
 >[!Quick Overview] 
 >Brief introduction: who this person is, what they
 > are publicly known for, and why they are relevant to this archive.
 
-------------------------------------------------------------------------
-
-## \### Background
-
+## Background
 ### Career & Projects
 
 -   **Career Start:**
