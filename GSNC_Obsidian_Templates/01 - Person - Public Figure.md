@@ -11,15 +11,18 @@ type: person
 
 # Full Name
 
-> \[!information\] 
+>[!information\] 
 > **Full Name**: 
 > **Known As**: 
 > **Occupation**:
-> **Nationality**: (only if publicly confirmed) **Date of Birth:** (only
-> if publicly disclosed) **Known For:** **Active Since:** **Official
-> Links:**
+> **Nationality**: (only if publicly confirmed) 
+> **Date of Birth**: (only if publicly disclosed) 
+> **Known For**: 
+> **Active Since**: 
+> **Official Links:**
 
-> \[!Quick Overview\] Brief introduction: who this person is, what they
+>[!Quick Overview] 
+>Brief introduction: who this person is, what they
 > are publicly known for, and why they are relevant to this archive.
 
 ------------------------------------------------------------------------
