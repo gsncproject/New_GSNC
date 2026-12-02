@@ -38,15 +38,8 @@ type: person
 -   **Collaborations:**
 -   **Related Videos:** 
 ### Appearances
-
-## \### Public Statements & Interviews
-
-### Related People
-
+## Public Statements & Interviews
+### Related People 
 -   \[\[ \]\]
-
-## \### Sources
-
-## \### Additional Notes
-
-**Last Updated:** YYYY-MM-DD
+## Sources
+## Additional Note
