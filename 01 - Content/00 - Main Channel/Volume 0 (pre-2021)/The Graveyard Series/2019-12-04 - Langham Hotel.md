@@ -7,12 +7,12 @@ tags:
   - vol_0
 type: video
 ---
-# Video Title
+# THE GRAVEYARD: The Night That Changed Us Forever... (FULL MOVIE)
 
 >[!information] 
 >**Title / URL:** [THE GRAVEYARD: The Night That Changed Us Forever... (FULL MOVIE)](https://youtu.be/jMonTLNCGfI?si=Cz3sUb748drJu7aL)
 >**Published:** December 4th, 2019 
->**Featuring:** [[Corey Scherer]] and [[Jake Webber]] (and [[John Fraiser]] and R)
+>**Featuring:** [[Corey Scherer]] and [[Jake Webber]] (and [[John Fraiser]] and [[Rosie O'Carroll]])
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
 >**Series / Volume:** UK Series 
 
@@ -21,20 +21,6 @@ type: video
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
-
->[!Information]
->https://youtu.be/jMonTLNCGfI?si=Cz3sUb748drJu7aL
->Title: THE GRAVEYARD: The Night That Changed Us Forever... (FULL MOVIE)
->Published: December 4th 2019
->feat. [[Jake Webber]] and [[Corey Scherer]]
->[[Sam Golbach]] / [[Colby Brock]]
-
->[!Quick Summary]
->**Entities/Spirits**:
->———
->**Important Events**:
->———
->**Patterns**:
 
 After the "stopped" being haunted they decide to go to a haunted place and get REHAUNTED BRO WHAT THE FUCK
 
