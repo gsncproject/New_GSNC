@@ -17,9 +17,9 @@ type: person
 >**Occupation**: YouTuber / Paranormal Investigator
 >**Nationality**: American
 >**Date of Birth**: November 27th, 1996
- >**Known For**: Being part of the duo Sam and Colby 
->**Active Since**: 
->**Official Links:**
+ >**Known For**: Being part of the duo Sam and Colby / Ghost Hunting
+>**Active Since**: October 28th, 2014 (YouTube)
+>**Official Links:** 
 
 >[!Quick Overview] 
 >Brief introduction: who this person is, what they
