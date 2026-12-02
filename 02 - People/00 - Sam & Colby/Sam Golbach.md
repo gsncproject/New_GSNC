@@ -31,7 +31,7 @@ type: person
 -   **Notable Work:**
 -   **Achievements:**
 ## Collaborations
-### 
+### Name Collaborator
 #### Connection to Sam & Colby
 -   **Connection:**
 -   **First Appearance / Mention:**
