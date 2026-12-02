@@ -7,7 +7,7 @@ tags:
   - vol_I
 type: video
 ---
-# Video Title
+# Our Unforgettable Haunted Experience | Shanley Hotel 
 
 >[!information] 
 >**Title / URL:** [Our Unforgettable Haunted Experience | Shanley Hotel](https://youtu.be/MXLtFE0MiiU?si=Kl5mK_03BVa799T1)
@@ -21,7 +21,7 @@ type: video
 >**Entities / Spirits:**
 >- [[Henry (Shanley Hotel)]]
 >- [[TJ (Shanley Hotel)]]
->- [[Jessica (Shanley Hotel]] 
+>- [[Jessica (Shanley Hotel)]] 
 >- [[Frank (Shanley Hotel)]]
 >- [[Maddie (Shanley Hotel)]]
 >- [[Anna (Shanley Hotel)]]
