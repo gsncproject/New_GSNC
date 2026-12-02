@@ -21,13 +21,9 @@ type: location
 >[!Quick Overview] 
 >Brief description of the place and why it is included in your local research.
 
-------------------------------------------------------------------------
-
-## \### History
-
-### Historical Events
-
--   \[\[ \]\]
+## History 
+### Historical Events 
+- 
 
 ### Reported Occurrences
 
