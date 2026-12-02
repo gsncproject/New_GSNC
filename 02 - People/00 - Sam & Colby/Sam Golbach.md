@@ -3,7 +3,7 @@ aliases:
   - Sam
   - Golbach
 category: public_figure
-last_updated: YYYY-MM-DD
+last_updated: 2026-12-02
 status: in_progress
 tags:
   - gsnc
@@ -16,7 +16,7 @@ type: person
 >**Known As**: Sam Golbach 
 >**Occupation**: YouTuber / Paranormal Investigator
 >**Nationality**: American
->**Date of Birth**: (only if publicly disclosed) 
+>**Date of Birth**: November 27th, 1996
  >**Known For**: 
 >**Active Since**: 
 >**Official Links:**
