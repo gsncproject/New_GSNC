@@ -25,25 +25,8 @@ type: video
 >- Children Spirits 
 >- [[Beelzebub (Conjuring)]]  
 >- [[Bathsheeba Sherman]]
+>
 >**Important Events:**
->**Patterns:**
-
->[!information]
->https://youtu.be/E6mwC6UwZ_c?si=s9lKOlzIK-1s1t6c
->Title: The Night We Talked To Demons. | REAL Conjuring House 
->Published: July 25th 2021 
->feat. [[Stas Silver]], [[Katrina Stuart]], [[Amanda Raye]] 
->[[Sam Golbach]] / [[Colby Brock]]
-
->[!Quick Summary]
->**Entities/Spirits**: 
->- Kid mimic (?)
->- Soldier Spirits  
->- Children Spirits 
->- [[Beelzebub (Conjuring)]]  
->- [[Bathsheeba Sherman]]
->——— 
->**Important Events**:
 >- During the tour Amanda sees children peeking in the hallway 
 >- Down in the basement something said „Hey, Sam“
 >- Amanda sees soldiers outside 
@@ -51,8 +34,7 @@ type: video
 >	- Amanda says it‘s not a kid
 >- First mention of the number seven (repeatedly)
 >- After the investigation in the basement the door was locked as Sam and Colby went back upstairs 
->———
->**Patterns**:
+>**Patterns:**
 
 ### History:
 - The story of the first Conjuring Movie originates from that house. Meaning that almost everything that happened in the movie happened in real life too. 
