@@ -15,59 +15,12 @@ type: video
 >**URL:** 
 >**Published:**
 >**Featuring:**
->**Sam / Colby:** [[Sam Golbach\]] / [[Colby Brock]]
+>**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
 >**Series / Volume:**
 
 >[!Quick Summary] 
 >**Locations:**
 >**People:**
 >**Entities / Spirits:**
->**Important Events:** -
->
+>**Important Events:**
 >**Patterns:**
-
-------------------------------------------------------------------------
-
-## \### Background / History
-
-### Investigation Time
-
-#### HH:MM --- Section / Location
-
-## **Equipment Used:**
-
-## **People Present:**
-
-## **Transcript / Observations:**
-
-## **Personal Notes / Interpretations:**
-
-------------------------------------------------------------------------
-
-### Important Moments
-
-  Timestamp   Event   Related Note
-  ----------- ------- --------------
-                      
-
-### Related Videos
-
--   \[\[ \]\]
-
-### Related Locations
-
--   \[\[ \]\]
-
-### Related People
-
--   \[\[ \]\]
-
-### Related Theories
-
--   \[\[ \]\]
-
-## \### Sources
-
-## \### Additional Notes
-
-**Last Updated:** YYYY-MM-DD
