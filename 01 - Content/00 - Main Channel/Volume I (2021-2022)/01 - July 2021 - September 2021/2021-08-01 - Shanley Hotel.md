@@ -21,7 +21,7 @@ type: video
 >**Entities / Spirits:**
 >- [[Henry (Shanley Hotel)]]
 >- [[TJ (Shanley Hotel)]]
->- [[Jessica (child?)]] 
+>- [[Jessica (Shanley Hotel]] 
 >- [[Frank (Shanley Hotel)]]
 >- [[Maddie (Shanley Hotel)]]
 >- [[Anna (Shanley Hotel)]]
@@ -30,37 +30,14 @@ type: video
 >- [[Beatrice Shanley]]
 >
 >**Important Events:**
->
->**Patterns:**
-
->[!information]
->https://youtu.be/MXLtFE0MiiU?si=Kl5mK_03BVa799T1 
->Title: Our Unforgettable Haunted Experience | Shanley Hotel 
->Published: August 1st 2021 
->feat. [[Seth Borden]], [[ExploringWithJosh]] and [[Scotty The Medium]]
->[[Sam Golbach]] / [[Colby Brock]] 
-
->[!Quick Summary]
->**Entities/Spirits**:
->- [[Henry (Shanley Hotel)]]
->- [[TJ (Shanley Hotel)]]
->- [[Jessica (child?)]] 
->- [[Frank (Shanley Hotel)]]
->- [[Maddie (Shanley Hotel)]]
->- [[Anna (Shanley Hotel)]]
->- [[Rosie (Shanley Hotel)]]
->- [[Adam (Shanley Hotel)]]
->- [[Beatrice Shanley]]
->———
->**Important Events**:
 >- The spirits don‘t like people digging in the ‚secret‘ basement 
 >- Maddie seems attracted to Colby
 >- The door on the third floor swung shut in front of their eyes 
 >- The ball from the Murder Room rolled down the hall without being moved by anyone 
 >	- Colby kicks it away
 >- The ball in the Murder Room moved a second time while Colby asked a question
->———
->**Patterns**:
+>
+>**Patterns:**
 
 - The hotel has a rich mafia history
 
