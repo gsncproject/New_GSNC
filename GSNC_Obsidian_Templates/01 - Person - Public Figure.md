@@ -27,26 +27,17 @@ type: person
 
 ## Background
 ### Career & Projects
-
 -   **Career Start:**
 -   **Main Projects:**
 -   **Notable Work:**
 -   **Achievements:**
-
-## \### Collaborations
-
+## Collaborations
 ### Connection to Sam & Colby
-
 -   **Connection:**
 -   **First Appearance / Mention:**
 -   **Collaborations:**
--   **Related Videos:** \[\[ \]\]
-
+-   **Related Videos:** 
 ### Appearances
-
-  Date   Video / Event   Role   Source
-  ------ --------------- ------ --------
-                                
 
 ## \### Public Statements & Interviews
 
