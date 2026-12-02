@@ -11,8 +11,11 @@ type: person
 
 # Full Name
 
-> \[!information\] **Full Name:** **Known As:** **Occupation:**
-> **Nationality:** (only if publicly confirmed) **Date of Birth:** (only
+> \[!information\] 
+> **Full Name**: 
+> **Known As**: 
+> **Occupation**:
+> **Nationality**: (only if publicly confirmed) **Date of Birth:** (only
 > if publicly disclosed) **Known For:** **Active Since:** **Official
 > Links:**
 
