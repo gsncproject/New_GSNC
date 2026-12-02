@@ -24,21 +24,14 @@ type: location
 ## History 
 ### Historical Events 
 - 
-
-### Reported Occurrences
-
-## Attribute claims to their sources or witnesses. Do not present rumours as confirmed events.
-
+### Reported Occurrences 
 ### Personal Observations
-
 -   **Date:**
 -   **Context:**
 -   **Observation:**
 -   **Possible explanations:**
-
 ### Associated People
-
--   \[\[ \]\]
+-   \[\
 
 ### Related Locations
 
