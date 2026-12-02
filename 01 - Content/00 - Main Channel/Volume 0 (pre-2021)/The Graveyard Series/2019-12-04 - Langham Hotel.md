@@ -4,10 +4,9 @@ last_updated: 2026-12-02
 status: in_progress
 tags:
   - gsnc
-  - video
+  - vol_0
 type: video
 ---
-
 # Video Title
 
 >[!information] 
