@@ -7,5 +7,6 @@ aliases:
 
 # Sam Golbach
 #### Basic Info:
-
+###### YouTube Channels:
+- [Sam and Colby](https://youtube.com/@samandcolby?si=f4FxUJn9jILfV9gx)
 #### Appeared in:
