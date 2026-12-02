@@ -20,21 +20,12 @@ type: research
 ## Key Information
 ## Different Accounts / Perspectives
 ## Relevant Terminology
-
-## \### Connection to Sam & Colby
-
-### Related People
-
--   \[\[ \]\]
-
-### Related Events
-
--   \[\[ \]\]
-
+## Connection to Sam & Colby
+### Related People 
+- 
+### Related Events 
+- 
 ### Related Theories
-
--   \[\[ \]\]
-
-## \### Sources
-
-## \### Additional Notes
+- 
+## Sources
+## Additional Notes
