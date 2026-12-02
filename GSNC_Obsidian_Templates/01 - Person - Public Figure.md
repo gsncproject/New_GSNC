@@ -8,9 +8,7 @@ tags:
 - person
 type: person
 ---
-
 # Full Name
-
 >[!information] 
 >**Full Name**: 
 >**Known As**: 

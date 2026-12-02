@@ -9,14 +9,16 @@ tags:
 - gsnc
 type: person
 ---
-
 # Full Name
+>[!information] 
+>**Full Name:** 
+>**Known As:** 
+>**Born:** 
+>**Died:**
+>**Occupation / Role:** **Associated Places:**
 
-> \[!information\] **Full Name:** **Known As:** **Born:** **Died:**
-> **Occupation / Role:** **Associated Places:**
-
-> \[!Quick Overview\] Brief identification and explanation of the
-> person's historical relevance to this archive.
+>[!Quick Overview] 
+>Brief identification and explanation of the person's historical relevance to this archive.
 
 ------------------------------------------------------------------------
 
