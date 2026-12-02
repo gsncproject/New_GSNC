@@ -20,31 +20,20 @@ type: video
 >[!Quick Summary] 
 >**Locations:** [[The Wilson Castle]]
 >**Entities / Spirits:**
->
->**Important Events:**
->**Patterns:**
-
->[!information] 
->https://youtu.be/nOsSHug9uBw?si=D0BAjqIGGnaEyXgs 
->Title: OVERNIGHT in USA’s Most Haunted Castle (scary) 
->Published: August 8th 2021 
->feat. [[ExploringWithJosh]], [[Seth Borden]], [[Steve Brodt]] and [[Dylan Stevens]] 
->[[Sam Golbach]] / [[Colby Brock]]
-
->[!Quick Summary]
->**Entities/Spirits**:
 >- [[Sara Johnson]] 
 >- [[John Johnson]] 
 >- [[Woman in Black (unknown who, Wilson)]]
 >- [[Seven (entity)]]
 >- [[Wilson Kid (Wilson Castle)]] 
->———
->**Important Events**:
+>- [[Shadow Figures]]
+>- [[Seven (entity)]])
+>
+>**Important Events:**
 >- Steve explains that there is an entity following him identifying as „Seven“
 >- Colby snaps a picture in the mirror in Sara Johnson‘s bedroom, capturing a face behind Josh 
 >- Seth kept seeing shadow figures 
->———
->**Patterns**:
+>
+>**Patterns:**
 
 - The Johnsons built the house. 
 - Sara Johnson died shortly after the house was finished and John Johnson immediately sold it.  
