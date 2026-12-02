@@ -9,12 +9,12 @@
 
 (*AGAIN after consideration here is the full fucking session*)
 
-Borden 
+[[Seth Borden|Borden]] 
 Door 
 Watching 
 There's a group 
 Expect much 
-To meet a Borden 
+To meet a [[Seth Borden|Borden]] 
 You are the one 
 [[One]]
 This journey 
@@ -29,7 +29,7 @@ Don't intervene
 War 
 Same 
 [[Seven]]
-Borden 
+[[Seth Borden|Borden]] 
 [[Seth Borden|Seth]] 
 [[Sam Golbach|Sam]] 
 [[Sam Golbach|Sam]]  
@@ -43,7 +43,7 @@ All of us
 ###### Notes that [[Lena B.|Lena]] aside
 - *It likes the EMF*
 - *[[Sam‘s Attachment]] has something to do with Conjuring* 
-- *Seth's gonna be important* 
+- *[[Seth Borden|Seth]]'s gonna be important* 
 - *It's means the basement at the Conjuring* 
 - *All of these spirits are with SnC* 
 - *[[Sam Golbach|Sam]] DID NOT get his attachment at the Neidpath, instead he got it at the ship*

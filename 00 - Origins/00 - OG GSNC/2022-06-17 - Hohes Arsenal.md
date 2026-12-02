@@ -4,7 +4,7 @@
 
 While [[Lena B.]] and I were at the [[Hohes Arsenal]] we did an [[Estes Method]] sitting in the tree on the inner yard. The only important thing said during the entire session was:
 
-„Yes, after you told Jake“
+„Yes, after you told [[Jake Webber|Jake]]“
 
 This connects directly to [[Neidpath Castle Connection]] and [[Jake Webber]]. Though, I don‘t remember what question was asked.
 

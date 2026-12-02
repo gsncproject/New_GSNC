@@ -88,7 +88,7 @@ My future
 Come on 
 [[Lucy]]
 
-Borden 
+[[Seth Borden|Borden]] 
 Hurry 
 Easy 
 You understand 

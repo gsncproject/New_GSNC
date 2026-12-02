@@ -2,7 +2,7 @@
 
 Medium 
 Mary 
-Sam and ?
+[[Sam Golbach|Sam]] and ?
 I witch 
 How 
 Germany 
@@ -10,13 +10,13 @@ Germany
 Dude
 Hello 
 She is here 
-Sam and Colby 
+[[Sam Golbach|Sam]] and [[Colby Brock|Colby]] 
 [[Colby Brock|Colby]]
 [[Sam Golbach|Sam]] 
 Shoots
 With the shadow 
 Go to be see 
-Find Sam 
+Find [[Sam Golbach|Sam]] 
 You can't hide 
 Team 
 Question 
@@ -37,7 +37,7 @@ My house
 Don't drink 
 Regret this 
 Feel 
-Borden 
+[[Seth Borden|Borden]] 
 He is here 
 A lie 
 Portal 
@@ -72,7 +72,7 @@ We don't taught her this
 Time 
 Name 
 Crack me 
-Sam and ?
+[[Sam Golbach|Sam]] and ?
 You won't regret talking 
 Keep calm 
 Queen Anne 
