@@ -1,4 +1,27 @@
-#vol_I #gsnc 
+---
+category: sam_and_colby
+last_updated: 2026-04-03
+status: finished
+tags:
+  - gsnc
+  - vol_I
+type: video
+---
+
+# Investigating MASSIVE Haunted Hos
+
+>[!information] 
+>**Title / URL:**
+>**Published:**
+>**Featuring:**
+>**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
+>**Series / Volume:**
+
+>[!Quick Summary] 
+>**Locations:**
+>**Entities / Spirits:**
+>**Important Events:**
+>**Patterns:**
 
 >[!information] 
 >https://youtu.be/JtJjHcvNvIQ?si=DIz8iDHrboGrENMp 
