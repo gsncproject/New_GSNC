@@ -42,4 +42,4 @@ type: person
 ### Related People 
 -   \[\[ \]\]
 ## Sources
-## Additional Note
+## Additional Notes

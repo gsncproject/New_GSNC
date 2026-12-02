@@ -8,11 +8,13 @@ tags:
 - personal
 type: person
 ---
-
 # Name or Agreed Alias
 
-> \[!information\] **Name / Alias:** **How We Know Each Other:**
-> **Relevant Shared Context:** **Archive Relevance:**
+>[!information] 
+>**Name / Alias:** 
+>**How We Know Each Other:**
+> **Relevant Shared Context:** 
+> **Archive Relevance:**
 
 > \[!Quick Overview\] Brief, neutral note explaining why this person is
 > referenced in the archive. Keep this limited to relevant shared
