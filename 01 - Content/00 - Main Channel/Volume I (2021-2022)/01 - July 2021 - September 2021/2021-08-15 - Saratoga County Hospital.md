@@ -7,7 +7,6 @@ tags:
   - vol_I
 type: video
 ---
-
 # Investigating MASSIVE Haunted Hospital (PEOPLE CAME IN!)
 
 >[!information] 
@@ -15,7 +14,7 @@ type: video
 >**Published:** August 15th, 2021 
 >**Featuring:** [[ExploringWithJosh]], [[Seth Borden]], [[Steve Brodt]] and [[Dylan Stevens]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:** N/A
+>**Series / Volume:** N/A / Volume I
 
 >[!Quick Summary] 
 >**Locations:** [[The Saratoga County Hospital]]

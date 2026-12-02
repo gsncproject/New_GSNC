@@ -14,7 +14,7 @@ type: video
 >**Published:** August 01st 2021 
 >**Featuring:** [[Seth Borden]], [[ExploringWithJosh]] and [[Scotty The Medium]] 
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:** N/A
+>**Series / Volume:** N/A / Volume I
 
 >[!Quick Summary] 
 >**Locations:** [[The Shanley Hotel]]
