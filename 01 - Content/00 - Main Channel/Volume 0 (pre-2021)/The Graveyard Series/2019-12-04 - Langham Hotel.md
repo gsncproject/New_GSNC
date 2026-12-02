@@ -12,13 +12,12 @@ type: video
 >[!information] 
 >**Title / URL:** [THE GRAVEYARD: The Night That Changed Us Forever... (FULL MOVIE)](https://youtu.be/jMonTLNCGfI?si=Cz3sUb748drJu7aL)
 >**Published:** December 4th, 2019 
->**Featuring:** [[Corey Scherer]] and [[Jake Webber]]
+>**Featuring:** [[Corey Scherer]] and [[Jake Webber]] (and [[John Fraiser]] and R)
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
 >**Series / Volume:** UK Series 
 
 >[!Quick Summary] 
 >**Location:** [[The Langham Hotel]]
->**People:**
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

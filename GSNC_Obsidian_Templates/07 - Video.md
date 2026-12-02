@@ -19,7 +19,6 @@ type: video
 
 >[!Quick Summary] 
 >**Locations:**
->**People:**
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
