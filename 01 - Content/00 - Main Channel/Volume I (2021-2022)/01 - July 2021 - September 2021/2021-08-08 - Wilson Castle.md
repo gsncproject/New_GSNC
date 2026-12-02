@@ -7,7 +7,6 @@ tags:
   - "#vol_I"
 type: video
 ---
-
 # OVERNIGHT in USA's Most Haunted Castle (scary)
 
 >[!information] 
