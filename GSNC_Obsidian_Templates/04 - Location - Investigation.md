@@ -1,19 +1,22 @@
 ---
 category: investigation_location
-created: YYYY-MM-DD
 last_updated: YYYY-MM-DD
 status: in_progress
 tags:
-- location
-- gsnc
+  - location
+  - gsnc
 type: location
 ---
-
 # Location Name
 
-> \[!information\] **Name:** **Location Type:** **City / Region:**
-> **Country:** **Current Use / Status:** **Public Website:** **Sam &
-> Colby Visit:** Yes / No / Unconfirmed
+>[!information] 
+>**Name:** 
+>**Location Type:** 
+>**City / Region:**
+>**Country:** 
+>**Current Use / Status:** 
+>**Public Website:** 
+>**Sam & Colby Visit:** Yes / No / Unconfirmed
 
 > \[!Quick Overview\] Brief description of the location and why it is
 > relevant to the archive. Do not include private access details or

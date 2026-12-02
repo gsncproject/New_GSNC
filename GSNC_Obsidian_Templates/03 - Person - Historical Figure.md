@@ -1,12 +1,11 @@
 ---
 category: historical_figure
-created: YYYY-MM-DD
 last_updated: YYYY-MM-DD
 status: in_progress
 tags:
-- person
-- history
-- gsnc
+  - person
+  - history
+  - gsnc
 type: person
 ---
 # Full Name
