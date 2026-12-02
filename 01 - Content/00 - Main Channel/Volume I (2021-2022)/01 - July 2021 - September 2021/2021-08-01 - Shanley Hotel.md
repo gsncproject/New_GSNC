@@ -1,7 +1,7 @@
 ---
 category: sam_and_colby
 last_updated: 2026-04-03
-status: in_progress
+status: finished
 tags:
   - gsnc
   - vol_I
