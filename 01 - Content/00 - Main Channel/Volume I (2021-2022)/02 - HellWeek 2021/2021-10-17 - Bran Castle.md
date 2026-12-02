@@ -18,29 +18,17 @@ type: video
 >**Series / Volume:** HellWeek21 / Volume I
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Bran Castle]]
 >**Entities / Spirits:**
->**Important Events:**
->**Patterns:**
-
->[!information] 
->https://youtu.be/YVGwnroncDY?si=AOvs5NZ6BGnof50C 
->Title: Our Horrifying Night at Haunted DRACULA'S CASTLE (Real Vampire) 
->Published: October 17th 2021 
->feat. [[Nate Hardy]] 
->[[Sam Golbach]] / [[Colby Brock]]
-
->[!Quick Summary]
->**Entities/Spirits**:
 >- [[Strigoi]] 
 >- [[Vlad the Impaler]] (possibly)
 >- Trapped Spirits 
->———
->**Important Events**:
+>
+>**Important Events:**
 >- Whoever they‘re talking to reacts with „It feels good“ to Colby dripping pond water on the floor 
 >- The more death/dead gets mentioned the more activity appears to happen 
->———
->**Patterns**:
+>**Patterns:**
+
 
 - Vlad the Impaler was executed there
 - They find a giant ass owl
