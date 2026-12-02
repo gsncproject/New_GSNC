@@ -12,14 +12,25 @@ type: video
 >[!information] 
 >**Title / URL:** [Our Unforgettable Haunted Experience | Shanley Hotel](https://youtu.be/MXLtFE0MiiU?si=Kl5mK_03BVa799T1)
 >**Published:** August 01st 2021 
->**Featuring:** [[Seth Borden]], [[ExploringWithJosh]] and [[Scotty The Medium]]
+>**Featuring:** [[Seth Borden]], [[ExploringWithJosh]] and [[Scotty The Medium]] 
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** N/A
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Shanley Hotel]]
 >**Entities / Spirits:**
+>- [[Henry (Shanley Hotel)]]
+>- [[TJ (Shanley Hotel)]]
+>- [[Jessica (child?)]] 
+>- [[Frank (Shanley Hotel)]]
+>- [[Maddie (Shanley Hotel)]]
+>- [[Anna (Shanley Hotel)]]
+>- [[Rosie (Shanley Hotel)]]
+>- [[Adam (Shanley Hotel)]]
+>- [[Beatrice Shanley]]
+>
 >**Important Events:**
+>
 >**Patterns:**
 
 >[!information]
