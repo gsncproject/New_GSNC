@@ -10,8 +10,12 @@ type: video
 
 # Video Title
 
-> \[!information\] **Title:** **URL:** **Published:** **Featuring:**
-> \[\[ \]\] **Sam / Colby:** \[\[Sam Golbach\]\] / \[\[Colby Brock\]\]
+>[!information] 
+>**Title:** 
+>**URL:** 
+>**Published:**
+>**Featuring:**
+>**Sam / Colby:** [[Sam Golbach\]] / [[Colby Brock]]
 > **Series / Volume:**
 
 > \[!Quick Summary\] **Locations:** \[\[ \]\] **People:** \[\[ \]\]
