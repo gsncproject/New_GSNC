@@ -16,12 +16,15 @@ type: video
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach\]] / [[Colby Brock]]
-> **Series / Volume:**
+>**Series / Volume:**
 
-> \[!Quick Summary\] **Locations:** \[\[ \]\] **People:** \[\[ \]\]
-> **Entities / Spirits:** \[\[ \]\] **Important Events:** -
+>[!Quick Summary] 
+>**Locations:**
+>**People:**
+>**Entities / Spirits:**
+>**Important Events:** -
 >
-> ## **Patterns:**
+>**Patterns:**
 
 ------------------------------------------------------------------------
 
