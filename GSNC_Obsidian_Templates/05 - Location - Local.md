@@ -5,6 +5,7 @@ status: in_progress
 tags:
   - location
   - local_research
+  - gsnc
 type: location
 ---
 # Location Name
@@ -31,12 +32,8 @@ type: location
 -   **Observation:**
 -   **Possible explanations:**
 ### Associated People
--   \[\
-
-### Related Locations
-
--   \[\[ \]\]
-
-## \### Sources
-
-## \### Additional Notes
+- 
+### Related Locations 
+- 
+## Sources 
+## Additional Notes

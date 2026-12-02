@@ -1,11 +1,10 @@
 ---
 category: historical_site
-created: YYYY-MM-DD
 last_updated: YYYY-MM-DD
 status: in_progress
 tags:
-- location
-- history
+  - location
+  - history
 type: location
 ---
 
