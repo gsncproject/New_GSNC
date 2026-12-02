@@ -25,18 +25,10 @@ type: location
 ## Historical Background 
 ## Original Purpose & Use 
 ### Important Events  
-### Associated Historical Figures
-
--   \[\[ \]\]
-
-## \### Changes Over Time
-
-## \### Current Status
-
-### Related Investigations
-
--   \[\[ \]\]
-
-## \### Sources
-
-## \### Additional Notes
+### Associated Historical Figures 
+- 
+## Changes Over Time 
+### Related Investigations 
+- 
+## Sources 
+## Additional Notes
