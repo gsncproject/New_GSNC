@@ -17,7 +17,7 @@ type: person
 >**Occupation**: YouTuber / Paranormal Investigator
 >**Nationality**: American
 >**Date of Birth**: November 27th, 1996
- >**Known For**: 
+ >**Known For**: Being part of the duo Sam and Colby 
 >**Active Since**: 
 >**Official Links:**
 
