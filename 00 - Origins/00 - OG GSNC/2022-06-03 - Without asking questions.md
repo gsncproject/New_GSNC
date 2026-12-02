@@ -24,7 +24,7 @@ The calls
 Everywhere
 He
 Who I?
-Borden 
+[[Seth Borden|Borden]] 
 [[Nate Hardy|Nate]] 
 I am
 You *4x*
