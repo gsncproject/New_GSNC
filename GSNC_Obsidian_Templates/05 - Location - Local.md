@@ -14,8 +14,9 @@ type: location
 >**Location Type:** 
 >**Town / City:**
 >**Region:** 
->**Country:** **Current Status / Use:** **Public Access:**
-> (only if verified)
+>**Country:** 
+>**Current Status / Use:** 
+>**Public Access:** (only if verified)
 
 > \[!Quick Overview\] Brief description of the place and why it is
 > included in your local research.
