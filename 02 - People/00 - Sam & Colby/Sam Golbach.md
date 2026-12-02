@@ -5,7 +5,7 @@ aliases:
 ---
 #person #gsnc 
 
-# {{Name}}
+# Sam Golbach
 #### Basic Info:
 
 #### Appeared in:
