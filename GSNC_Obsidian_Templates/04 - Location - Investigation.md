@@ -25,24 +25,12 @@ type: location
 ### Sam & Colby Appearances
 ## Other Investigations 
 ### Reported Paranormal Activity 
-## Record as reports or claims, not established fact.
-
 ### Associated People
-
--   \[\[ \]\]
-
-### Associated Entities
-
--   \[\[ \]\]
-
-### Related Events
-
--   \[\[ \]\]
-
+- 
+### Associated Entities 
+- 
+### Related Events 
+- 
 ### Personal Observations
-
-## Separate direct observations from interpretations.
-
-## \### Sources
-
-## \### Additional Notes
+## Sources 
+## Additional Notes
