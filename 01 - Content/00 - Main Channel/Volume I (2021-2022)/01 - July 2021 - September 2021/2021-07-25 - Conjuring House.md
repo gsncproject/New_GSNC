@@ -15,11 +15,16 @@ type: video
 >**Published:** July 25th 2021 
 >**Featuring:** [[Stas Silver]], [[Katrina Stuart]], [[Amanda Raye]], [[Cory Heinzen]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:** 
+>**Series / Volume:** N/A
 
 >[!Quick Summary] 
->**Locations:**
->**Entities / Spirits:**
+>**Locations:** [[The Conjuring House]] 
+>**Entities / Spirits:** 
+>- Kid mimic (?)
+>- Soldier Spirits  
+>- Children Spirits 
+>- [[Beelzebub (Conjuring)]]  
+>- [[Bathsheeba Sherman]]
 >**Important Events:**
 >**Patterns:**
 
