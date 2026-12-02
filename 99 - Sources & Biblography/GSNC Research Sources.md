@@ -71,3 +71,7 @@
 - [TikTok: Little Devil Theory](https://vm.tiktok.com/ZGdXvsK59/) 
 - [TikTok: Personal Experience vs. Farrar Elementary School](https://vm.tiktok.com/ZGd4LDrco/) 
 - [Michael the Stonemason (Crescent Hotel)](https://onlyinark.com/places-and-travel/touched-by-a-ghost-a-spine-tingling-true-story-of-the-crescent-hotel/) 
+- [Sam and Colby](https://youtube.com/@samandcolby?si=f4FxUJn9jILfV9gx)
+- [Sam and Colby React](https://youtube.com/@samandcolbyreacts?si=LQJrgOKVe8Pf-bW7)
+- [Sam and Colby Top Videos](https://youtube.com/@samandcolbyreacts?si=LQJrgOKVe8Pf-bW7)
+- [Colby Brock](https://youtube.com/@colbybrock?si=FHwx1Lk1SoUtx4mc)
