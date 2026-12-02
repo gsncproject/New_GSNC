@@ -14,23 +14,14 @@ type: entity
 >**Associated Location(s):**
 >**First Mentioned In:** 
 >**Associated People:**
-> \]\] **Source of Report:**
+>**Source of Report:**
 
-> \[!Quick Overview\] Summarize how this entity is described in the
-> source material. This note documents reports and claims; it does not
-> establish that a spirit or entity exists.
+>[!Quick Overview] 
+>Summarize how this entity is described in the source material. This note documents reports and claims; it does not establish that a spirit or entity exists.
 
-------------------------------------------------------------------------
-
-## \### Reported Identity / Description
-
-## \### Reported History
-
+## Reported Identity / Description 
+## Reported History
 ### Reported Activity
-
-  Date   Location   Report / Claim   Source
-  ------ ---------- ---------------- --------
-                                     
 
 ### Appearances in Sam & Colby Content
 
