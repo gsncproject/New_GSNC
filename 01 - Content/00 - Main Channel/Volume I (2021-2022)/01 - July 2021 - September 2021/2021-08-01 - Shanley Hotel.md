@@ -11,8 +11,8 @@ type: video
 
 >[!information] 
 >**Title / URL:** [Our Unforgettable Haunted Experience | Shanley Hotel](https://youtu.be/MXLtFE0MiiU?si=Kl5mK_03BVa799T1)
->**Published:**
->**Featuring:**
+>**Published:** August 01st 2021 
+>**Featuring:** [[Seth Borden]], [[ExploringWithJosh]] and [[Scotty The Medium]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
 >**Series / Volume:**
 
