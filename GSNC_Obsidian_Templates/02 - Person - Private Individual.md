@@ -4,8 +4,9 @@ created: YYYY-MM-DD
 last_updated: YYYY-MM-DD
 status: in_progress
 tags:
-- person
-- personal
+  - person
+  - personal
+  - gsnc
 type: person
 ---
 # Name or Agreed Alias
@@ -27,9 +28,9 @@ type: person
 ## Sources / Consent Notes 
 ## Additional Notes
 
-**Last Updated:** YYYY-MM-DD
 
-> \[!privacy\] Privacy reminder Keep this note minimal. Do not record
+>[!privacy] 
+> Privacy reminder Keep this note minimal. Do not record
 > private contact details, home addresses, sensitive personal
 > information, private conversations, or personal details the individual
 > has not agreed to share. Use an alias if appropriate.
