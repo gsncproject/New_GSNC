@@ -19,7 +19,7 @@ type: person
 >**Date of Birth**: November 27th, 1996
  >**Known For**: Being part of the duo Sam and Colby / Ghost Hunting
 >**Active Since**: October 28th, 2014 (YouTube)
->**Official Links:** [Sam Golbach](https://youtube.com/@samgolbach?si=KslhaFjYvmifaThI) / [Sam and Colby React](https://youtube.com/@samandcolbyreacts?si=LQJrgOKVe8Pf-bW7) / [Sam and Colby Top Videos](https://youtube.com/@samandcolbyreacts?si=LQJrgOKVe8Pf-bW7) / 
+>**Official Links:** [Sam Golbach](https://youtube.com/@samgolbach?si=KslhaFjYvmifaThI) / [Sam and Colby](https://youtube.com/@samandcolby?si=f4FxUJn9jILfV9gx) / [Sam and Colby React](https://youtube.com/@samandcolbyreacts?si=LQJrgOKVe8Pf-bW7) / [Sam and Colby Top Videos](https://youtube.com/@samandcolbyreacts?si=LQJrgOKVe8Pf-bW7) / 
 
 >[!Quick Overview] 
 >Brief introduction: who this person is, what they
