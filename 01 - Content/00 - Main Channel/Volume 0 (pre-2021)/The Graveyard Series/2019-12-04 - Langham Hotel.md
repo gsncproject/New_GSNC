@@ -11,8 +11,8 @@ type: video
 
 >[!information] 
 >**Title / URL:** [THE GRAVEYARD: The Night That Changed Us Forever... (FULL MOVIE)](https://youtu.be/jMonTLNCGfI?si=Cz3sUb748drJu7aL)
->**Published:**
->**Featuring:**
+>**Published:** December 4th, 2019 
+>**Featuring:** [[Corey Scherer]] and 
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
 >**Series / Volume:**
 
