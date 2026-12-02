@@ -5,6 +5,7 @@ status: in_progress
 tags:
   - location
   - history
+  - gsnc
 type: location
 ---
 
