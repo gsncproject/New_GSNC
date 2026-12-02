@@ -19,25 +19,13 @@ type: person
 >[!Quick Overview] 
 >Brief, neutral note explaining why this person is referenced in the archive. Keep this limited to relevant shared activities.
 
-------------------------------------------------------------------------
-
-## \### Shared Activities
-
-### Shared Investigations / Projects
-
-  Date   Activity   Related Note
-  ------ ---------- --------------
-                    
-
-## \### Relevant Connections
-
+## Shared Activities
+### Shared Investigations / Projects 
+## Relevant Connections 
 ### Related Notes
-
--   \[\[ \]\]
-
-## \### Sources / Consent Notes
-
-## \### Additional Notes
+-  
+## Sources / Consent Notes 
+## Additional Notes
 
 **Last Updated:** YYYY-MM-DD
 
