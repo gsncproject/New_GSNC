@@ -8,10 +8,10 @@ tags:
 type: video
 ---
 
-# Video Title
+# OVERNIGHT in USA's Most Haunted Castle (scary)
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [OVERNIGHT in USA's Most Haunted Castle (scary)](https://youtu.be/nOsSHug9uBw?si=D0BAjqIGGnaEyXgs)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
