@@ -20,27 +20,15 @@ type: video
 >[!Quick Summary] 
 >**Locations:** [[The Saratoga County Hospital]]
 >**Entities / Spirits:**
->**Important Events:**
->**Patterns:**
-
->[!information] 
->https://youtu.be/JtJjHcvNvIQ?si=DIz8iDHrboGrENMp 
->Title: Investigating MASSIVE Haunted Hospital (PEOPLE CAME IN!) 
->Published: August 15th 2021 
->feat. [[ExploringWithJosh]], [[Seth Borden]], [[Steve Brodt]] and [[Dylan Stevens]] 
->[[Sam Golbach]] / [[Colby Brock]]
-
->[!Quick Summary]
->**Entities/Spirits**:
 >- [[Charlie (Saratoga)]]
 >- [[Kid (unnamed, Saratoga)]]
->———
->**Important Events**:
+>
+>**Important Events:**
 >- Colby does the Homestead Challenge 
 >- Sam hears a possibly disembodied voice saying „No“
 >- They scare a group of guys
->———
->**Patterns**:
+>
+>**Patterns:**
 
 ## Facts:
 - It was a hospital for tuberculosis.
