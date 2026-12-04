@@ -20,8 +20,18 @@ aliases:
 >**Series / Volume:** The Attachment / Volume I
 
 >[!Quick Summary] 
->**Locations:**
->**Entities / Spirits:**
+>**Locations:** [[The Stanley Hotel]]
+>**Entities / Spirits:** 
+>- [[F.O Stanley]] 
+>- [[Flora Stanley]] 
+>- [[Elizabeth Wilson]] 
+>- [[Lucy]] (Minion)
+>- [[Hell Hounds]] 
+>- [[Paul (the janitor)]]
+>- [[Dennis (Stanley Hotel)]]
+>- [[Eddie (Stanley Hotel)]]
+>- [[Jackie (unknown, Stanley Hotel)]]
+>
 >**Important Events:**
 >**Patterns:**
 
