@@ -1,17 +1,20 @@
 ---
 category: sam_and_colby
 last_updated: 2026-10-25
-status: in_progress
+status: finished
 tags:
   - gsnc
+  - vol_I
+  - theattachment
 type: video
 aliases:
+  - Demonic Attachment at Canada‘s Most Haunted Fortess
 ---
 
-# Video Title
+# Demonic Attachment at Canada‘s Most Haunted Fortess
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [Demonic Attachment at Canada‘s Most Haunted Fortess]()
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
