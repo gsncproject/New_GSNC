@@ -1,4 +1,28 @@
-#HellWeek21 #vol_I #gsnc 
+---
+category: sam_and_colby
+last_updated: 2026-04-03
+status: in_progress
+tags:
+  - gsnc
+  - vol_I
+  - HellWeek21
+type: video
+---
+
+# Video Title
+
+>[!information] 
+>**Title / URL:**
+>**Published:**
+>**Featuring:**
+>**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
+>**Series / Volume:**
+
+>[!Quick Summary] 
+>**Locations:**
+>**Entities / Spirits:**
+>**Important Events:**
+>**Patterns:**
 
 >[!information] 
 >https://youtu.be/tpGTmZAhzCo?si=hHgyZi8FC3XLR0eE 
