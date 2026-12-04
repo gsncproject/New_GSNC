@@ -1,18 +1,20 @@
 ---
 category: sam_and_colby
 last_updated: 2026-05-23
-status: in_progress
+status: finished
 tags:
   - gsnc
+  - vol_I
 type: video
 aliases:
+  - Our Demonic Encounter at Haunted Sallie House
 ---
 
-# Video Title
+# Our Demonic Encounter at Haunted Sallie House
 
 >[!information] 
->**Title / URL:**
->**Published:**
+>**Title / URL:** [Our Demonic Encounter at Haunted Sallie House](https://youtu.be/0bqwiR871KU?is=BtS07CGtRO_nCmTR)
+>**Published:** December 
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
 >**Series / Volume:**
