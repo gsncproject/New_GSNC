@@ -4,15 +4,18 @@ last_updated: 2026-09-20
 status: finished
 tags:
   - gsnc
+  - vol_I
+  - HellWeek21
 type: video
 aliases:
+  - Overnight in Haunted Waverly Hills Sanatorium
 ---
 
-# Video Title
+# Overnight in Haunted Waverly Hills Sanatorium 
 
 >[!information] 
->**Title / URL:**
->**Published:**
+>**Title / URL:** [Overnight in Haunted Waverly Hills Sanatorium](https://youtu.be/Hw-7thyvCSA?is=8lYypWTItcdw0InQ)
+>**Published:** O
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
 >**Series / Volume:**
