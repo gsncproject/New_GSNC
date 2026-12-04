@@ -5,6 +5,7 @@ status: in_progress
 tags:
   - gsnc
 type: video
+aliases:
 ---
 
 # Video Title
