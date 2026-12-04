@@ -29,29 +29,12 @@ aliases:
 >- [[Paul Smith]] 
 >
 >**Important Events:**
->**Patterns:**
-
->[!Information]
->https://youtu.be/aUrKlUD5NcY?si=aC3TSEUlv_OOV5eL 
->Title: ALONE in The Real Conjuring House | Sam and Colby  
->Published: October 31st 2021 
->feat. [[Seth Borden]] and [[ExploringWithJosh]]
->[[Sam Golbach]] / [[Colby Brock]]
-
->[!Quick Summary]
->**Entities/Spirits**:
->- [[James (Conjuring)]]
->- [[John (unknown, Conjuring)]]
->- [[Maggie (unknown, Conjuring)]]
->- [[Paul Smith]] 
->———
->**Important Events**:
 >- In the Birthing Room are „Amanda“ and „Scotty“ written in flour 
 >- There is a pentagram on the tombstone of a soldier named James 
 >- During the double Estes Method it seems like Colby was answering Joshs questions while Sam answered Seths (should be the other way around)
 >- After Colby comes out of the basement after his „challenge“ the door is locked once more 
->———
->**Patterns**:
+>
+>**Patterns:**
 
 - The first thing Cory tells them when they arrive is that they are fucked.
 - Last time Seth only lasted 30sec in the basement because he was grabbed from behind by something.
