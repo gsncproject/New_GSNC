@@ -10,7 +10,7 @@ tags:
   - person
 type: person
 ---
-# Full Name
+# Sam Golbach
 >[!information] 
 >**Full Name**: Samuel John Golbach 
 >**Known As**: Sam Golbach 
