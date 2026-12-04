@@ -9,7 +9,6 @@ tags:
 type: video
 aliases:
 ---
-
 # Video Title
 
 >[!information] 
@@ -17,10 +16,10 @@ aliases:
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** The Attachment / Volume I
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The West Virginia State Penitentiary]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
