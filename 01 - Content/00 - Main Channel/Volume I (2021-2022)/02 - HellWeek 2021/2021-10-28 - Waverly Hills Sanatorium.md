@@ -15,14 +15,24 @@ aliases:
 
 >[!information] 
 >**Title / URL:** [Overnight in Haunted Waverly Hills Sanatorium](https://youtu.be/Hw-7thyvCSA?is=8lYypWTItcdw0InQ)
->**Published:** O
->**Featuring:**
+>**Published:** October 28th, 2021
+>**Featuring:** [[Stas Silver]], [[Katrina Stuart]], [[Steve Brodt]] and [[Dylan Stevens]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** HellWeek21 / Volume I
 
 >[!Quick Summary] 
->**Locations:**
->**Entities / Spirits:**
+>**Locations:** [[The Waverly Hills Sanatorium]]
+>**Entities / Spirits:** 
+>- [[Timmy (Waverly Hills)]]
+>- [[Creeper]]
+>- [[Shadow Figures]]
+>- [[Doppelgänger]]
+>- [[Poltergeists]]
+>- [[William (Waverly Hills)]]
+>- [[Steve (Waverly Hills)]]
+>- [[Mary Hillenburg]]
+>- [[David (Waverly)]]
+>
 >**Important Events:**
 >**Patterns:**
 
