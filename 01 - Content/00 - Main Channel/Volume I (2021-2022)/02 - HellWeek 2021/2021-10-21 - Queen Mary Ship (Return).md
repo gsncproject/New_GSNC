@@ -13,14 +13,15 @@ type: video
 
 >[!information] 
 >**Title / URL:** [Returning to Queen Mary Room B340 | The Night That Changed Our Lives](https://youtu.be/Oej8jDlMmpY?is=13N0AmpcIrZ7cCC7)
->**Published:** October 
->**Featuring:**
+>**Published:** October 21st, 2021 
+>**Featuring:** [[Amanda Raye]], [[Katrina Stuart]], [[DangMattSmith]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** HellWeek21 / Volume I
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Queen Mary Ship]]
 >**Entities / Spirits:**
+>
 >**Important Events:**
 >**Patterns:**
 
