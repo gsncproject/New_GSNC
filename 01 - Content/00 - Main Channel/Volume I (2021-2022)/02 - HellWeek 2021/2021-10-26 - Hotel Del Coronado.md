@@ -14,15 +14,17 @@ aliases:
 # The Night We‘ll Never Forget.. | Haunted Hotel Del Coronado
 
 >[!information] 
->**Title / URL:** [The Night We‘ll Never Forget.. | Haunted Hotel Del Coronado]()
->**Published:**
->**Featuring:**
+>**Title / URL:** [The Night We‘ll Never Forget.. | Haunted Hotel Del Coronado](https://youtu.be/JQqCr02oM6s?is=xdJjZ1lYfXM-HStS)
+>**Published:** October 26th, 2021
+>**Featuring:** [[FazeRug]] and [[Amanda Raye]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
 >**Series / Volume:**
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Hotel Del Coronado]]
 >**Entities / Spirits:**
+>- [[Kate Morgan]]
+>
 >**Important Events:**
 >**Patterns:**
 
