@@ -19,16 +19,9 @@ type: video
 >**Series / Volume:** HellWeek21 / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Odessa Catacomb]]
->**Entities / Spirits:**
->**Important Events:**
->**Patterns:**
-
->[!information] 
->https://youtu.be/tpGTmZAhzCo?si=hHgyZi8FC3XLR0eE 
->Title: Terrifying Ritual in World’s Largest Catacombs 
->Published: October 19th 2021 
->feat. [[Nate Hardy]]
->[[Sam Golbach]] / [[Colby Brock]]
+>**Locations:** [[The Odessa Catacombs]]
+>**Entities / Spirits:** N/A
+>**Important Events:** N/A
+>**Patterns:** N/A
 
 There didn't happen much but it's  mention worthy that it is indeed weird what happened with the candles and the cloak.
