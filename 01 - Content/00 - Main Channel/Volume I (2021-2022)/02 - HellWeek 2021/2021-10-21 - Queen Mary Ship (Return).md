@@ -34,28 +34,6 @@ type: video
 >
 >**Patterns:**
 
->[!Information]
->https://youtu.be/Oej8jDlMmpY?is=13N0AmpcIrZ7cCC7
->Title: Returning to Queen Mary Room B340 | The Night That Changed Our Lives
->Published: October 21st 2021 
->feat. [[Amanda Raye]], [[Katrina Stuart]] and [[DangMattSmith]]
->[[Sam Golbach]] / [[Colby Brock]]
-
->[!Quick Summary]
->**Entities/Spirits**:
->- [[John (Queen Mary Ship)]]
->- [[Cook (Queen Mary Ship)]]
->- [[White Lady (Queen Mary Ship)]]
->- [[Navy Blue Man (Queen Mary Ship)]]
->- [[Shadow Figures]]
->- [[Jackie (Queen Mary Ship)]]
->- [[Egregore]]
->———
->**Important Events**:
->- The 30min being deleted by what seems to be the entity they were talking to
->———
->**Patterns**:
-
 DIE FOR YOU BY THE SEIGE???? (One of my faves btw)
 
 They have the whole ship for themselves due to it being closed off for the public because it might be sinking.

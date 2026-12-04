@@ -6,6 +6,8 @@ tags:
   - gsnc
   - vol_I
 type: video
+aliases:
+  - The Night We Talked To Demons. | REAL Conjuring House
 ---
 # The Night We Talked To Demons. | REAL Conjuring House 
 
