@@ -1,7 +1,7 @@
 ---
 category: sam_and_colby
 last_updated: 2026-04-03
-status: in_progress
+status: finished
 tags:
   - gsnc
   - vol_I
@@ -13,13 +13,13 @@ type: video
 
 >[!information] 
 >**Title / URL:** [Terrifying Ritual in World's Largest Catacombs](https://youtu.be/tpGTmZAhzCo?si=hHgyZi8FC3XLR0eE)
->**Published:**
->**Featuring:**
+>**Published:** October 19th, 2021 
+>**Featuring:** [[Nate Hardy]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** HellWeek21 / Volume I
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Odessa Catacomb]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
