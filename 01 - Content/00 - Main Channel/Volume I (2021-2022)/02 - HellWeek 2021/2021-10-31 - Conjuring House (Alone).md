@@ -21,8 +21,13 @@ aliases:
 >**Series / Volume:** HellWeek21 / Volume I
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Conjuring House]]
 >**Entities / Spirits:**
+>- [[James (Conjuring)]]
+>- [[John (unknown, Conjuring)]]
+>- [[Maggie (unknown, Conjuring)]]
+>- [[Paul Smith]] 
+>
 >**Important Events:**
 >**Patterns:**
 
