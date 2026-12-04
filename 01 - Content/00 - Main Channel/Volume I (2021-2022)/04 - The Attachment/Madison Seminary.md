@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** The Attachment / Volume I
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Madison Seminary]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
