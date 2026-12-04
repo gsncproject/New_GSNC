@@ -1,4 +1,30 @@
-#HellWeek21 #gsnc #vol_I 
+---
+category: sam_and_colby
+last_updated: 2026-07-28
+status: finished
+tags:
+  - gsnc
+  - vol_I
+  - HellWeek21
+type: video
+aliases:
+  - "We Hunted the Devil of Appalachia: It Found Us"
+---
+
+# We Hunted the Devil of Appalachia: It Found Us
+
+>[!information] 
+>**Title / URL:**
+>**Published:**
+>**Featuring:**
+>**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
+>**Series / Volume:**
+
+>[!Quick Summary] 
+>**Locations:**
+>**Entities / Spirits:**
+>**Important Events:**
+>**Patterns:**
 
 >[!Information] 
 >https://youtu.be/Uxpdha_qMO4?is=J0vHxDnb2eZRWaiR 
