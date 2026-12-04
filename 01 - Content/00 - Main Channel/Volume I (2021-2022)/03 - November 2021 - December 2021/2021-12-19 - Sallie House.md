@@ -9,18 +9,17 @@ type: video
 aliases:
   - Our Demonic Encounter at Haunted Sallie House
 ---
-
 # Our Demonic Encounter at Haunted Sallie House
 
 >[!information] 
 >**Title / URL:** [Our Demonic Encounter at Haunted Sallie House](https://youtu.be/0bqwiR871KU?is=BtS07CGtRO_nCmTR)
->**Published:** December 
->**Featuring:**
+>**Published:** December 19th, 2021
+>**Featuring:** [[Nate Hardy]] and [[Seth Borden]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** N/A / Volume I
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Sallie House]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
