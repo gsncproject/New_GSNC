@@ -18,10 +18,10 @@ aliases:
 >**Published:** October 24th, 2021 
 >**Featuring:** [[ExploringWithJosh]] and [[Seth Borden]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:** 
+>**Series / Volume:** HellWeek21 / Volume I
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Pine Barren]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
