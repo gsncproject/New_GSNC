@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** N/A / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Vill]]
+>**Locations:** [[The Villisca Axe Murder House]] 
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
