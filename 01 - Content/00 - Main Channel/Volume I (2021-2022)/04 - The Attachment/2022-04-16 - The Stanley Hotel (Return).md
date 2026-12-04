@@ -14,10 +14,10 @@ aliases:
 
 >[!information] 
 >**Title / URL:** [THE STANLEY: USA's Most Haunted Hotel (Our Return) ](https://youtu.be/Ap7ZhpR2H9s?is=eVadPrIcfNIqLd23)
->**Published:** 
->**Featuring:**
+>**Published:** April 16th, 2022
+>**Featuring:** [[Mackie Albertson]], [[Amanda Raye]] and [[Connor Randall]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** The Attachment / Volume I
 
 >[!Quick Summary] 
 >**Locations:**
