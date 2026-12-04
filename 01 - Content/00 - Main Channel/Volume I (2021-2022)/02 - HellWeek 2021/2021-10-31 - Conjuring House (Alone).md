@@ -14,11 +14,11 @@ aliases:
 # ALONE in The Real Conjuring House | Sam and Colby
 
 >[!information] 
->**Title / URL:** [ALONE in The Real Conjuring House | Sam and Colby]()
->**Published:**
->**Featuring:**
+>**Title / URL:** [ALONE in The Real Conjuring House | Sam and Colby](https://youtu.be/aUrKlUD5NcY?si=aC3TSEUlv_OOV5eL)
+>**Published:** October 31st, 2021 
+>**Featuring:** [[Seth Borden]] and [[ExploringWithJosh]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** HellWeek21 / Volume I
 
 >[!Quick Summary] 
 >**Locations:**
