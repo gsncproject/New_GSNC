@@ -9,11 +9,11 @@ tags:
 type: video
 ---
 
-# Returning to Queen Mary Room B340
+# Returning to Queen Mary Room B340 | The Night That Changed Our Lives 
 
 >[!information] 
->**Title / URL:**
->**Published:**
+>**Title / URL:** [Returning to Queen Mary Room B340 | The Night That Changed Our Lives](https://youtu.be/Oej8jDlMmpY?is=13N0AmpcIrZ7cCC7)
+>**Published:** October 
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
 >**Series / Volume:**
