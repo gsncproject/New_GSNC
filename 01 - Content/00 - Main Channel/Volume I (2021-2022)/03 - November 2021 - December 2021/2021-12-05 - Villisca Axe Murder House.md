@@ -21,18 +21,6 @@ aliases:
 >[!Quick Summary] 
 >**Locations:** [[The Villisca Axe Murder House]] 
 >**Entities / Spirits:**
->**Important Events:**
->**Patterns:**
-
->[!Information]
->https://youtu.be/_nu1-II8klI?is=NYQLl1mpQQLULu46
->Title: Our Haunted Night at Villisca Axe Murder House (SOLVED)
->Published: December 5th 2021 
->feat. [[Nate Hardy]] and [[Seth Borden]] 
->[[Sam Golbach]] / [[Colby Brock]] 
-
->[!Quick Summary]
->Entities/Spirits:
 >- [[Shadow Figures]]
 >- [[Josiah Moore]]
 >- [[Sarah Moore]]
@@ -46,12 +34,12 @@ aliases:
 >- [[Reverend George Kelly]]
 >- [[Paul Miller]]
 >- ([[Egregore]])
->———
->Important Events:
+>
+>**Important Events:**
 >- The house is known to be manipulative
 >- Throughout the investigation they were pointed in different directions as to who the killer might be/is
->———
->Patterns:
+>
+>**Patterns:**
 
 - Seth explains that he felt, as they went into the childrens bedroom, backpain like he did at the Conjuring House when he got his attachment.
 	- Sam and Colby recognize that this is what Kat felt back at the Queen Anne Hotel…
