@@ -1,17 +1,20 @@
 ---
 category: sam_and_colby
-last_updated: YYYY-MM-DD
-status: in_progress
+last_updated: 2026-09-19
+status: finished
 tags:
   - gsnc
+  - vol_I
+  - HellWeek21
 type: video
 aliases:
+  - The Night We‘ll Never Forget.. | Haunted Hotel Del Coronado
 ---
 
-# Video Title
+# The Night We‘ll Never Forget.. | Haunted Hotel Del Coronado
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [The Night We‘ll Never Forget.. | Haunted Hotel Del Coronado]()
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
