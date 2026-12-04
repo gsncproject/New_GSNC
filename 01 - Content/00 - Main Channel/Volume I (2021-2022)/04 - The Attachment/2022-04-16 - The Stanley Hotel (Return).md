@@ -33,34 +33,12 @@ aliases:
 >- [[Jackie (unknown, Stanley Hotel)]]
 >
 >**Important Events:**
->**Patterns:**
-
->[!Information] 
->https://youtu.be/Ap7ZhpR2H9s?is=eVadPrIcfNIqLd23 
->Title: THE STANLEY: USA's Most Haunted Hotel (Our Return) 
->Published: April 16th 2022 
->feat. [[Mackie Albertson]] and [[Amanda Raye]] (and [[Connor Randall]]) 
->[[Sam Golbach]] / [[Colby Brock]]
-
->[!Quick Summary]
->**Entities/Spirits**:
->- [[F.O Stanley]] 
->- [[Flora Stanley]] 
->- [[Elizabeth Wilson]] 
->- [[Lucy]] (Minion)
->- [[Hell Hounds]] 
->- [[Paul (the janitor)]]
->- [[Dennis (Stanley Hotel)]]
->- [[Eddie (Stanley Hotel)]]
->- [[Jackie (unknown, Stanley Hotel)]]
->———
->**Important Events**:
 >- They believe that Lucy is Sam‘s attachment rather than Sallie 
 >- Colby mentions [[Egregore]] 
 >- The toilet in Paul‘s Room randomly flushes on its own
 >- (Possibility of the Minions starting there)
->———
->**Patterns**:
+>
+>**Patterns:**
 
 Amanda thinks that Sam had an attachment pre-Conjuring House (1) because it was already with him as she met them for the first time.
 
