@@ -10,7 +10,6 @@ type: video
 aliases:
   - Demonic Attachment at Canada‘s Most Haunted Fortess
 ---
-
 # Demonic Attachment at Canada‘s Most Haunted Fortess
 
 >[!information] 

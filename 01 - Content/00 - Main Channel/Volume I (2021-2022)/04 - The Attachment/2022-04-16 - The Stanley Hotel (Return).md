@@ -1,4 +1,28 @@
-#theattachment #vol_I #gsnc 
+---
+category: sam_and_colby
+last_updated: 2026-04-12
+status: finished
+tags:
+  - gsnc
+  - vol_I
+  - theattachment
+type: video
+aliases:
+---
+# Video Title
+
+>[!information] 
+>**Title / URL:**
+>**Published:**
+>**Featuring:**
+>**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
+>**Series / Volume:**
+
+>[!Quick Summary] 
+>**Locations:**
+>**Entities / Spirits:**
+>**Important Events:**
+>**Patterns:**
 
 >[!Information] 
 >https://youtu.be/Ap7ZhpR2H9s?is=eVadPrIcfNIqLd23 
