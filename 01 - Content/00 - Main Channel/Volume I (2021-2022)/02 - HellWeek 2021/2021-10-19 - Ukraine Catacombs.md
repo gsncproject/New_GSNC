@@ -7,6 +7,8 @@ tags:
   - vol_I
   - HellWeek21
 type: video
+aliases:
+  - Terrifying Ritual in World's Largest Catacombs
 ---
 
 # Terrifying Ritual in World's Largest Catacombs

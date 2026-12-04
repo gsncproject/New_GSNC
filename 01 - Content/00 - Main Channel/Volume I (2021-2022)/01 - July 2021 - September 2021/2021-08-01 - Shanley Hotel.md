@@ -6,6 +6,8 @@ tags:
   - gsnc
   - vol_I
 type: video
+aliases:
+  - Our Unforgettable Haunted Experience | Shanley Hotel
 ---
 # Our Unforgettable Haunted Experience | Shanley Hotel 
 

@@ -7,6 +7,8 @@ tags:
   - vol_I
   - HellWeek21
 type: video
+aliases:
+  - Our Horrifying Night at Haunted DRACULA'S CASTLE (Real Vampire)
 ---
 # Our Horrifying Night at Haunted DRACULA'S CASTLE (Real Vampire)
 

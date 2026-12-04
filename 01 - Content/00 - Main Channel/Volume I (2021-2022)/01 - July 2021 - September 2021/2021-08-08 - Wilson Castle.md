@@ -6,6 +6,8 @@ tags:
   - gsnc
   - "#vol_I"
 type: video
+aliases:
+  - OVERNIGHT in USA's Most Haunted Castle (scary)
 ---
 # OVERNIGHT in USA's Most Haunted Castle (scary)
 

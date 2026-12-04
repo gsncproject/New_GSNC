@@ -6,6 +6,8 @@ tags:
   - gsnc
   - vol_I
 type: video
+aliases:
+  - Investigating MASSIVE Haunted Hospital (PEOPLE CAME IN!)
 ---
 # Investigating MASSIVE Haunted Hospital (PEOPLE CAME IN!)
 
