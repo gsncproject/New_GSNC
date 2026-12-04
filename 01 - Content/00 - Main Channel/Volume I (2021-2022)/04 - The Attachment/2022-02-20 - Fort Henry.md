@@ -14,14 +14,14 @@ aliases:
 # Demonic Attachment at Canada‘s Most Haunted Fortess
 
 >[!information] 
->**Title / URL:** [Demonic Attachment at Canada‘s Most Haunted Fortess]()
->**Published:**
->**Featuring:**
+>**Title / URL:** [Demonic Attachment at Canada‘s Most Haunted Fortess](https://youtu.be/r5YhdvmLIoA?is=SOJrGjHBRGYLgJ4M)
+>**Published:** February 20th, 2022
+>**Featuring:** [[CelinaSpookyBoo]] and [[Katrina Stuart]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** The Attachment / Volume I
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Fort Henry]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
