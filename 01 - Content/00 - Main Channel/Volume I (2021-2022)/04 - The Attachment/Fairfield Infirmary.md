@@ -4,10 +4,11 @@ last_updated: YYYY-MM-DD
 status: not_started
 tags:
   - gsnc
+  - vol_I
+  - theattachment
 type: video
 aliases:
 ---
-
 # Video Title
 
 >[!information] 
