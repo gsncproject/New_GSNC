@@ -21,30 +21,18 @@ aliases:
 >**Series / Volume:** HellWeek21 / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Pine Barren]]
->**Entities / Spirits:**
->**Important Events:**
->**Patterns:**
-
->[!Information] 
->https://youtu.be/Uxpdha_qMO4?is=J0vHxDnb2eZRWaiR 
->Title: We Hunted the Devil of Appalachia: It Found Us 
->Published: October 24th 2021  
->feat. [[ExploringWithJosh]] and [[Seth Borden]] 
->[[Sam Golbach]] / [[Colby Brock]] 
-
->[!Quick Summary]
->**Entities/Spirits**:
+>**Locations:** [[The Pine Barrens]]
+>**Entities / Spirits:** 
 >- [[Jersey Devil]] 
 >- [[White Stag]] 
 >- [[Golden-Haired Girl (Pine Barrens)]] 
 >- [[Bill and Peggy (Pine Barrens)]] 
->- Boy on Burnt Mill Road ([[Atco Ghost (Pine Barrens)]]) 
->———
->**Important Events**:
+>- Boy on Burnt Mill Road ([[Atco Ghost (Pine Barrens)]])
+>
+>**Important Events:**
 >- Car door, which Sam left open, shuts close when the group wasn‘t near the car 
->———
->**Patterns**:
+>
+>**Patterns:**
 
 - They tryna find the Jersey Devil 
 - There are lots of ghost stories and even more stories of this Devil creature
