@@ -34,32 +34,10 @@ aliases:
 >- [[David (Waverly)]]
 >
 >**Important Events:**
->**Patterns:**
-
->[!Information]
->https://youtu.be/Hw-7thyvCSA?is=8lYypWTItcdw0InQ
->Title: Overnight in Haunted Waverly Hills Sanatorium
->Published: October 28th 2021
->feat. [[Stas Silver]], [[Katrina Stuart]], [[Steve Brodt]], [[Dylan Stevens]]
->[[Sam Golbach]] / [[Colby Brock]]
-
->[!Quick Summary]
->**Entities/Spirits**:
->- [[Timmy (Waverly Hills)]]
->- [[Creeper]]
->- [[Shadow Figures]]
->- [[Doppelgänger]]
->- [[Poltergeists]]
->- [[William (Waverly Hills)]]
->- [[Steve (Waverly Hills)]]
->- [[Mary Hillenburg]]
->- [[David (Waverly)]]
->———
->**Important Events**:
 >- Stas sees the most shadow figures along the video 
->- Timmy is entity merged from **all kids** that died at Waverly 
->———
->**Patterns**:
+>- Timmy is entity merged from **all kids** that died at Waverly
+>
+>**Patterns:**
 
 - Waverly was a tuberculosis hospital, then a nursing home and now one of the most known haunted places in the world.
 	- Known for shadow figures.
