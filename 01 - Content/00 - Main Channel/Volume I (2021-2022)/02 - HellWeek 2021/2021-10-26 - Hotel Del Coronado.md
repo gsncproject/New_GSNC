@@ -10,7 +10,6 @@ type: video
 aliases:
   - The Night We‘ll Never Forget.. | Haunted Hotel Del Coronado
 ---
-
 # The Night We‘ll Never Forget.. | Haunted Hotel Del Coronado
 
 >[!information] 

@@ -10,7 +10,6 @@ type: video
 aliases:
   - Returning to Queen Mary Room B340 | The Night That Changed Our Lives
 ---
-
 # Returning to Queen Mary Room B340 | The Night That Changed Our Lives 
 
 >[!information] 

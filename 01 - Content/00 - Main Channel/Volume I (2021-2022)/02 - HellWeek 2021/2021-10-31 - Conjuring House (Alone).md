@@ -10,7 +10,6 @@ type: video
 aliases:
   - ALONE in The Real Conjuring House | Sam and Colby
 ---
-
 # ALONE in The Real Conjuring House | Sam and Colby
 
 >[!information] 

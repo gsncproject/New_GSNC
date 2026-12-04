@@ -9,7 +9,6 @@ type: video
 aliases:
   - Our Haunted Night at Villisca Axe Murder House (SOLVED)
 ---
-
 # Our Haunted Night at Villisca Axe Murder House (SOLVED)
 
 >[!information] 
@@ -20,7 +19,7 @@ aliases:
 >**Series / Volume:** N/A / Volume I
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Vill]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

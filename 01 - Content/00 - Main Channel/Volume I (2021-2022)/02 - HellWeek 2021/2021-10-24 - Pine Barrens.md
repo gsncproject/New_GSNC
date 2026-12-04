@@ -10,7 +10,6 @@ type: video
 aliases:
   - "We Hunted the Devil of Appalachia: It Found Us"
 ---
-
 # We Hunted the Devil of Appalachia: It Found Us
 
 >[!information] 

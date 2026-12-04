@@ -10,7 +10,6 @@ type: video
 aliases:
   - Overnight in Haunted Waverly Hills Sanatorium
 ---
-
 # Overnight in Haunted Waverly Hills Sanatorium 
 
 >[!information] 
