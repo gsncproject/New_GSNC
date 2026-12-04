@@ -8,12 +8,13 @@ tags:
   - theattachment
 type: video
 aliases:
+  - "THE STANLEY: USA's Most Haunted Hotel (Our Return)"
 ---
-# Video Title
+# THE STANLEY: USA's Most Haunted Hotel (Our Return) 
 
 >[!information] 
->**Title / URL:**
->**Published:**
+>**Title / URL:** [THE STANLEY: USA's Most Haunted Hotel (Our Return) ](https://youtu.be/Ap7ZhpR2H9s?is=eVadPrIcfNIqLd23)
+>**Published:** 
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
 >**Series / Volume:**
