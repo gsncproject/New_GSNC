@@ -1,14 +1,16 @@
 ---
 category: sam_and_colby
-last_updated: YYYY-MM-DD
-status: in_progress
+last_updated: 2026-10-03
+status: finished
 tags:
   - gsnc
+  - vol_I
 type: video
 aliases:
+  - Our Haunted Night at Villisca Axe Murder House (SOLVED)
 ---
 
-# Video Title
+# Our Haunted Night at Villisca Axe Murder House (SOLVED)
 
 >[!information] 
 >**Title / URL:**
