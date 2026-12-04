@@ -14,11 +14,11 @@ aliases:
 # We Hunted the Devil of Appalachia: It Found Us
 
 >[!information] 
->**Title / URL:**
->**Published:**
->**Featuring:**
+>**Title / URL:** [We Hunted the Devil of Appalachia: It Found Us](https://youtu.be/Uxpdha_qMO4?is=J0vHxDnb2eZRWaiR)
+>**Published:** October 24th, 2021 
+>**Featuring:** [[ExploringWithJosh]] and [[Seth Borden]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** 
 
 >[!Quick Summary] 
 >**Locations:**
