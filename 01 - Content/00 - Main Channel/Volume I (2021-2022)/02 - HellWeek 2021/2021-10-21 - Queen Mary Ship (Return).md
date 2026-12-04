@@ -21,8 +21,17 @@ type: video
 >[!Quick Summary] 
 >**Locations:** [[The Queen Mary Ship]]
 >**Entities / Spirits:**
+>- [[John (Queen Mary Ship)]]
+>- [[Cook (Queen Mary Ship)]]
+>- [[White Lady (Queen Mary Ship)]]
+>- [[Navy Blue Man (Queen Mary Ship)]]
+>- [[Shadow Figures]]
+>- [[Jackie (Queen Mary Ship)]]
+>- [[Egregore]]
 >
 >**Important Events:**
+>- The 30min clip being deleted by what seems to be the entity they were talking to
+>
 >**Patterns:**
 
 >[!Information]
