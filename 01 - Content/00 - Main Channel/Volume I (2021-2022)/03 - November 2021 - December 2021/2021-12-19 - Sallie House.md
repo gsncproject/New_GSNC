@@ -21,26 +21,14 @@ aliases:
 >[!Quick Summary] 
 >**Locations:** [[The Sallie House]]
 >**Entities / Spirits:**
->**Important Events:**
->**Patterns:**
-
->[!Information]
->https://youtu.be/0bqwiR871KU?is=BtS07CGtRO_nCmTR 
->Title: Our Demonic Encounter at Haunted Sallie House 
->Published: December 19th 2021 
->feat. [[Nate Hardy]] and [[Seth Borden]]
->[[Sam Golbach]] / [[Colby Brock]]
-
->[!Quick Summary]
->**Entities/Spirits**:
 >- [[Sallie]] 
 >- Male presence
 >- Adult Woman 
 >- Teenager
 >- Military (possibly soldier) 
 >- Demon (in the basement)
->———
->**Important Events**:
+>
+>**Important Events:**
 >- The door next to the basement opened by itself 
 >- Nate jokes that there might be something like a puppeteer in the basement 
 >- Disembodied laughter 
@@ -49,8 +37,8 @@ aliases:
 >- While they‘re singing Happy Birthday for Sallie the Eight Ball falls down the stairs 
 >- Sam gets scratched on his neck 
 >- Sam sits on the burnt pentagram in the basement 
->———
->**Patterns**:
+>
+>**Patterns:**
 
 - A little girl named Sallie haunts this house and it might actually not be a little girl but an evil spirit disguising itself 
 - Sallie scratches, burns and does whatever physical shit 
