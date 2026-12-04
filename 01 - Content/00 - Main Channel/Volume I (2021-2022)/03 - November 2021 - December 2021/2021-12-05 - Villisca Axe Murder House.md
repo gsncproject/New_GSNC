@@ -13,11 +13,11 @@ aliases:
 # Our Haunted Night at Villisca Axe Murder House (SOLVED)
 
 >[!information] 
->**Title / URL:**
->**Published:**
->**Featuring:**
+>**Title / URL:** [Our Haunted Night at Villisca Axe Murder House (SOLVED)](https://youtu.be/_nu1-II8klI?is=NYQLl1mpQQLULu46)
+>**Published:** December 5th, 2021
+>**Featuring:** [[Nate Hardy]] and [[Seth Borden]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** N/A / Volume I
 
 >[!Quick Summary] 
 >**Locations:**
