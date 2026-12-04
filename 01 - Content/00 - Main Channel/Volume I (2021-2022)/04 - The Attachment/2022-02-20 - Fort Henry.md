@@ -23,18 +23,6 @@ aliases:
 >[!Quick Summary] 
 >**Locations:** [[The Fort Henry]]
 >**Entities / Spirits:**
->**Important Events:**
->**Patterns:**
-
->[!Information]
->https://youtu.be/r5YhdvmLIoA?is=SOJrGjHBRGYLgJ4M
->Title: Demonic Attachment at Canada‘s Most Haunted Fortess
->Published: February 20th 2022 
->feat. [[CelinaSpookyBoo]], [[Katrina Stuart]]
->[[Sam Golbach]] / [[Colby Brock]]
-
->[!Quick Summary]
->**Entities/Spirits**:
 >- [[Nils von Schultz]]
 >- [[John Smith]]
 >- [[Marianne]]
@@ -44,12 +32,13 @@ aliases:
 >- [[Fey (Fort Henry)]]
 >- [[Sallie]]
 >- [[Martin Woodruff]]
->———
->**Important Events**:
+>
+>**Important Events:**
+>- First video with [[CelinaSpookyBoo]]
 >- The Sallie recognition
 >- Kat being targeted
->———
->**Patterns**:
+>
+>**Patterns:**
 
 - First video with Celina 
 - Tourguide Michelle says that Fort Henry made her believe
