@@ -1,4 +1,27 @@
-#vol_I #gsnc 
+---
+category: sam_and_colby
+last_updated: YYYY-MM-DD
+status: in_progress
+tags:
+  - gsnc
+type: video
+aliases:
+---
+
+# Video Title
+
+>[!information] 
+>**Title / URL:**
+>**Published:**
+>**Featuring:**
+>**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
+>**Series / Volume:**
+
+>[!Quick Summary] 
+>**Locations:**
+>**Entities / Spirits:**
+>**Important Events:**
+>**Patterns:**
 
 >[!Information]
 >https://youtu.be/_nu1-II8klI?is=NYQLl1mpQQLULu46
