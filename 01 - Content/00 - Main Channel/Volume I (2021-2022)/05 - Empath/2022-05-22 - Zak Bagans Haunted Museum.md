@@ -15,12 +15,12 @@ aliases:
 >[!information] 
 >**Title / URL:** [Our Most Demonic Experience | Zak Bagans Haunted Museum](https://youtu.be/9oY-xLC08KA?is=y0oWz9vNRQuGFIhH)
 >**Published:** May 22nd, 2022 
->**Featuring:**
+>**Featuring:** [[Amanda Raye]], [[Katrina Stuart]] and [[Stas Silver]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** Empath / Volume I
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Zak]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
