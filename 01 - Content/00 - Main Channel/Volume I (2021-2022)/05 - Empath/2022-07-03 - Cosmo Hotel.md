@@ -48,7 +48,6 @@ They wanna do the Estes Method in the Rocking Chair in Room 4
 
 They hear a noise right after Sam mentions Bandini and Colby says it sounded like a bird
 - As they were about to go downstairs the hotel door opens by itself
-
 ## Investigation Time:
 ### 10:39min — Experiment With The Guitarist
 Equipment: Flashlights, CatBall, RemPod
