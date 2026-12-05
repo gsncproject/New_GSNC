@@ -8,12 +8,12 @@ tags:
   - empath
 type: video
 aliases:
+  - The Hauntings of Cosmo Hotel (w/ FazeRug)
 ---
-
-# Video Title
+# The Hauntings of Cosmo Hotel (w/ FazeRug)
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** 
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
@@ -27,7 +27,7 @@ aliases:
 
 >[!Information]
 >https://youtu.be/_oPgwtjLJ1w?si=o6Zua66-0vaF0Fps 
->Title: The Hauntings of Cosmo Hotel (w/ [[FazeRug]]) 
+>Title: The Hauntings of Cosmo Hotel (w/ FazeRug) 
 >Published: July 3rd 2022 
 >feat. [[FazeRug]]
 
