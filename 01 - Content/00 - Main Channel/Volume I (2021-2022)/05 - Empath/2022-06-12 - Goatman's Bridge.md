@@ -20,9 +20,24 @@ aliases:
 >**Series / Volume:** Empath / Volume I
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Goatman's Bridge]]
 >**Entities / Spirits:**
+>- Demons 
+>- [[Steve (Goatman‘s Bridge)]]
+>- [[Oscar Washburn]] 
+>- Children Spirits 
+>- [[Egregore]] 
+>
 >**Important Events:**
+>- Colby mentions [[Egregore]] 
+>- Celina calls because of a dream she had (unknowingly that in someway it becomes true) 
+>- Kris feels like someone pushes against her bag 
+>- Kris is targeted by what could be Steve 
+>- Beneath the bridge all candles get blown out at once (like in the Biltmore Hotel)
+>	- Later during the Estes Method at the tree the same thing happens 
+>- Colby gets targeted because of his belief
+>- Whoever they‘re talking to seems to mock them 
+>
 >**Patterns:**
 
 >[!Information]
