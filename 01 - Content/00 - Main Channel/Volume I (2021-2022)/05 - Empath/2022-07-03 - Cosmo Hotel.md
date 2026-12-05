@@ -1,4 +1,29 @@
+---
+category: sam_and_colby
+last_updated: 2026-04-03
+status: finished
+tags:
+  - gsnc
+  - vol_I
+  - empath
+type: video
+aliases:
+---
 
+# Video Title
+
+>[!information] 
+>**Title / URL:**
+>**Published:**
+>**Featuring:**
+>**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
+>**Series / Volume:**
+
+>[!Quick Summary] 
+>**Locations:**
+>**Entities / Spirits:**
+>**Important Events:**
+>**Patterns:**
 
 >[!Information]
 >https://youtu.be/_oPgwtjLJ1w?si=o6Zua66-0vaF0Fps 
