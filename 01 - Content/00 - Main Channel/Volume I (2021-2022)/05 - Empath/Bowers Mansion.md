@@ -9,7 +9,6 @@ tags:
 type: video
 aliases:
 ---
-
 # Video Title
 
 >[!information] 
