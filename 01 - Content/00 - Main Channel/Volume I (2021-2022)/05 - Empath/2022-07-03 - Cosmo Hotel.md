@@ -33,7 +33,7 @@ aliases:
 >- While the guitarist played music a light on the ceiling started acting up 
 >- They hear a sound that sounds suspiciously like a bird 
 >- The temperature thing on the Spirit Box random goes on as Brian talks about his bathroom mirrors 
->- They‘ll do Scrying in a DIY-Psychomanteum 
+>- They‘ll do [[Scrying]] in a DIY-[[Psychomanteum]] 
 >
 >**Patterns:**
 
