@@ -20,32 +20,20 @@ aliases:
 >**Series / Volume:** Empath / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Zak]]
->**Entities / Spirits:**
->**Important Events:**
->**Patterns:**
-
->[!Information]
->https://youtu.be/9oY-xLC08KA?is=y0oWz9vNRQuGFIhH
->Title: Our Most Demonic Experience | Zak Bagans Haunted Museum 
->Published: May 22nd 2022
->feat. [[Amanda Raye]], [[Katrina Stuart]], [[Stas Silver]]
->[[Sam Golbach]] / [[Colby Brock]]
-
->[!Quick Summary]
->**Entities/Spirits**:
+>**Locations:** [[The Zak Bagans Haunted Museum]]
+>**Entities / Spirits:** 
 >- [[Peggy the Doll]] 
 >- [[Dennis Hof (ZB Museum)]] 
 >- [[Anne (unknown, ZB Museum)]] 
 >- [[Shadow Figures]]
 >- [[Dybbuk]] 
 >- [[Devil‘s Rocking Chair Demon]]
->———
->**Important Events**:
+>
+>**Important Events:**
 >- Sam sitting in the chair and almost getting possessed
->- Stas gets targeted the most after the Estes Method in the chair.
->———
->**Patterns**:
+>- Stas gets targeted the most after the Estes Method in the chair 
+>
+>**Patterns:**
 
 - Just as they were introducing themselves a door slams shut 
 
