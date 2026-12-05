@@ -31,36 +31,14 @@ aliases:
 >- [[Marie Mahler]] 
 >- [[Susie Mahler]] 
 >- ([[Sallie]]) 
->- 
+>
 >**Important Events:**
->**Patterns:**
-
->[!Information]
->https://youtu.be/UM7CypIyXXY?si=TF1B6yJQQrS4QeME 
->Title: A Horrifying Encounter at Haunted Black Swan Estate 
->Published: June 26th 2022 
->feat. [[Nate Hardy]] 
->[[Sam Golbach]] / [[Colby Brock]]
-
->[!Quick Summary]
->**Entities/Spirits**:
->- [[Steven Jet]] 
->- [[Joline Woods]] 
->- [[Park Street]] 
->- [[Abigail the Doll (Black Swan Inn)]] 
->- [[Shadow Figures]] 
->- [[Heinrich Mahler]] 
->- [[Marie Mahler]] 
->- [[Susie Mahler]] 
->- ([[Sallie]]) 
->———
->**Important Events**:
 >- While at the Gazebo Sam sees a light turn on in the house 
 >	- At the same time Nate sees a shadow figure in the window 
 >- While talking to Park and Joline one of the flashlights falls down 
 >- They‘re doing [[Scrying]] in a [[Psychomanteum]]
->———
->**Patterns**:
+>
+>**Patterns:**
 
 **Disclaimer**: I just wanna say something before I start the notes, because I was freaking the fuck out when I watched the video back then for the first time, because my name (Joline) literally came up. You'll think ‘*Meh, coincidence*’, of course that is a possibility but when it comes up like right after my attachments makes us clear that it’ll let Sam and Colby know that we exist you might as well lose your goddamn shit right there.
 
