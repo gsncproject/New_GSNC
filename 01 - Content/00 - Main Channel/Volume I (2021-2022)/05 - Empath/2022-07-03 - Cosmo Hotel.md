@@ -14,13 +14,13 @@ aliases:
 
 >[!information] 
 >**Title / URL:** [The Hauntings of Cosmo Hotel (w/ FazeRug)](https://youtu.be/_oPgwtjLJ1w?si=o6Zua66-0vaF0Fps)
->**Published:** 
->**Featuring:**
+>**Published:** July 3rd, 2022
+>**Featuring:** [[FazeRug]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** Empath / Volume I
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Cosmopolitican ]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
