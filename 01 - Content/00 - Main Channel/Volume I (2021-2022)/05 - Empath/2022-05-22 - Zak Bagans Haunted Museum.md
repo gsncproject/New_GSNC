@@ -8,8 +8,9 @@ tags:
   - empath
 type: video
 aliases:
+  - Our Most Demonic Experience | Zak Bagans Haunted Museum
 ---
-# Video Title
+# Our Most Demonic Experience | Zak Bagans Haunted Museum
 
 >[!information] 
 >**Title / URL:**
