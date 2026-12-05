@@ -1,13 +1,12 @@
 ---
 category: sam_and_colby
-last_updated: YYYY-MM-DD
+last_updated: 2026-11-14
 status: in_progress
 tags:
   - gsnc
 type: video
 aliases:
 ---
-
 # Video Title
 
 >[!information] 
