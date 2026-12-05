@@ -40,33 +40,6 @@ aliases:
 >
 >**Patterns:**
 
->[!Information]
->https://youtu.be/C8DseiaHFQk?si=dxlQGsxUb6grVofN 
->Title: The Demon on Goatman’s Bridge (w/ KallmeKris) 
->Published: June 12th 2022 
->feat. [[KallmeKris]]
->[[Sam Golbach]] / [[Colby Brock]]
-
->[!Quick Summary]
->**Entities/Spirits**:
->- Demons 
->- [[Steve (Goatman‘s Bridge)]]
->- [[Oscar Washburn]] 
->- Children Spirits 
->- [[Egregore]] 
->———
->**Important Events**:
->- Colby mentions [[Egregore]] 
->- Celina calls because of a dream she had (unknowingly that in someway it becomes true) 
->- Kris feels like someone pushes against her bag 
->- Kris is targeted by what could be Steve 
->- Beneath the bridge all candles get blown out at once (like in the Biltmore Hotel)
->	- Later during the Estes Method at the tree the same thing happens 
->- Colby gets targeted because of his belief
->- Whoever they‘re talking to seems to mock them 
->———
->**Patterns**:
-
 - The bridge is one of the Top five Demonic Places  
 - There are demons at the bridge 
 - People get scratched
