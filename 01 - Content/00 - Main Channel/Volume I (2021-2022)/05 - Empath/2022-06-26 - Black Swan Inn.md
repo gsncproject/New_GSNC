@@ -8,12 +8,12 @@ tags:
   - empath
 type: video
 aliases:
+  - A Horrifying Encounter at Haunted Black Swan Estate
 ---
-
-# Video Title
+# A Horrifying Encounter at Haunted Black Swan Estate
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [A Horrifying Encounter at Haunted Black Swan Estate]()
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
