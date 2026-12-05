@@ -17,7 +17,7 @@ aliases:
 >**Published:** June 26th, 2022
 >**Featuring:** [[Nate Hardy]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** Empath / Volume I
 
 >[!Quick Summary] 
 >**Locations:** [[The Black Swan Inn]]
