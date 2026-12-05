@@ -13,8 +13,8 @@ aliases:
 # The Hauntings of Cosmo Hotel (w/ FazeRug)
 
 >[!information] 
->**Title / URL:** 
->**Published:**
+>**Title / URL:** [The Hauntings of Cosmo Hotel (w/ FazeRug)](https://youtu.be/_oPgwtjLJ1w?si=o6Zua66-0vaF0Fps)
+>**Published:** 
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
 >**Series / Volume:**
