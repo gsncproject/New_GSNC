@@ -1,7 +1,7 @@
 ---
 category: sam_and_colby
 last_updated: 2026-11-14
-status: in_progress
+status: not_started
 tags:
   - gsnc
 type: video
@@ -15,10 +15,10 @@ aliases:
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** UK Trilogy pt. 1 / Volume I
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Leap Castle]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

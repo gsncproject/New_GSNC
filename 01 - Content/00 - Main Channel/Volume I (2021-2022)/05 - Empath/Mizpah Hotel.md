@@ -1,7 +1,7 @@
 ---
 category: sam_and_colby
 last_updated: 2026-11-14
-status: in_progress
+status: not_started
 tags:
   - gsnc
 type: video
