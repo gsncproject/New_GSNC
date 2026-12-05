@@ -27,7 +27,7 @@ aliases:
 
 >[!Information]
 >https://youtu.be/C8DseiaHFQk?si=dxlQGsxUb6grVofN 
->Title: The Demon on Goatman’s Bridge (w/ [[KallmeKris]]) 
+>Title: The Demon on Goatman’s Bridge (w/ KallmeKris) 
 >Published: June 12th 2022 
 >feat. [[KallmeKris]]
 >[[Sam Golbach]] / [[Colby Brock]]
