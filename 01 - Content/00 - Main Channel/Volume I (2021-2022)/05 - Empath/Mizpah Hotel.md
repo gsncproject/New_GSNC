@@ -6,12 +6,13 @@ tags:
   - gsnc
 type: video
 aliases:
+  - Our Terrifying Encounter at Mizpah Hotel
 ---
-# Video Title
+# Our Terrifying Encounter at Mizpah Hotel
 
 >[!information] 
->**Title / URL:**
->**Published:**
+>**Title / URL:** [Our Terrifying Encounter at Mizpah Hotel](https://youtu.be/olsDnOWgMW4?is=qVTZnqcgLsjD06_F)
+>**Published:** May 29th, 2022
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
 >**Series / Volume:**
