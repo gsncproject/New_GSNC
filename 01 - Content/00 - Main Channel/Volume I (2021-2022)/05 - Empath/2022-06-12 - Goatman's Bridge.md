@@ -13,11 +13,11 @@ aliases:
 # The Demon on Goatman’s Bridge (w/ KallmeKris)
 
 >[!information] 
->**Title / URL:** [The Demon on Goatman’s Bridge (w/ KallmeKris)]()
->**Published:**
->**Featuring:**
+>**Title / URL:** [The Demon on Goatman’s Bridge (w/ KallmeKris)](https://youtu.be/C8DseiaHFQk?si=dxlQGsxUb6grVofN)
+>**Published:** June 12th, 2022
+>**Featuring:** [[KallmeKris]] (and [[CelinaSpookyBoo]])
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** Empath / Volume I
 
 >[!Quick Summary] 
 >**Locations:**
