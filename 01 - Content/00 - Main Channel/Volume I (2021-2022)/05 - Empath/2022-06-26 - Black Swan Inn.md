@@ -13,15 +13,25 @@ aliases:
 # A Horrifying Encounter at Haunted Black Swan Estate
 
 >[!information] 
->**Title / URL:** [A Horrifying Encounter at Haunted Black Swan Estate]()
->**Published:**
->**Featuring:**
+>**Title / URL:** [A Horrifying Encounter at Haunted Black Swan Estate](https://youtu.be/UM7CypIyXXY?si=TF1B6yJQQrS4QeME)
+>**Published:** June 26th, 2022
+>**Featuring:** [[Nate Hardy]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
 >**Series / Volume:**
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Black Swan Inn]]
 >**Entities / Spirits:**
+>- [[Steven Jet]] 
+>- [[Joline Woods]] 
+>- [[Park Street]] 
+>- [[Abigail the Doll (Black Swan Inn)]] 
+>- [[Shadow Figures]] 
+>- [[Heinrich Mahler]] 
+>- [[Marie Mahler]] 
+>- [[Susie Mahler]] 
+>- ([[Sallie]]) 
+>- 
 >**Important Events:**
 >**Patterns:**
 
