@@ -12,8 +12,8 @@ aliases:
 
 >[!information] 
 >**Title / URL:** [Our Terrifying Encounter at Mizpah Hotel](https://youtu.be/olsDnOWgMW4?is=qVTZnqcgLsjD06_F)
->**Published:** May 29th, 2022
->**Featuring:**
+>**Published:** May 29th, 2022 
+>**Featuring:** [[Mackie Albertson]] and [[Amanda Raye]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
 >**Series / Volume:**
 
