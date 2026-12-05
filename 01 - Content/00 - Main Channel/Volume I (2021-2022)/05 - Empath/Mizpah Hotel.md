@@ -15,10 +15,10 @@ aliases:
 >**Published:** May 29th, 2022 
 >**Featuring:** [[Mackie Albertson]] and [[Amanda Raye]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** Empath / Volume I
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Mizpah Hotel]] 
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
