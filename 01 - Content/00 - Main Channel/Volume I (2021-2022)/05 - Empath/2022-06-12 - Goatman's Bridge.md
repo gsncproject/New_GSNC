@@ -8,12 +8,12 @@ tags:
   - empath
 type: video
 aliases:
+  - The Demon on Goatman’s Bridge (w/ KallmeKris)
 ---
-
-# Video Title
+# The Demon on Goatman’s Bridge (w/ KallmeKris)
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [The Demon on Goatman’s Bridge (w/ KallmeKris)]()
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
