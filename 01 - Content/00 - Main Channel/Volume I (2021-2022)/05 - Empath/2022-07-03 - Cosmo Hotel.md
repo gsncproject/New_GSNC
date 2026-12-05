@@ -22,31 +22,20 @@ aliases:
 >[!Quick Summary] 
 >**Locations:** [[The Cosmopolitican Hotel]]
 >**Entities / Spirits:**
->**Important Events:**
->**Patterns:**
-
->[!Information]
->https://youtu.be/_oPgwtjLJ1w?si=o6Zua66-0vaF0Fps 
->Title: The Hauntings of Cosmo Hotel (w/ FazeRug) 
->Published: July 3rd 2022 
->feat. [[FazeRug]]
-
->[!Quick Summary]
->**Entities/Spirits**:
 >- [[Don Juan Bandini]] 
 >- [[Yisdora Bandini]]
 >- [[Carlos (Cosmo Hotel)]]
 >- [[Cowboy (Cosmo)]]
 >- [[Unnamed girl (Cosmo)]]
 >- [[Julia (unknown)]]
->———
->**Important Events**:
+>
+>**Important Events:**
 >- While the guitarist played music a light on the ceiling started acting up 
 >- They hear a sound that sounds suspiciously like a bird 
 >- The temperature thing on the Spirit Box random goes on as Brian talks about his bathroom mirrors 
->- They‘ll do Scrying in a DIY-Psychomanteum
->———
->**Patterns**:
+>- They‘ll do Scrying in a DIY-Psychomanteum 
+>
+>**Patterns:**
 
 - Room 11 is the most haunted room 
 They wanna do the Estes Method in the Rocking Chair in Room 4
