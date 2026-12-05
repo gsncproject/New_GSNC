@@ -20,7 +20,7 @@ aliases:
 >**Series / Volume:** Empath / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Cosmopolitican ]]
+>**Locations:** [[The Cosmopolitican Hotel]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
