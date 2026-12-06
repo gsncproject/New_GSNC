@@ -5,6 +5,7 @@ status: not_started
 tags:
   - gsnc
   - vol_0
+  - uk_trilogy_0
 type: video
 aliases:
 ---
@@ -15,10 +16,10 @@ aliases:
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:** N
+>**Series / Volume:** UK Trilogy pt. 0 / Volume 0
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Neidpath Castle]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
