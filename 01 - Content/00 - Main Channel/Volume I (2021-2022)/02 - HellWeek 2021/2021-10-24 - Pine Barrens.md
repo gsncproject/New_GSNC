@@ -22,7 +22,7 @@ aliases:
 >[!Quick Summary] 
 >**Locations:** [[The Pine Barrens]]
 >**Entities / Spirits:** 
->- [[Jersey Devil]] 
+>- [[The Jersey Devil]] 
 >- [[White Stag]] 
 >- [[Golden-Haired Girl (Pine Barrens)]] 
 >- [[Bill and Peggy (Pine Barrens)]] 
