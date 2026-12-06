@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume II
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The House that belongs to Celina]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
