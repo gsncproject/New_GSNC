@@ -9,7 +9,7 @@
 
 >[!Quick Summary]
 >**Entities/Spirits**:
->- [[Hat Man]]
+>- [[The Hat Man]]
 >- [[Shadow Figures]]
 >- [[Steven (Indiana State Sanatorium)]]
 >———
