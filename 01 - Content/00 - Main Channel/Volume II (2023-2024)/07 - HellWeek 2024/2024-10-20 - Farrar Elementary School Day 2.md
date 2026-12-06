@@ -14,10 +14,10 @@ aliases:
 
 >[!information] 
 >**Title / URL:** [Surviving A Week at OUR Demonic School (WE BOUGHT IT)](https://youtu.be/TDjxWs84WMk?si=WvUnAE-h7xX98OpI)
->**Published:**
->**Featuring:**
+>**Published:** October 20th, 2024
+>**Featuring:** [[Tony Rathman]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** HellWeek24 / Volume II
 
 >[!Quick Summary] 
 >**Locations:**
