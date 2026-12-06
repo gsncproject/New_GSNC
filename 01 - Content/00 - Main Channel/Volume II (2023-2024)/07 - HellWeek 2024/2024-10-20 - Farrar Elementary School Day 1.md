@@ -20,7 +20,7 @@ aliases:
 >**Series / Volume:** HellWeek24 / Volume II
 
 >[!Quick Summary] 
->**Locations:** [[The Farrar Elem]]
+>**Locations:** [[The Farrar Elementary School]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
