@@ -9,7 +9,6 @@ tags:
 type: video
 aliases:
 ---
-
 # Video Title
 
 >[!information] 
@@ -17,10 +16,10 @@ aliases:
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** HellWeek22 / Volume I
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The McRaven Mansion]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
