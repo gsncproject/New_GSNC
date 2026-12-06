@@ -16,10 +16,10 @@ aliases:
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** HellWeek22 / Volume I
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Winchester Mystery House]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
