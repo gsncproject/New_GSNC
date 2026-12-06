@@ -5,6 +5,7 @@ status: in_progress
 tags:
   - gsnc
   - vol_0
+  - uk_trilogy_0
 type: video
 ---
 # THE GRAVEYARD: The Night That Changed Us Forever... (FULL MOVIE)
@@ -14,7 +15,7 @@ type: video
 >**Published:** December 4th, 2019 
 >**Featuring:** [[Corey Scherer]] and [[Jake Webber]] (and [[John Fraiser]] and [[Rosie O'Carroll]])
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:** UK Trilogy  
+>**Series / Volume:** UK Trilogy pt. 0 / Volume 0 
 
 >[!Quick Summary] 
 >**Location:** [[The Langham Hotel]]
