@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** HellWeek22 / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The O]]
+>**Locations:** [[The Old Washoeclub]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
