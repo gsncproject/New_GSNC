@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume 0
 
 >[!Quick Summary] 
->**Locations:** [[The Missi]]
+>**Locations:** [[The Mission Inn Hotel]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
