@@ -9,7 +9,6 @@ tags:
 type: video
 aliases:
 ---
-
 # Video Title
 
 >[!information] 
@@ -20,7 +19,7 @@ aliases:
 >**Series / Volume:** UK Trilogy pt. 1 / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Llancaiach M]]
+>**Locations:** [[The Llancaiach Fawr Manor]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
