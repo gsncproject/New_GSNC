@@ -10,12 +10,12 @@ type: video
 aliases:
   - Surviving A Week at OUR Demonic School (WE BOUGHT IT) 1
 ---
-# Video Title
+# Surviving A Week at OUR Demonic School (WE BOUGHT IT)
 
 >[!information] 
->**Title / URL:**
->**Published:**
->**Featuring:**
+>**Title / URL:** [Surviving A Week at OUR Demonic School (WE BOUGHT IT)](https://youtu.be/TDjxWs84WMk?si=WvUnAE-h7xX98OpI)
+>**Published:** October 20th, 2024
+>**Featuring:** [[ExploringWithJosh]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
 >**Series / Volume:**
 
