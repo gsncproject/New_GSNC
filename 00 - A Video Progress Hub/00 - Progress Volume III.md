@@ -39,3 +39,5 @@
 		- [ ] - Devil‘s Prison 
 		- [ ] - America‘s Catacombs 
 		- [ ] - Appalachian Castle 
+	- [ ] - December 2026 
+		- [ ] - Waterfall Sanatorium
