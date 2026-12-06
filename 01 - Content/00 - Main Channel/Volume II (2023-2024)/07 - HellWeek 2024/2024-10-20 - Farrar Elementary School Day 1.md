@@ -22,18 +22,6 @@ aliases:
 >[!Quick Summary] 
 >**Locations:** [[The Farrar Elementary School]]
 >**Entities / Spirits:**
->**Important Events:**
->**Patterns:**
-
->[!Information]
->https://youtu.be/TDjxWs84WMk?si=WvUnAE-h7xX98OpI 
->Title: Surviving A Week at OUR Demonic School (WE BOUGHT IT)
->Published: October 20th 2024
->feat. [[ExploringWithJosh]]
->[[Sam Golbach]] / [[Colby Brock]]
-
->[!Quick Summary]
->**Entities/Spirits**:
 >- [[Shadow Figures]] 
 >- [[Poltergeists]]
 >- [[Tricksters]] 
@@ -41,13 +29,14 @@ aliases:
 >- A [[Librarian (Farrar)]]
 >- A [[Principal (Farrar)]]
 >- [[Mimic]]
->———
->**Important Events**:
+>
+>**Important Events:**
 >- The last time they were there they got „I never left“, hinting bit too hard at Sallie.
 >- The spirits don‘t like Sam and Colby being the new owners
->- Colby hears something mimicking Sam‘s voice 
->———
->**Patterns**:
+>- Colby hears something mimicking Sam‘s voice
+>
+>**Patterns:**
+
 
 - The school is one of the most paranormal spots in Iowa, but no one knows why.    
 - Sam and Colby bought it.
