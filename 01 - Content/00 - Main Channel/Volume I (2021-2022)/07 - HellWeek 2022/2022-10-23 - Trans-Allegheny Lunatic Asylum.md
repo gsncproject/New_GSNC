@@ -8,11 +8,12 @@ tags:
   - HellWeek22
 type: video
 aliases:
+  - Terrifying Encounter in Appalachian Asylum
 ---
 # Terrifying Encounter in Appalachian Asylum
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [Terrifying Encounter in Appalachian Asylum]()
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
