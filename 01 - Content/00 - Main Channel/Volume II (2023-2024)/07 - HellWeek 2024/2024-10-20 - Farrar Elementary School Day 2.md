@@ -20,7 +20,7 @@ aliases:
 >**Series / Volume:** HellWeek24 / Volume II
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** Thef
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
