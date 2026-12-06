@@ -14,10 +14,10 @@ aliases:
 
 >[!information] 
 >**Title / URL:** [Terrifying Encounter in Appalachian Asylum](https://youtu.be/QDxYWs3tTl4?is=Dq83g7xPUjQt8j9_)
->**Published:** October 
->**Featuring:**
+>**Published:** October 23rd, 2022 
+>**Featuring:** [[Michelle Khare]], [[Steve Brodt]] and [[Dylan Stevens]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** HellWeek22 / Volume I
 
 >[!Quick Summary] 
 >**Locations:**
