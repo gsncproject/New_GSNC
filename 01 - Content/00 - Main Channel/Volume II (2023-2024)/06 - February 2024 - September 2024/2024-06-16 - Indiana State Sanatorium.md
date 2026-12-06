@@ -26,26 +26,11 @@ aliases:
 >- [[Steven (Indiana State Sanatorium)]]
 >
 >**Important Events:**
->**Patterns:**
-
->[!Information]
->https://youtu.be/eDUtBY7tOOc?si=9rHaw30fkNS6tYDJ
->Title: Ghost Hunting at Haunted Insane Asylum (ft. Jake & Johnnie)
->Published: June 16th 2024
->feat. [[Jake Webber]] and [[Johnnie Guilbert]]
->[[Sam Golbach]] / [[Colby Brock]]
-
->[!Quick Summary]
->**Entities/Spirits**:
->- [[The Hat Man]]
->- [[Shadow Figures]]
->- [[Steven (Indiana State Sanatorium)]]
->———
->**Important Events**:
 >- During the Estes Method Colby is outside with the Thermo and notices that one window has a complete different temperature.
 >- [[Adam's Theory (We Are The Ghosts)]] 
->———
->**Patterns**:
+>
+>**Patterns:**
+
 ## Facts:
 - It was a hospital treating tuberculosis, psych ward, and nursing home.
 - "Needless to say the Adams Hall is the most active building in the entire complex" - Colby Brock
