@@ -16,10 +16,10 @@ aliases:
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:** UK Trilo
+>**Series / Volume:** UK Trilogy pt. 2 / Volume II
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Hellfire Caves]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
