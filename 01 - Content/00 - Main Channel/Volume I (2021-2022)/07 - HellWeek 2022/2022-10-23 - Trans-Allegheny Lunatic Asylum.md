@@ -22,7 +22,7 @@ aliases:
 >[!Quick Summary] 
 >**Locations:** [[The Trans-Allegheny Lunatic Asylum]]
 >**Entities / Spirits:**
->- Shadow Figure 
+>- [[Shadow Figures]] 
 >- [[Creeper]] 
 >- [[Hat Man]] 
 >- [[Doppelgänger]] 
@@ -35,39 +35,13 @@ aliases:
 >- [[Larry (Fun guy)]]
 >- [[James Woods]]
 >- [[Mimic]]
->- 
+>
 >**Important Events:**
->**Patterns:**
-
->[!Information]
->https://youtu.be/QDxYWs3tTl4?is=Dq83g7xPUjQt8j9_
->Title: Terrifying Encounter in Appalachian Asylum 
->Published: October 23rd 2022 
->feat. [[Michelle Khare]], [[Steve Brodt]], [[Dylan Stevens]]
->[[Sam Golbach]] / [[Colby Brock]] 
-
->[!Quick Summary]
->**Entities/Spirits**:
->- Shadow Figure 
->- [[Creeper]] 
->- [[Hat Man]] 
->- [[Doppelgänger]] 
->- [[Lily (disguise, Trans-Allegheny)]]
->- [[Charlie (Trans-Allegheny)]]
->- [[John (Bathroom guy)]]
->- [[Dean (Trans-Allegheny)]]
->- [[Big Jim (Trans-Allegheny)]]
->- [[Frank (Trans-Allegheny)]]
->- [[Larry (Fun guy)]]
->- [[James Woods]]
->- [[Mimic]]
->———
->**Important Events**:
 >- They catch a male disembodied voice saying „Lily“
 >- The spirits don‘t seem to like Sam 
 >- Sam‘s voice was mimicked and said „Yeah“
->———
->**Patterns**:
+>
+>**Patterns:**
 
 - For 130 the Trans-Allegheny Lunatic Asylum treated the mentally ill 
 - They also performed lobotomies
