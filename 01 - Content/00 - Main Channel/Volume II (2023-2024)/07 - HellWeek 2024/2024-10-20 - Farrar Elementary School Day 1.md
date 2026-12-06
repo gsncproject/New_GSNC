@@ -1,4 +1,27 @@
-#HellWeek24 #vol_II #gsnc 
+---
+category: sam_and_colby
+last_updated: YYYY-MM-DD
+status: not_started
+tags:
+  - gsnc
+type: video
+aliases:
+---
+
+# Video Title
+
+>[!information] 
+>**Title / URL:**
+>**Published:**
+>**Featuring:**
+>**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
+>**Series / Volume:**
+
+>[!Quick Summary] 
+>**Locations:**
+>**Entities / Spirits:**
+>**Important Events:**
+>**Patterns:**
 
 >[!Information]
 >https://youtu.be/TDjxWs84WMk?si=WvUnAE-h7xX98OpI 
