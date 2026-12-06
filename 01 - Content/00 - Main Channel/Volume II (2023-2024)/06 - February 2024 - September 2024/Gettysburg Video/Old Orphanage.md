@@ -4,10 +4,10 @@ last_updated: YYYY-MM-DD
 status: in_progress
 tags:
   - gsnc
+  - vol_II
 type: video
 aliases:
 ---
-
 # Video Title
 
 >[!information] 
@@ -15,7 +15,7 @@ aliases:
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** N/A / Volume II
 
 >[!Quick Summary] 
 >**Locations:**
