@@ -21,8 +21,9 @@ aliases:
 
 >[!Quick Summary] 
 >**Locations:** [[The Farrar Elementary School]]
->**Entities / Spirits:**
+>**Entities / Spirits:** N/A
 >**Important Events:**
+>- Sam takes a Thermo Picture of some "kind of" blob in a window (the window of the principals office)
 >**Patterns:**
 
 >[!Information]
