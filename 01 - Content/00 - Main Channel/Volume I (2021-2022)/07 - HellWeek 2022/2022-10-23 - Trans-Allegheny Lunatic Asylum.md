@@ -20,8 +20,22 @@ aliases:
 >**Series / Volume:** HellWeek22 / Volume I
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Trans-Allegheny Lunatic Asylum]]
 >**Entities / Spirits:**
+>- Shadow Figure 
+>- [[Creeper]] 
+>- [[Hat Man]] 
+>- [[Doppelgänger]] 
+>- [[Lily (disguise, Trans-Allegheny)]]
+>- [[Charlie (Trans-Allegheny)]]
+>- [[John (Bathroom guy)]]
+>- [[Dean (Trans-Allegheny)]]
+>- [[Big Jim (Trans-Allegheny)]]
+>- [[Frank (Trans-Allegheny)]]
+>- [[Larry (Fun guy)]]
+>- [[James Woods]]
+>- [[Mimic]]
+>- 
 >**Important Events:**
 >**Patterns:**
 
