@@ -4,14 +4,16 @@ last_updated: 2026-04-12
 status: finished
 tags:
   - gsnc
+  - vol_I
+  - HellWeek22
 type: video
 aliases:
+  - "The Hospital of Nuns: a Night Turned Demonic"
 ---
-
-# Video Title
+# The Hospital of Nuns: a Night Turned Demonic
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [The Hospital of Nuns: a Night Turned Demonic]()
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
