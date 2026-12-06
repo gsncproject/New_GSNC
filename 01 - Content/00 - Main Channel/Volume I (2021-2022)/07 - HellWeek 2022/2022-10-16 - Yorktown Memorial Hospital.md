@@ -13,9 +13,9 @@ aliases:
 # The Hospital of Nuns: a Night Turned Demonic
 
 >[!information] 
->**Title / URL:** [The Hospital of Nuns: a Night Turned Demonic]()
->**Published:**
->**Featuring:**
+>**Title / URL:** [The Hospital of Nuns: a Night Turned Demonic](https://youtu.be/wnnbPp_EfBw?si=24VsWqRkg1rXjV0_)
+>**Published:** October 16th, 2022
+>**Featuring:** [[Nate Hardy]] and [[Seth Borden]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
 >**Series / Volume:**
 
