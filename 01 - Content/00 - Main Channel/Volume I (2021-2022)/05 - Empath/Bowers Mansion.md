@@ -16,10 +16,10 @@ aliases:
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** Empath / Volume I
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Bowers Mansion]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
