@@ -8,7 +8,6 @@ tags:
 type: video
 aliases:
 ---
-
 # Video Title
 
 >[!information] 
@@ -16,10 +15,10 @@ aliases:
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** N/A / Volume II
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Joe Rogan's Comedy Club]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
