@@ -15,7 +15,7 @@ aliases:
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:** N/A / 
+>**Series / Volume:** N/A / Volume 
 
 >[!Quick Summary] 
 >**Locations:**
