@@ -1,17 +1,18 @@
 ---
 category: sam_and_colby
-last_updated: YYYY-MM-DD
-status: in_progress
+last_updated: 2026-09-14
+status: finished
 tags:
   - gsnc
+  - vol_II
 type: video
 aliases:
+  - Ghost Hunting at Haunted Insane Asylum (ft. Jake & Johnnie)
 ---
-
-# Video Title
+# Ghost Hunting at Haunted Insane Asylum (ft. Jake & Johnnie)
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [Ghost Hunting at Haunted Insane Asylum (ft. Jake & Johnnie)](https://youtu.be/eDUtBY7tOOc?si=9rHaw30fkNS6tYDJ)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
