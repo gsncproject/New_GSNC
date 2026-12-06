@@ -16,10 +16,10 @@ aliases:
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:** UK Trilogy pt. 1
+>**Series / Volume:** UK Trilogy pt. 1 / Volume I
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Spike ]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
