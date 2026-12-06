@@ -4,10 +4,10 @@ last_updated: YYYY-MM-DD
 status: not_started
 tags:
   - gsnc
+  - vol_I
 type: video
 aliases:
 ---
-
 # Video Title
 
 >[!information] 
@@ -15,10 +15,10 @@ aliases:
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** N/A / Volume I
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Fort ]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
