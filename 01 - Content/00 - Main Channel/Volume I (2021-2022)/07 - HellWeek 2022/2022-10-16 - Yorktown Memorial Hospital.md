@@ -17,11 +17,18 @@ aliases:
 >**Published:** October 16th, 2022
 >**Featuring:** [[Nate Hardy]] and [[Seth Borden]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** HellWeek22 / Volume I
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Yorktown Memorial Hospital]]
 >**Entities / Spirits:**
+>- [[Stacie (Yorktown)]] 
+>- Nuns (who hate Tattoos)
+>- [[Debbie (Yorktown)]]
+>- ([[Mary (Yorktown)]])
+>- [[Dr. Novarnski (Yorktown)]] 
+>- [[Priest (Yorktown)]]
+>
 >**Important Events:**
 >**Patterns:**
 
