@@ -1,9 +1,10 @@
 ---
 category: sam_and_colby
 last_updated: YYYY-MM-DD
-status: in_progress
+status: not_started
 tags:
   - gsnc
+  - vol_I
 type: video
 aliases:
 ---
