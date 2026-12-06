@@ -5,6 +5,7 @@ status: not_started
 tags:
   - gsnc
   - vol_I
+  - uk_trilogy_I
 type: video
 aliases:
 ---

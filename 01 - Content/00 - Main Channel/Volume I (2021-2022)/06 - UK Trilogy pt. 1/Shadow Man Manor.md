@@ -5,6 +5,7 @@ status: not_started
 tags:
   - gsnc
   - vol_I
+  - uk_trilogy_I
 type: video
 aliases:
 ---
@@ -16,7 +17,7 @@ aliases:
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** UK Trilogy pt. 1 / 
 
 >[!Quick Summary] 
 >**Locations:**
