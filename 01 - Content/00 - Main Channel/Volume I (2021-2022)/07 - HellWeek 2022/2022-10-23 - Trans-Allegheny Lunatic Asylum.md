@@ -9,8 +9,7 @@ tags:
 type: video
 aliases:
 ---
-
-# Video Title
+# Terrifying Encounter in Appalachian Asylum
 
 >[!information] 
 >**Title / URL:**
