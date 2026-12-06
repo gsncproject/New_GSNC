@@ -1,7 +1,7 @@
 ---
 category: sam_and_colby
 last_updated: YYYY-MM-DD
-status: finished
+status: not_started
 tags:
   - gsnc
   - vol_I
