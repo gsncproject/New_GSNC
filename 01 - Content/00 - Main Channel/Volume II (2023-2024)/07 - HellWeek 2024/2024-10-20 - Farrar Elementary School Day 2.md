@@ -24,23 +24,8 @@ aliases:
 >**Entities / Spirits:** N/A
 >**Important Events:**
 >- Sam takes a Thermo Picture of some "kind of" blob in a window (the window of the principals office)
+>
 >**Patterns:**
-
->[!Information]
->https://youtu.be/TDjxWs84WMk?si=WvUnAE-h7xX98OpI
->Title: Surviving A Week at OUR Demonic School (WE BOUGHT IT)
->Published: Oct. 20th 2024
->feat. [[Tony Rathman]]
->[[Sam Golbach]] / [[Colby Brock]]
-
->[!Quick Summary]
->**Entites/Spirits**:
->(none found)
->———
->**Important Events**:
->- Sam takes a Thermo Picture of some „kind of“ blob in a window (the window of the principals office)
->———
->**Patterns**:
 
 ## The Challenges:
 - Colby has to be "hog tied" in the Boiler Room, unable to escape even if he wanted to. 
