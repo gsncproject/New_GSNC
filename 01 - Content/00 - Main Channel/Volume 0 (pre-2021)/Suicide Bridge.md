@@ -15,10 +15,10 @@ aliases:
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:** N/A / 
+>**Series / Volume:** N/A / Volume 0
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Colorado Street Bridge]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
