@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume II
 
 >[!Quick Summary] 
->**Locations:** 
+>**Locations:** [[The Beechworth Asylum]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
