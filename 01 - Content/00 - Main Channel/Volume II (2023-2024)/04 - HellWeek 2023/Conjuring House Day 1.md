@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** HellWeek23 / Volume II
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Conjuring House]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
