@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** UK Trilogy pt. 1 / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Spike ]]
+>**Locations:** [[The Spike Island]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
