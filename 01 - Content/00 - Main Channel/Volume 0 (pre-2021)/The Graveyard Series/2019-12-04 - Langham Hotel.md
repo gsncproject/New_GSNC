@@ -14,7 +14,7 @@ type: video
 >**Published:** December 4th, 2019 
 >**Featuring:** [[Corey Scherer]] and [[Jake Webber]] (and [[John Fraiser]] and [[Rosie O'Carroll]])
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:** UK Series 
+>**Series / Volume:** UK Trilogy  
 
 >[!Quick Summary] 
 >**Location:** [[The Langham Hotel]]
