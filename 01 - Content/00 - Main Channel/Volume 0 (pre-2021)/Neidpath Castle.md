@@ -23,3 +23,5 @@ aliases:
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
+
+(*Disclaimer here is another transcript done by a friend in 2022: [[2022-06-01 - Neidpath SnC]]*)
