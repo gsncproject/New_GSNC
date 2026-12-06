@@ -1,9 +1,11 @@
 ---
 category: sam_and_colby
 last_updated: YYYY-MM-DD
-status: not_started
+status: finished
 tags:
   - gsnc
+  - vol_II
+  - HellWeek24
 type: video
 aliases:
 ---
