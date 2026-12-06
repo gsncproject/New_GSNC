@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume 0
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Queen Anne Hotel]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
