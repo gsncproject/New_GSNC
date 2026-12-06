@@ -17,10 +17,10 @@ aliases:
 >**Published:** October 20th, 2024
 >**Featuring:** [[ExploringWithJosh]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** HellWeek24 / Volume II
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Farrar Elem]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
