@@ -15,10 +15,10 @@ aliases:
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:** N/A / Volume 
+>**Series / Volume:** N/A / Volume 0
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Queen Mary Ship]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
