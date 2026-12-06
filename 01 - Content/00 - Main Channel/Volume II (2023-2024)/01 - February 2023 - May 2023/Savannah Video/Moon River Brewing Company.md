@@ -4,7 +4,7 @@ last_updated: YYYY-MM-DD
 status: not_started
 tags:
   - gsnc
-  - vol_I
+  - vol_II
 type: video
 aliases:
 ---
@@ -15,10 +15,10 @@ aliases:
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:** N/A / Volume I
+>**Series / Volume:** N/A / Volume II
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Moon River Brewing Company]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
