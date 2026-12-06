@@ -30,29 +30,10 @@ aliases:
 >- [[Priest (Yorktown)]]
 >
 >**Important Events:**
->**Patterns:**
-
->[!Information]
->https://youtu.be/wnnbPp_EfBw?si=24VsWqRkg1rXjV0_ 
->Title: The Hospital of Nuns: a Night Turned Demonic  
->Published: October 16th 2022 
->feat. [[Nate Hardy]] and [[Seth Borden]]
->[[Sam Golbach]] / [[Colby Brock]]
-
->[!Quick Summary]
->**Entities/Spirits**:
->- [[Stacie (Yorktown)]] 
->- Nuns (who hate Tattoos)
->- [[Debbie (Yorktown)]]
->- ([[Mary (Yorktown)]])
->- [[Dr. Novarnski (Yorktown)]] 
->- [[Priest (Yorktown)]]
->———
->**Important Events**:
 >- The Music Box kept detecting stuff but never made a sound 
 >- They drew a gun-adjecent and knife-adjecent drawing with the Drawing Planchette 
->———
->**Patterns**:
+>
+>**Patterns:**
 
 Hauntings: Stacie (died from „Unknown Causes“)
 
