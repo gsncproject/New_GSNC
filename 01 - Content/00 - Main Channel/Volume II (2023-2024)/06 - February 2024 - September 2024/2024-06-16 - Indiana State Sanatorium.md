@@ -13,14 +13,18 @@ aliases:
 
 >[!information] 
 >**Title / URL:** [Ghost Hunting at Haunted Insane Asylum (ft. Jake & Johnnie)](https://youtu.be/eDUtBY7tOOc?si=9rHaw30fkNS6tYDJ)
->**Published:**
->**Featuring:**
+>**Published:** June 16th, 2024
+>**Featuring:** [[Jake Webber]] and [[Johnnie Guilbert]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** N/A / Volume II
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Indiana State Sanatorium]]
 >**Entities / Spirits:**
+>- [[The Hat Man]]
+>- [[Shadow Figures]]
+>- [[Steven (Indiana State Sanatorium)]]
+>
 >**Important Events:**
 >**Patterns:**
 
