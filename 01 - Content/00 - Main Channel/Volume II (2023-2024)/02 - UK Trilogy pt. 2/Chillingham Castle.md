@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** UK Trilogy pt. 2 / Volume II
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Chillingham Castle]] 
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
