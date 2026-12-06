@@ -13,8 +13,8 @@ aliases:
 # Terrifying Encounter in Appalachian Asylum
 
 >[!information] 
->**Title / URL:** [Terrifying Encounter in Appalachian Asylum]()
->**Published:**
+>**Title / URL:** [Terrifying Encounter in Appalachian Asylum](https://youtu.be/QDxYWs3tTl4?is=Dq83g7xPUjQt8j9_)
+>**Published:** October 
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
 >**Series / Volume:**
