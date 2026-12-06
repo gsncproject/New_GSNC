@@ -8,11 +8,12 @@ tags:
   - HellWeek24
 type: video
 aliases:
+  - Surviving A Week at OUR Demonic School (WE BOUGHT IT) 2
 ---
-# Video Title
+# Surviving A Week at OUR Demonic School (WE BOUGHT IT)
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [Surviving A Week at OUR Demonic School (WE BOUGHT IT)](https://youtu.be/TDjxWs84WMk?si=WvUnAE-h7xX98OpI)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
