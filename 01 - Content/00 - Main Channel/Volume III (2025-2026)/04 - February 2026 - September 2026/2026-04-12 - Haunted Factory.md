@@ -16,11 +16,14 @@ aliases:
 >**Published:** April 12th, 2026
 >**Featuring:** [[JoshDub]] and [[JuicyFruitSnacks]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** N/A / Volume III
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Wangi Wangi Factory]]
 >**Entities / Spirits:**
+>- [[Irene McColl]] 
+>- [[Arthur (Wangi Wangi)]]
+>
 >**Important Events:**
 >**Patterns:**
 
