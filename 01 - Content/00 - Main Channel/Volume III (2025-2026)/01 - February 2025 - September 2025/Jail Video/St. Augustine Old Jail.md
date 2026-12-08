@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The St, Augustine Old Jail]]
+>**Locations:** [[The St. Augustine Old Jail]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
