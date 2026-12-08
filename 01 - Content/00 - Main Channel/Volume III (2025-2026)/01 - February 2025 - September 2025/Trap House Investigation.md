@@ -15,10 +15,10 @@ aliases:
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** N/A / Volume III
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Old Trap House]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
