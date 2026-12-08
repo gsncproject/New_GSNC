@@ -8,4 +8,4 @@ Auch der Ton spielt für die Wirkung des Videos eine wichtige Rolle. Ich wollte 
 
 Besonders wichtig war mir, dass sich die Spannung am Ende auf eine eher unerwartete und humorvolle Weise auflöst. Der vermeintliche Beobachter ist nämlich kein unheimlicher Stalker, sondern einfach nur ein Hamster. Ich wollte damit zeigen, dass sich die Wahrnehmung eines Raumes durch die Kombination aus Kamera, Schnitt und Ton verändern kann, obwohl sich an dem Raum selbst eigentlich nichts verändert hat.
 
-Rückblickend finde ich gerade diesen Gegensatz zwischen der bedrohlichen Wirkung und Sammys völlig normalem Verhalten interessant. Der Film soll zeigen, dass manchmal nicht das, was man sieht, unheimlich ist, sondern die Art, wie man es präsentiert bekommt.
+Rückblickend finde ich gerade diesen Gegensatz zwischen der bedrohlichen Wirkung und Sammie's völlig normalem Verhalten interessant. Der Film soll zeigen, dass manchmal nicht das was man sieht unheimlich ist, sondern die Art, wie man es präsentiert bekommt.
