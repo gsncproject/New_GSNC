@@ -1,12 +1,2 @@
-
-Reflexion – Der gleiche Raum, eine andere Welt
-
-Für meinen Kurzfilm habe ich mich dafür entschieden, mein eigenes Zimmer als Drehort zu verwenden. Die Idee dahinter war, einen eigentlich ganz normalen Raum so darzustellen, dass er für die Zuschauer nach und nach eine andere Wirkung bekommt. Inhaltlich habe ich mich für eine Mischung aus Thriller und Comedy entschieden. Eine Freundin arbeitet an einem Schulprojekt über Hamster und hat dabei zunehmend das Gefühl, beobachtet zu werden. Was sie allerdings nicht weiß: Sammy, mein Hamster, taucht immer wieder in ihrer Umgebung auf.
-
-Ich wollte, dass die Zuschauer Sammy bereits bemerken, bevor die Protagonistin ihn überhaupt wahrnimmt. Deshalb habe ich ihn in einigen Aufnahmen im Hintergrund platziert, während meine Freundin im Vordergrund zu sehen ist. Durch die unterschiedliche Schärfe wird die Aufmerksamkeit zunächst auf sie gelenkt. Gleichzeitig kann man Sammy beim genaueren Hinsehen entdecken. Auch seine Blicke und seine verschiedenen Positionen im Zimmer sollten den Eindruck vermitteln, dass er sie beobachtet. Dabei ist eigentlich nichts davon ungewöhnlich für einen Hamster. Es ist eher die Art, wie ich ihn filme, die sein Verhalten verdächtig erscheinen lässt.
-
-Auch der Ton spielt für die Wirkung des Films eine wichtige Rolle. Ich wollte nicht einfach durchgehend spannende Musik verwenden, sondern verschiedene Geräusche gezielt einsetzen. Dazu gehören beispielsweise normale Raumgeräusche und das Klappern von Sammys Futternapf. Dieses Geräusch wollte ich wiederholt einsetzen, ohne direkt zu zeigen, woher es kommt. Dadurch soll beim Publikum die Frage entstehen, was eigentlich gerade zu hören ist. Erst am Ende wird die Quelle der Geräusche deutlich, als Sammy auf meinem Laptop sitzt und sich putzt.
-
-Besonders wichtig war mir, dass sich die Spannung am Ende auf eine eher unerwartete und humorvolle Weise auflöst. Der vermeintliche Beobachter ist nämlich kein unheimlicher Fremder, sondern einfach nur ein Hamster. Ich wollte damit zeigen, dass sich die Wahrnehmung eines Raumes durch die Kombination aus Kamera, Schnitt und Ton verändern kann, obwohl sich an dem Raum selbst eigentlich nichts verändert hat.
-
-Rückblickend finde ich gerade diesen Gegensatz zwischen der bedrohlichen Wirkung und Sammys völlig normalem Verhalten interessant. Der Film soll zeigen, dass manchmal nicht das, was man sieht, unheimlich ist, sondern die Art, wie man es präsentiert bekommt.
+samjg223
+wusyhw9wuhwhuw
