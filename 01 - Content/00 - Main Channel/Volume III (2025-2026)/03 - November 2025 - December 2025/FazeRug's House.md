@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The House ]]
+>**Locations:** [[The House that belongs to FazeRug]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
