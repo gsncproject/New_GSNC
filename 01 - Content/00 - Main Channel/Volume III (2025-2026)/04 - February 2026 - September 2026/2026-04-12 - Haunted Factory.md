@@ -25,25 +25,10 @@ aliases:
 >- [[Arthur (Wangi Wangi)]]
 >
 >**Important Events:**
->**Patterns:**
-
->[!Information]
->https://youtu.be/KDAGWyEQIHo?is=0cQqyZrhy25Kej0f
->Title: We‘ll Never Come Back to This Haunted Factory. (PEOPLE CAME)
->Published: April 12th 2026
->feat. [[JoshDub]], [[JuicyFruitSnacks]], (The Boys) 
->[[Sam Golbach]] / [[Colby Brock]]
-
->[!Quick Summary]
->**Entites/Spirits**:
->- [[Irene McColl]] 
->- [[Arthur (Wangi Wangi)]]
->———
->**Important Events**:
 >- Lots of disembodied voices 
 >- Sam suspects that there might be something like a puppeteer 
->———
->**Patterns**:
+>
+>**Patterns:**
 
 They‘re in a goddamn thunderstorm
 
