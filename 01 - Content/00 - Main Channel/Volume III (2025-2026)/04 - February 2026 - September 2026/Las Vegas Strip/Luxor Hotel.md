@@ -1,9 +1,10 @@
 ---
 category: sam_and_colby
 last_updated: YYYY-MM-DD
-status: in_progress
+status: not_started
 tags:
   - gsnc
+  - vol_III
 type: video
 aliases:
 ---
@@ -14,10 +15,10 @@ aliases:
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** N/A / Volume III
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Luxor Hotel]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
