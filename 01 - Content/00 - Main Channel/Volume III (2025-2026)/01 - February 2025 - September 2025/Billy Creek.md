@@ -11,12 +11,7 @@ aliases:
 ---
 # Video Title
 
->[!information] 
->**Title / URL:**
->**Published:**
->**Featuring:**
->**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:** Billy Creek / Volume III
+
 
 >[!Quick Summary] 
 >**Locations:** [[The Billy Creek Village]]
