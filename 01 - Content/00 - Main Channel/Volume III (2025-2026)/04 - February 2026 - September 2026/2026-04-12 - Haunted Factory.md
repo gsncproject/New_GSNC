@@ -12,9 +12,9 @@ aliases:
 # We‘ll Never Come Back to This Haunted Factory. (PEOPLE CAME)
 
 >[!information] 
->**Title / URL:** [We‘ll Never Come Back to This Haunted Factory. (PEOPLE CAME)]()
->**Published:**
->**Featuring:**
+>**Title / URL:** [We‘ll Never Come Back to This Haunted Factory. (PEOPLE CAME)](https://youtu.be/KDAGWyEQIHo?is=0cQqyZrhy25Kej0f)
+>**Published:** April 12th, 2026
+>**Featuring:** [[JoshDub]] and [[JuicyFruitSnacks]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
 >**Series / Volume:**
 
