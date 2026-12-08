@@ -1,17 +1,18 @@
 ---
 category: sam_and_colby
-last_updated: YYYY-MM-DD
+last_updated: 2026-07-08
 status: finished
 tags:
   - gsnc
   - vol_III
 type: video
 aliases:
+  - We‘ll Never Come Back to This Haunted Factory. (PEOPLE CAME)
 ---
-# Video Title
+# We‘ll Never Come Back to This Haunted Factory. (PEOPLE CAME)
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [We‘ll Never Come Back to This Haunted Factory. (PEOPLE CAME)]()
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
