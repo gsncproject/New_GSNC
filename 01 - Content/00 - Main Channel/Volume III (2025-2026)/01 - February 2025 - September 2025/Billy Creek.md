@@ -9,9 +9,7 @@ tags:
 type: video
 aliases:
 ---
-# Video Title
-
-
+# Video Title 
 
 >[!Quick Summary] 
 >**Locations:** [[The Billy Creek Village]]
