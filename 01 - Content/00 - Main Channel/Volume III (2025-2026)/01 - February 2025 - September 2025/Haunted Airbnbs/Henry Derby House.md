@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume III
 
 >[!Quick Summary] 
->**Locations:** 
+>**Locations:** [[The Henry Derby House]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
