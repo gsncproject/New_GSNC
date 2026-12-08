@@ -5,6 +5,7 @@ status: not_started
 tags:
   - gsnc
   - vol_III
+  - billycreek
 type: video
 aliases:
 ---
@@ -18,7 +19,7 @@ aliases:
 >**Series / Volume:** Billy Creek / Volume III
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Billy Creek ]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
