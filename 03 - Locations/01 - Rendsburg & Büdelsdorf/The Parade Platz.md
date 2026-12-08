@@ -8,6 +8,7 @@ tags:
   - gsnc
 type: location
 location: 54.299831, 9.663792
+color: "#83A878"
 ---
 # Location Name
 
