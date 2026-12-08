@@ -1,3 +1,6 @@
 views:
   - type: map
     name: GSNC Map
+    filters:
+      and:
+        - location == "54.299831, 9.663792"
