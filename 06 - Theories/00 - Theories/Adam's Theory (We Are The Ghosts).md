@@ -4,6 +4,7 @@
 # Adam‘s Theory (We Are The Ghosts)
 **Related Notes**:
 - [[Stone-Tape Theory]] 
+- [[Retrocausality]] 
 ## Basic Concept 
 The idea behind this hypothesis is that, what we consider a ghostly haunting, doesn‘t come from actual ghosts, but ourselves. Specifically from other versions of ourselves displaced across time, memory or reality. Ghosts aren‘t dead people who hadn‘t passed on yet, but its a living consciousness bleeding into moments they don‘t belong to yet.
 
