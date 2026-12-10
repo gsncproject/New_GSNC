@@ -16,10 +16,10 @@ aliases:
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** HellWeek666 / Volume III
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Farrar Elementary School]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
