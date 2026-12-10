@@ -25,7 +25,7 @@ aliases:
 >- [[Creeper]]
 >- [[Mimic]] 
 >- [[Willy (unknown, Cresson)]]
->- [[Jonesie (A doctor)]]
+>- [[Jonesy]]
 >- [[Tony (unknown, Cresson)]]
 >
 >**Important Events:**
