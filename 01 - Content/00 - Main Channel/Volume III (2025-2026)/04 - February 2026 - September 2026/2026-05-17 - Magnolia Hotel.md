@@ -43,6 +43,7 @@ aliases:
 >- Lots of disembodied noises that sound like little girls
 >- Sam and Colby both saw the same figure in the window and it seemed to be taller than Colby 
 >- The camera light turns off, and after Sam asks it to do it again it turns off again 
+>
 >**Patterns:**
 
 >[!Information]
