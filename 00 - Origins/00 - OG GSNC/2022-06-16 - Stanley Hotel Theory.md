@@ -53,7 +53,7 @@ Open
 ([[Jean Douglas|Jean]] is with [[Colby Brock|Colby]])
 
 --- 
-[[Eddie (Stanley Hotel)]] —> [[Haunted School]] / [[2022-04-16 - The Stanley Hotel (Return)]]
+[[Eddie (Stanley Hotel)]] —> [[The Haunted School]] / [[2022-04-16 - The Stanley Hotel (Return)]]
 [[Lucy]] —> [[Tulpa]] (?)
 
 [[Eddie (Stanley Hotel)]] was probs in M&A‘s room 
@@ -118,7 +118,7 @@ I'm the lord
 Farther 
 You can tell 
 This is 
-[[Haunted School]] 
+[[The Haunted School]] 
 You'll see / [[Lucy]] 
 Pain 
 Looking 

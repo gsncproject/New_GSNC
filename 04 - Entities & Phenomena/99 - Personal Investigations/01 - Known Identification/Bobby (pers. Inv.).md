@@ -10,7 +10,7 @@
 - [[Malina‘s Attachments]]
 ## What do we know about Bobby?
 - Bobby is the only attachment that likes/loves hiding in the walls.
-- It possibly originates from [[Haunted School]]
+- It possibly originates from [[The Haunted School]]
 - It has to do with the [[Picture Incident]] 
 - Bobby has the key-phrase: [[I‘m behind you]]
 #### Puppeteer Concept:
