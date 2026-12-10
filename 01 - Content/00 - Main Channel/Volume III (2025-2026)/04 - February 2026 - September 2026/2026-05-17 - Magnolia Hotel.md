@@ -1,16 +1,18 @@
 ---
 category: sam_and_colby
-last_updated: YYYY-MM-DD
-status: in_progress
+last_updated: 2026-05-22
+status: not_started
 tags:
   - gsnc
+  - vol_III
 type: video
 aliases:
+  - "We Traumatized Him Forever: Haunted Magnolia Hotel (ft. Quackity)"
 ---
-# Video Title
+# We Traumatized Him Forever: Haunted Magnolia Hotel (ft. Quackity)
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [We Traumatized Him Forever: Haunted Magnolia Hotel (ft. Quackity)]()
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
