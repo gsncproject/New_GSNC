@@ -46,40 +46,6 @@ aliases:
 >
 >**Patterns:**
 
->[!Information]
->https://youtu.be/CFUSTfuodjg?is=wCUSu4k05lejCj0D
->Title: We Traumatized Him Forever: Haunted Magnolia Hotel (ft. Quackity)
->Published: May 17th 2026
->feat. [[Quackity]]
->[[Sam Golbach]] / [[Colby Brock]] 
-
->[!Quick Summary]
->**Entites/Spirits**:
->- [[James Campbell]] 
->- [[Emma Voelcker]] 
->- [[Helene Faust]] 
->- [[Sara (heartbreak c.o.d)]]
->- [[Shadow Figures]] 
->- [[Rosebud (Magnolia)]]
->- [[John (Magnolia)]]
->- [[Jenny (Magnolia)]]
->- [[William Faust]] / Bill / Will 
->- [[Mr. Deavors]] 
->- [[Cowboy (Magnolia)]]
->- [[Mike (unknown, Magnolia)]]
->- [[Mark (unknown, Magnolia)]]
->- [[Isabella (Magnolia)]]
->- [[Itzy (Magnolia)]] (like the spider-song)
->- ([[Sallie]])
->———
->**Important Events**:
->- Colby keeps adding new lore like nothing happened 
->- Lots of disembodied noises that sound like little girls
->- Sam and Colby both saw the same figure in the window and it seemed to be taller than Colby 
->- The camera light turns off, and after Sam asks it to do it again it turns off again 
->———
->**Patterns**:
-
 - Quackity kinda wants to leave immediately
 	- He believes in ghostiesss
 
