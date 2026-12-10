@@ -16,7 +16,7 @@ type: location
 >**Town / City:** [[Rendsburg]]
 >**Country:** [[Germany]]
 >**Current Status / Use:** Library / School / Museums
->**Public Access:** 
+>**Public Access:** Accessable for the public 
 
 >[!Quick Overview] 
 >Brief description of the place and why it is included in your local research.
