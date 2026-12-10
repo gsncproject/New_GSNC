@@ -5,14 +5,15 @@ status: in_progress
 tags:
   - local_location
   - gsnc
+  - Rendsburg
 type: location
 ---
-# Location Name
+# The Hohes Arsenal
 
 >[!information] 
->**Name:** 
+>**Name:** The Hohes Arsenal
 >**Location Type:** 
->**Town / City:**
+>**Town / City:** [[Rendsburg]]
 >**Region:** 
 >**Country:** 
 >**Current Status / Use:** 
