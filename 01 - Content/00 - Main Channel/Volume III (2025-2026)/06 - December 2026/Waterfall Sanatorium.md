@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume III
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Waterfall Sanatorium]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
