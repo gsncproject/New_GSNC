@@ -1,13 +1,15 @@
 ---
 category: sam_and_colby
-last_updated: YYYY-MM-DD
-status: in_progress
+last_updated: 2026-08-08
+status: finished
 tags:
   - gsnc
+  - vol_III
 type: video
 aliases:
+  - The Night We Spoke to Evil
 ---
-# Video Title
+# The Night We Spoke to Evil
 
 >[!information] 
 >**Title / URL:**
