@@ -21,7 +21,21 @@ aliases:
 >[!Quick Summary] 
 >**Locations:** [[The Cresson Sanatorium and Prison]]
 >**Entities / Spirits:**
+>- [[Joseph Kallinger]]
+>- [[Creeper]]
+>- [[Mimic]] 
+>- [[Willy (unknown, Cresson)]]
+>- [[Jonesie (A doctor?)]]
+>- [[Tony (unknown, Cresson)]]
+>
 >**Important Events:**
+>- They experience a lot of disembodied voices along the investigations 
+>- Colby brought up Sallie 
+>- It seems as though Sam was targeted the entire time
+>- Garrett and Sam almost get lost in the tunnels 
+>- Celina and Colby get whole speeches through the Spirit Bridge (which fyi is horrifying)
+>- Celina hears Sam‘s voice but the Spirit Bridge answers with „That‘s not my name“
+>
 >**Patterns:**
 
 >[!Information]
