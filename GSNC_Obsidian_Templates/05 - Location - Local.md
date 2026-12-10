@@ -1,6 +1,6 @@
 ---
 category: local_location
-last_updated: 2026-12-10
+last_updated: 
 status: in_progress
 tags:
   - local_location
