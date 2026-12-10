@@ -13,7 +13,6 @@ type: location
 >**Name:** 
 >**Location Type:** 
 >**Town / City:**
->**Region:** 
 >**Country:** 
 >**Current Status / Use:** 
 >**Public Access:** (only if verified)

@@ -14,10 +14,9 @@ type: location
 >**Name:** The Hohes Arsenal
 >**Location Type:** 
 >**Town / City:** [[Rendsburg]]
->**Region:** 
->**Country:** 
->**Current Status / Use:** 
->**Public Access:** (only if verified)
+>**Country:** [[Germany]]
+>**Current Status / Use:** Library / School / Museums
+>**Public Access:** 
 
 >[!Quick Overview] 
 >Brief description of the place and why it is included in your local research.
