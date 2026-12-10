@@ -16,10 +16,10 @@ aliases:
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:** 66
+>**Series / Volume:** HellWeek666 / Volume III
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Lemp Caverns]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
