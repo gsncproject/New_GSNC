@@ -12,14 +12,14 @@ aliases:
 # We Traumatized Him Forever: Haunted Magnolia Hotel (ft. Quackity)
 
 >[!information] 
->**Title / URL:** [We Traumatized Him Forever: Haunted Magnolia Hotel (ft. Quackity)]()
->**Published:**
->**Featuring:**
+>**Title / URL:** [We Traumatized Him Forever: Haunted Magnolia Hotel (ft. Quackity)](https://youtu.be/CFUSTfuodjg?is=wCUSu4k05lejCj0D)
+>**Published:** May 17th, 2026
+>**Featuring:** [[Quackity]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
 >**Series / Volume:**
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Magnolia Hotel]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
