@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** HellWeek666 / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[]]
+>**Locations:** [[The Old Hospital on College Hill]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

@@ -1,4 +1,4 @@
-#HellWeek666 #gsnc #vol_III 
+
 
 >[!Information]
 >https://youtu.be/GDD2VIevLIM?is=OU8cjAIq1lSqCsQU
