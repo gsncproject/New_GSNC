@@ -12,8 +12,8 @@ aliases:
 # The Night We Spoke to Evil
 
 >[!information] 
->**Title / URL:**
->**Published:**
+>**Title / URL:** [The Night We Spoke to Evil](https://youtu.be/SnFlIN1SW3Y?is=bmxS2yBdvJICkha9)
+>**Published:** 
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
 >**Series / Volume:**
