@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** HellWeek666 / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The Hoia Baciu FO]]
+>**Locations:** [[The Hoia Baciu Forest]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
