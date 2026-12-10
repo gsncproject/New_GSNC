@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The Brushy Mountain State Penitentiary]]
+>**Locations:** [[The Pennhurst Asylum]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
