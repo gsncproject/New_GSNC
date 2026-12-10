@@ -13,13 +13,13 @@ aliases:
 
 >[!information] 
 >**Title / URL:** [The Night We Spoke to Evil](https://youtu.be/SnFlIN1SW3Y?is=bmxS2yBdvJICkha9)
->**Published:** 
->**Featuring:**
+>**Published:** August 2nd, 2026
+>**Featuring:** [[CelinaSpookyBoo]] and [[Garrett Watts]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** N/A / Volume III
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Cresson Sanatorium and Prison]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
