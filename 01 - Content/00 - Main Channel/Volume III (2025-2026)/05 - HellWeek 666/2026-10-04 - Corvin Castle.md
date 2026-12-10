@@ -4,14 +4,17 @@ last_updated: 2026-10-09
 status: finished
 tags:
   - gsnc
+  - vol_III
+  - HellWeek666
 type: video
 aliases:
+  - "Dracula‘s Castle: It Wanted Us To Stay Forever"
 ---
-# Video Title
+# Dracula‘s Castle: It Wanted Us To Stay Forever
 
 >[!information] 
->**Title / URL:**
->**Published:**
+>**Title / URL:** [Dracula‘s Castle: It Wanted Us To Stay Forever](https://youtu.be/GDD2VIevLIM?is=OU8cjAIq1lSqCsQU)
+>**Published:** Oct
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
 >**Series / Volume:**
