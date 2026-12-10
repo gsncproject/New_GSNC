@@ -32,33 +32,11 @@ aliases:
 >- [[Shadow Figures]]
 >
 >**Important Events:**
->**Patterns:**
-
->[!Information]
->https://youtu.be/GDD2VIevLIM?is=OU8cjAIq1lSqCsQU
->Title: Dracula‘s Castle: It Wanted Us To Stay Forever 
->Published: October 4th 2026 
->feat. [[danielhowell]] and [[AmazingPhil]]
->[[Sam Golbach]] / [[Colby Brock]]
-
->[!Quick Summary]
->**Entities/Spirits**:
->- [[Vlad the Impaler]]
->- dark [[Poltergeists|Poltergeist]]
->- [[John Hunyadi]]
->- [[Elizabeth Hunyadi]]
->- [[Strigoi]]
->- [[Mattias (Corvin Castle)]]
->- 3 Turkish Prisoners 
->- [[Shadow Figures]]
->———
->**Important Events**:
 >- Dan and Phil‘s investigation in the torture chamber…
 >- Colby, Dan and Vlad‘s investigation in Capistrano Tower 
 >- The Estes Method 
->———
->**Patterns**:
-
+>
+>**Patterns:**
 
 FIRST VIDEO OF HELLWEEK LETSSSS GOOOOOOOOOOOOOOOO (gunna be so fucking stressed AHHH)
 
