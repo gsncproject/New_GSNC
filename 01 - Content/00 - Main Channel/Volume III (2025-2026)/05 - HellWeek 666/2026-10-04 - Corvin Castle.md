@@ -14,14 +14,23 @@ aliases:
 
 >[!information] 
 >**Title / URL:** [Dracula‘s Castle: It Wanted Us To Stay Forever](https://youtu.be/GDD2VIevLIM?is=OU8cjAIq1lSqCsQU)
->**Published:** Oct
->**Featuring:**
+>**Published:** October 4th, 2026
+>**Featuring:** [[danielhowell]] and [[AmazingPhil]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** HellWeek666 / Volume III
 
 >[!Quick Summary] 
->**Locations:**
+>**Locations:** [[The Corvin Castle]]
 >**Entities / Spirits:**
+>- [[Vlad the Impaler]]
+>- dark [[Poltergeists|Poltergeist]]
+>- [[John Hunyadi]]
+>- [[Elizabeth Hunyadi]]
+>- [[Strigoi]]
+>- [[Mattias (Corvin Castle)]]
+>- 3 Turkish Prisoners 
+>- [[Shadow Figures]]
+>
 >**Important Events:**
 >**Patterns:**
 
