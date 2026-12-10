@@ -3,8 +3,7 @@ category: local_location
 last_updated: 2026-12-10
 status: in_progress
 tags:
-  - location
-  - local_research
+  - local_location
   - gsnc
 type: location
 ---

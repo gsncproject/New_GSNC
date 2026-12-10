@@ -1,10 +1,9 @@
 ---
 category: local_location
-last_updated: YYYY-MM-DD
+last_updated: 2026-12-10
 status: in_progress
 tags:
-  - location
-  - local_research
+  - local_location
   - gsnc
 type: location
 ---
