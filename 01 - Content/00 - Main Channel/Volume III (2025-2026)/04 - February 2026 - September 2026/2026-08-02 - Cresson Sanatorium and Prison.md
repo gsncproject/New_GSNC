@@ -25,7 +25,7 @@ aliases:
 >- [[Creeper]]
 >- [[Mimic]] 
 >- [[Willy (unknown, Cresson)]]
->- [[Jonesie (A doctor?)]]
+>- [[Jonesie (A doctor)]]
 >- [[Tony (unknown, Cresson)]]
 >
 >**Important Events:**
@@ -37,31 +37,6 @@ aliases:
 >- Celina hears Sam‘s voice but the Spirit Bridge answers with „That‘s not my name“
 >
 >**Patterns:**
-
->[!Information]
->https://youtu.be/SnFlIN1SW3Y?is=bmxS2yBdvJICkha9
->Title: The Night We Spoke to Evil
->Published: August 2nd 2026 
->feat. [[Garrett Watts]] and [[CelinaSpookyBoo]]
-
->[!Quick Summary]
->**Entites/Spirits**:
->- [[Joseph Kallinger]]
->- [[Creeper]]
->- [[Mimic]] 
->- [[Willy (unknown, Cresson)]]
->- [[Jonesie (A doctor?)]]
->- [[Tony (unknown, Cresson)]] 
->———
->**Important Events**:
->- They experience a lot of disembodied voices along the investigations 
->- Colby brought up Sallie 
->- It seems as though Sam was targeted the entire time
->- Garrett and Sam almost get lost in the tunnels 
->- Celina and Colby get whole speeches through the Spirit Bridge (which fyi is horrifying)
->- Celina hears Sam‘s voice but the Spirit Bridge answers with „That‘s not my name“
->———
->**Patterns**:
 
 *(First off I never thought I‘d see the day SnC collab with Garrett. And that scares me.)*
 
