@@ -19,7 +19,7 @@ type: research
 >**Related Videos:**
 
 >[!Quick Overview]
->Summarise what is known, what remains unexplained, and why the subject is included. Avoid presenting a mystery as proof of a paranormal or conspiratorial explanation.
+>Summarise what is known, what remains unexplained, and why the subject is included.
 
 ## Established Background
 ## What Is Unknown?
@@ -30,7 +30,6 @@ type: research
 ### Supporting Information
 ### Contradicting Information
 ### Other Possibilities
-
 ## Investigations & Developments
 ## Connection to Sam & Colby
 ## Questions Still Open
