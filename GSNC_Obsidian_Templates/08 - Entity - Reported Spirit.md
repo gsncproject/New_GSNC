@@ -17,7 +17,7 @@ type: entity
 >**Source of Report:**
 
 >[!Quick Overview] 
->Summarize how this entity is described in the source material. This note documents reports and claims; it does not establish that a spirit or entity exists.
+>Summarize how this entity is described in the source material.
 
 ## Reported Identity / Description 
 ## Reported History

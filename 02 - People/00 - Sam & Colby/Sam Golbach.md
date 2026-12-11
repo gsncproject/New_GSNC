@@ -40,6 +40,6 @@ type: person
 ### Appearances
 ## Public Statements & Interviews
 ### Related People 
--   \[\[ \]\]
+- [[Colby Brock]]
 ## Sources
 ## Additional Notes
