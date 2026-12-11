@@ -22,6 +22,10 @@ type: research
 >Describe what appears to recur and where it has been noticed. A recurrence does not automatically establish a meaningful connection.
 
 ## Observations
+- **Occurrence:**
+- **Video / Source:**
+- **Timestamp**
+
 | Occurrence | Video / Source | Timestamp / Page | Context | Notes |
 |---|---|---|---|---|
 | | | | | |
