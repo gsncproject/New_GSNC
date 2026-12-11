@@ -12,9 +12,7 @@ type: collection
 >[!information]
 >**Collection Type:** Video Series / Case Collection / Topic Collection / Research Set / Other
 >**Time Period:**
->**Scope:**
 >**Related Volume / Project:**
->**Status:**
 
 >[!Quick Overview]
 >Explain what unites the notes in this collection and what the collection is intended to document.
