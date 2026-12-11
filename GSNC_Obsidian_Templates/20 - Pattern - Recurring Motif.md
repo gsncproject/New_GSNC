@@ -28,10 +28,6 @@ type: research
 - **Context**:
 - **Notes:**
 
-| Occurrence | Video / Source | Timestamp / Page | Context | Notes |
-|---|---|---|---|---|
-| | | | | |
-
 ## Frequency & Distribution
 ## Variations
 ## Possible Connections
