@@ -18,10 +18,10 @@ type: reference
 >**Archive / Collection:**
 >**Reference Number:**
 >**Original Location / Repository:**
->**Digitised Copy / URL:**
+>**Digitized Copy / URL:**
 
 >[!Quick Overview]
->Identify the document, its origin and what it may help establish. Do not assume authenticity without checking provenance.
+>Identify the document, its origin and what it may help establish. 
 
 ## Description & Contents
 ## Historical Context
