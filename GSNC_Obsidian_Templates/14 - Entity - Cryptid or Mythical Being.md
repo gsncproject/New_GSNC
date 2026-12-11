@@ -48,9 +48,9 @@ type: entity
 
 ## Appearances in Sam & Colby Content
 - **Video:**
-  - **Timestamp:**
-  - **What is mentioned / shown:**
-  - **Source or speaker:**
+	- **Timestamp:**
+	- **What is mentioned / shown:**
+	- **Source or speaker:**
 
 ## Other Public Reports / Depictions
 ### Similar Accounts
