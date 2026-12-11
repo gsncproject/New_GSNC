@@ -25,23 +25,19 @@ type: research
 ### Commonly Reported Characteristics
 ### Variations / Types
 ### Terminology
-
 ## Historical & Cultural Background
 ## Reported Occurrences
 ### Accounts in Sam & Colby Content
 - **Video:**
-- **Timestamp:**
-- **What was observed / claimed:**
-- **Who reported it:**
-
+	- **Timestamp:**
+	- **What was observed / claimed:**
+	- **Who reported it:**
 ### Other Public Accounts
-
 ## Possible Explanations
 ### Environmental / Physical
 ### Psychological / Perceptual
 ### Technical / Recording-Related
 ### Paranormal Interpretations
-
 ## Evidence & Limitations
 ## Related Phenomena, Entities & Theories
 - 
