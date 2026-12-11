@@ -7,16 +7,15 @@ tags:
   - equipment
 type: research
 ---
-
 # Equipment Name
 
-> \[!information\] **Name:** **Type:** **Purpose:** **Manufacturer /
+>[!information] 
+>**Name:** 
+>**Type:** **Purpose:** **Manufacturer /
 > Model:** (if known)
 
 > \[!Quick Overview\] What the equipment is and how it is described or
 > used in the relevant material.
-
-------------------------------------------------------------------------
 
 ## \### Description
 

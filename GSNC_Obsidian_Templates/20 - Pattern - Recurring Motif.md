@@ -27,7 +27,6 @@ type: research
 - **Timestamp / Page:**
 - **Context**:
 - **Notes:**
-
 ## Frequency & Distribution
 ## Variations
 ## Possible Connections
@@ -36,7 +35,6 @@ type: research
 ### Related Events
 ### Related Entities
 ### Related Theories
-
 ## Supporting Observations
 ## Contradicting / Missing Observations
 ## Alternative Explanations
