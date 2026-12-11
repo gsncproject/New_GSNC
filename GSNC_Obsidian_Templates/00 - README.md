@@ -30,7 +30,7 @@ tags:
 ```
 
 Suggested `status` values: - `to_research` - `in_progress` -
-`documented` - `needs_review` - `archived`
+`finished` - `needs_review` - `archived`
 
 Suggested `type` values: - `person` - `location` - `video` -
 `investigation` - `entity` - `theory` - `research` -
