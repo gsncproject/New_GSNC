@@ -45,27 +45,21 @@ type: entity
 ### Traditional Accounts
 ### Modern Reports / Sightings
 ### Encounters
-
 ## Appearances in Sam & Colby Content
 - **Video:**
 	- **Timestamp:**
 	- **What is mentioned / shown:**
 	- **Source or speaker:**
-
 ## Other Public Reports / Depictions
 ### Similar Accounts
 ### Media, Literature & Popular Culture
 ### Possible Connections to Other Beings
-
 ## Explanations & Interpretations
 ### Folkloric / Cultural Interpretations
 ### Scientific or Natural Explanations
 ### Alternative Theories
-
 ## Contradicting Information / Uncertainties
 - 
-
 ## Sources
 - 
-
 ## Additional Notes
