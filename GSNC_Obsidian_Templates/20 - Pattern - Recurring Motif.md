@@ -24,7 +24,9 @@ type: research
 ## Observations
 - **Occurrence:**
 - **Video / Source:**
-- **Timestamp**
+- **Timestamp / Page:**
+- **Context**:
+- **Notes:**
 
 | Occurrence | Video / Source | Timestamp / Page | Context | Notes |
 |---|---|---|---|---|
