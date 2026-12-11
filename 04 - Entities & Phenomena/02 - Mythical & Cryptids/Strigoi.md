@@ -1,4 +1,4 @@
-#gsnc #mythology
+
 
 # Strigoi
 **Related Notes**:
