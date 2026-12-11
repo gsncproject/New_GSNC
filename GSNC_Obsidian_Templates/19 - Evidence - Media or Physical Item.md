@@ -26,17 +26,14 @@ type: evidence
 - **When:**
 - **Where it originated:**
 - **How it entered the archive:**
-
 ## Direct Observations
 Record only what can be directly seen, heard, read, or otherwise inspected.
-
 ## Claims / Interpretations Associated with It
 ## Verification & Authenticity
 ### Original / Unedited Source
 ### Editing, Cropping or Enhancement
 ### Metadata / Context
 ### Independent Corroboration
-
 ## Limitations & Alternative Explanations
 ## Related Evidence
 - 
