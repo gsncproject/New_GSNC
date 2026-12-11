@@ -25,17 +25,14 @@ type: research
 ### Names and Epithets
 ### Domains / Responsibilities
 ### Family, Relationships & Associations
-
 ## Mythological Accounts
 ### Origin / Creation Stories
 ### Major Myths
 ### Symbols & Attributes
-
 ## Historical & Cultural Context
 ### Worship / Cultural Practices
 ### Historical Evidence
 ### Changes Across Time
-
 ## Variants Across Sources
 ## Modern Depictions & Popular Culture
 ## Connection to Sam & Colby / Archive Research
