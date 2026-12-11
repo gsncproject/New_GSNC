@@ -25,25 +25,21 @@ type: entity
 ### Names / Titles
 ### Role within the Tradition
 ### Related Beings
-
 ## Origin & Traditional Accounts
 ### Earliest Known References
 ### Religious / Cultural Context
 ### Historical Development
-
 ## Description & Attributes
 ### Traditional Depictions
 ### Powers / Abilities in Source Accounts
 ### Symbols / Associations
-
 ## Modern Accounts & Interpretations
 ### Reported Encounters
 ### Appearances in Sam & Colby Content
 - **Video:**
-- **Timestamp:**
-- **Claim / Description:**
-- **Who makes the claim:**
-
+	- **Timestamp:**
+	- **Claim / Description:**
+	- **Who makes the claim:**
 ## Different Traditions & Interpretations
 ## Historical / Scholarly Perspectives
 ## Contradicting Information & Uncertainties

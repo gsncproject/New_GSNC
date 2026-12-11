@@ -26,21 +26,17 @@ type: entity
 - **Alternative Names:**
 - **Related Beings / Variants:**
 - **Known or Claimed Origin:**
-
 ## Description
 ### Physical Appearance
 ### Distinguishing Features
 ### Reported Abilities / Characteristics
-
 ## Origins & Background
 ### Folklore / Mythological Background
 ### Historical References
 ### Cultural Significance
-
 ## Habitat / Associated Locations
 ### Reported Range / Environment
 ### Specific Locations or Regions
-
 ## Behaviour / Reported Activity
 ### Traditional Accounts
 ### Modern Reports / Sightings
