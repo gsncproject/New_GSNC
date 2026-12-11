@@ -11,7 +11,7 @@ type: entity
 # The Devil
 
 >[!information]
->**Name / Label:** The D
+>**Name / Label:** The Devil / [[Satan]]
 >**Tradition / Religion / Culture:**
 >**Classification:**
 >**Associated Texts / Sources:**
@@ -19,7 +19,8 @@ type: entity
 >**First Mentioned In:**
 
 >[!Quick Overview]
->Describe how the being is understood within its source tradition and why it is relevant to the archive. Do not treat beliefs, folklore, or paranormal claims as independently verified facts.
+>Describe how the being is understood within its source tradition and why it is relevant to the archive.
+>
 
 ## Identity & Classification
 ### Names / Titles
