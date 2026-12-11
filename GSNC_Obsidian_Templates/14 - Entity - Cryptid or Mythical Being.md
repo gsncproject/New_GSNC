@@ -4,7 +4,6 @@ last_updated: YYYY-MM-DD
 status: in_progress
 tags:
   - gsnc
-  - entity
   - folklore
 type: entity
 ---
