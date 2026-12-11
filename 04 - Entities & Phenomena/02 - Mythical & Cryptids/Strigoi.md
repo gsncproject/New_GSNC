@@ -20,4 +20,3 @@ One of the earliest recorded supposedly Strigoi cases is [[Jure Grando Alilović
 - [Grokipedia: Strigoi](https://grokipedia.com/page/Strigoi)
 - [Romanian Folklore and Rituals](https://mythologyworldwide.com/the-strigoi-romanian-vampire-folklore-rituals/)
 - [Wikipedia: Strigoi](https://en.wikipedia.org/wiki/Strigoi)
-- 
