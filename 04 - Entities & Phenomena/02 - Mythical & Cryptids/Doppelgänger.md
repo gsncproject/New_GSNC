@@ -44,10 +44,8 @@ aliases:
 ### Modern Reports / Sightings
 ### Encounters
 ## Appearances in Sam & Colby Content
-- **Video:**
-	- **Timestamp:**
-	- **What is mentioned / shown:**
-	- **Source or speaker:**
+- [[2021-10-28 - Waverly Hills Sanatorium|Overnight in Haunted Waverly Hills Sanatorium]]
+- [[Trans-Allegheny]]
 ## Other Public Reports / Depictions
 ### Similar Accounts
 ### Media, Literature & Popular Culture
