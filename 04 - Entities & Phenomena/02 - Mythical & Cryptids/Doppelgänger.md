@@ -1,6 +1,6 @@
 ---
-category: cryptid_or_mythical_being
-last_updated: YYYY-MM-DD
+category: folklore_being
+last_updated: 2026-12-16
 status: in_progress
 tags:
   - gsnc
@@ -13,7 +13,7 @@ aliases:
 
 >[!information]
 >**Name / Label:** Doppelgänger / Double-Walker
->**Category:** Folklore Being / Legendary Animal / Other
+>**Category:** Folklore Being
 >**Origin / Cultural Context:**
 >**Associated Location(s):**
 >**First Mentioned In:**
