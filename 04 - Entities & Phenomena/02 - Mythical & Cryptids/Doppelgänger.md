@@ -7,7 +7,7 @@ tags:
   - folklore
 type: entity
 ---
-# Being / Creature Name
+# Doppelgänger
 
 >[!information]
 >**Name / Label:**
