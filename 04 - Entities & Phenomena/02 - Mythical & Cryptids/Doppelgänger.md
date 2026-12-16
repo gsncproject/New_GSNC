@@ -45,11 +45,12 @@ aliases:
 ### Encounters
 ## Appearances in Sam & Colby Content
 - [[2021-10-28 - Waverly Hills Sanatorium|Overnight in Haunted Waverly Hills Sanatorium]]
-- [[Trans-Allegheny]]
+- [[2022-10-23 - Trans-Allegheny Lunatic Asylum|Terrifying Encounter in Appalachian Asylum]]
 ## Other Public Reports / Depictions
 ### Similar Accounts
 ### Media, Literature & Popular Culture
 ### Possible Connections to Other Beings
+- 
 ## Explanations & Interpretations
 ### Folkloric / Cultural Interpretations
 ### Scientific or Natural Explanations
