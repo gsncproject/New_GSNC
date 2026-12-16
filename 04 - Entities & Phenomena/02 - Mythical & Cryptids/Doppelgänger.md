@@ -51,7 +51,7 @@ aliases:
 ### Media, Literature & Popular Culture
 ### Possible Connections to Other Beings
 - In [[Ancient Egypt]] there is a similar ghostly being the [[Ka]], which is a spiritual double that shares the same memories and emotions as the living person. It can act independently and even appears in myths such as the alternative [[Helen of Troy]].
-- In the [[Norse Mythology]] we have the [[Vard]]
+- In the [[Norse Mythology]] we have the [[Vardo]]
 ## Explanations & Interpretations
 ### Folkloric / Cultural Interpretations
 ### Scientific or Natural Explanations
