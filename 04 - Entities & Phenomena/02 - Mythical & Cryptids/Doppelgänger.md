@@ -50,7 +50,7 @@ aliases:
 ### Similar Accounts
 ### Media, Literature & Popular Culture
 ### Possible Connections to Other Beings
-- 
+- In [[Ancient Egypt]] there is a similar 
 ## Explanations & Interpretations
 ### Folkloric / Cultural Interpretations
 ### Scientific or Natural Explanations
