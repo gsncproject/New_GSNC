@@ -6,12 +6,14 @@ tags:
   - gsnc
   - folklore
 type: entity
+aliases:
+  - Double-Walker
 ---
 # Doppelgänger
 
 >[!information]
->**Name / Label:**
->**Category:** Cryptid / Mythological Creature / Folklore Being / Legendary Animal / Other
+>**Name / Label:** Doppelgänger / Double-Walker
+>**Category:** Folklore Being / Legendary Animal / Other
 >**Origin / Cultural Context:**
 >**Associated Location(s):**
 >**First Mentioned In:**
