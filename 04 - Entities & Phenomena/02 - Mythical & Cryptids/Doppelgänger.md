@@ -21,7 +21,7 @@ aliases:
 >**Source(s) of Report / Tradition:**
 
 >[!Quick Overview]
->The word "Doppelgänger" is German and means literally translated "Double-Walker", which is referring to a duplicate of a living or dead person. In [[German Folklore]] a Doppelgänger isn't a physical twin but a supernatural apparition connected to one individual. If you ever see your own Doppelgänger thats considered an omen for illness, d
+>The word "Doppelgänger" is German and means literally translated "Double-Walker", which is referring to a duplicate of a living or dead person. In [[German Folklore]] a Doppelgänger isn't a physical twin but a supernatural apparition connected to one individual. If you ever see your own Doppelgänger thats considered an omen for illness, danger or even death.
 
 ## Classification / Identity
 - **Type / Classification:**

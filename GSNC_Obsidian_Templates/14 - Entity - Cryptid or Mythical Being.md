@@ -43,9 +43,6 @@ type: entity
 ### Encounters
 ## Appearances in Sam & Colby Content
 - **Video:**
-	- **Timestamp:**
-	- **What is mentioned / shown:**
-	- **Source or speaker:**
 ## Other Public Reports / Depictions
 ### Similar Accounts
 ### Media, Literature & Popular Culture
