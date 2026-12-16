@@ -12,7 +12,7 @@ type: entity
 >[!information]
 >**Name / Label:**
 >**Category:** Cryptid / Mythological Creature / Folklore Being / Legendary Animal / Other
->**Origin / Cultural Context:**
+>**Origin:**
 >**Associated Location(s):**
 >**First Mentioned In:**
 >**Associated People:**

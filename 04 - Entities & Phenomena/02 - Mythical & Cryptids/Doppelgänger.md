@@ -14,7 +14,7 @@ aliases:
 >[!information]
 >**Name / Label:** Doppelgänger / Double-Walker
 >**Category:** Folklore Being
->**Origin / Cultural Context:** 
+>**Origin:** [[German Folklore]]
 >**Associated Location(s):**
 >**First Mentioned In:**
 >**Associated People:**
