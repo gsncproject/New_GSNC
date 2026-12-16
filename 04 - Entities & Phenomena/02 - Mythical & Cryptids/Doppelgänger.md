@@ -21,7 +21,7 @@ aliases:
 >**Source(s) of Report / Tradition:**
 
 >[!Quick Overview]
->Briefly describe the being, how it is commonly portrayed, and why it is relevant to the archive. Keep documented folklore, reported encounters, and modern interpretations distinct.
+>The word "Doppelgänger" is German and means literally translated "Double-Walker", which is referring to a duplicate of a living or dead person.
 
 ## Classification / Identity
 - **Type / Classification:**
