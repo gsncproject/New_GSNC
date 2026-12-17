@@ -11,6 +11,7 @@ tags:
 type: person
 ---
 # Sam Golbach
+
 >[!information] 
 >**Full Name**: Samuel John Golbach 
 >**Known As**: Sam Golbach 
