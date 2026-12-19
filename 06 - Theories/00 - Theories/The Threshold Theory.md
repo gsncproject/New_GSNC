@@ -40,6 +40,9 @@ But as always I have no fucking idea if there is an actual connection between th
 	- **Motif:** Door / Closing sth.
 2. **Conjuring House (2021)**
 	- **Date:** 2021-07-25
+	- **People Involved:** [[Sam Golbach]], [[Colby Brock]], [[Amanda Raye]], [[Katrina Stuart]], and [[Stas Vuu]]
+	- **Statements:** "Modern Gate" / "Limit" / "Closing the door"
+	- **Motif:** G
 ### Contradicting Information
 ## Related Patterns
 ## Alternative Explanations
