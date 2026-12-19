@@ -16,7 +16,8 @@ type: theory
 >**Related People:** [[Sam Golbach]], [[Colby Brock]], [[Jake Webber]], [[Corey Scherer]], [[Katrina Stuart]], [[Stas Vuu]], [[Amanda Raye]], [[Nate Hardy]], [[FazeRug]], [[GroovyGavin]], [[Tyler Blanchard]], [[CelinaSpookyBoo]], [[Garrett Watts]]
 
 >[!Theory] 
->So, I have notcied something across
+>So, I have notcied something across multiple Sam and Colby investigations, and I'm starting to think that there might be a recurring pattern or in this case door/gate motif.
+>
 
 ### Background
 ## What led to this theory?
