@@ -21,7 +21,7 @@ type: theory
 >And that’s where things got interesting.
 >Because we’re not just talking about someone mentioning a random door. Some of these statements involve doors being closed or locked, people entering somewhere, and potentially not being able to leave again.
 >Especially the two newer statements from Lake Shawnee and Cresson. Both mention doors being locked forever, which is a pretty specific similarity.
->I don’t know if there’s actually a connection between them, but six occurrences are enough for me to start investigating.
+>H I don’t know if there’s actually a connection between them, but six occurrences are enough for me to start investigating.
 
 Supporting Information
 
