@@ -30,8 +30,9 @@ Because we are not talking about someone random mentioning random doors. Some of
 
 Especially the Cresson and Shawnee references are the most interesting ones. Both are mentioning a door being locked forever, which is very specific btw.
 
-But as always I have no fucking idea if 
+But as always I have no fucking idea if there is an actual connection between these six incidences or if they're just coincidences. Even though we all know that coincidences don't exist, right?
 ### Supporting Information
+## 
 ### Contradicting Information
 ## Related Patterns
 ## Alternative Explanations
