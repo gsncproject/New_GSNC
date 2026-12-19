@@ -13,7 +13,7 @@ type: theory
 >**Created:** 2026-12-19
 >**Related Videos:** [[Stanley Hotel (1)]], [[2021-07-25 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]], [[2022-06-26 - Black Swan Inn|A Horrifying Encounter at Haunted Black Swan Estate]], [[2022-07-03 - Cosmo Hotel|The Hauntings of Cosmo Hotel (w/ FazeRug)]], [[Appalachian Mountains]], [[2026-08-02 - Cresson Sanatorium and Prison|The Night We Spoke to Evil]]
 >**Related Locations:** [[The Stanley Hotel]], [[The Conjuring House]], [[The Black Swan Inn]], [[The Cosmopolitican Hotel]], [[The Lake Shawnee Amusement Park]], [[The Cresson Sanatorium and Prison]]
->**Related People:** [[Sam Golbach]], [[Colby Brock]], [[Katrina Stuart]], [[Stas Vuu]], [[Amanda Raye]]
+>**Related People:** [[Sam Golbach]], [[Colby Brock]], [[Jake Webber]], [[Corey Scherer]], [[Katrina Stuart]], [[Stas Vuu]], [[Amanda Raye]], [[Nate Hardy]], [[FazeRug]], [[GroovyGavin]], [[Tyler Blanchard]], [[Celina]]
 
 >[!Theory] 
 >State the theory in a few clear sentences. What are you proposing, and what are you trying to explain?
