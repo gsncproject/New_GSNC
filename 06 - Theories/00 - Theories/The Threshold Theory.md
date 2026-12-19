@@ -59,6 +59,8 @@ But as always I have no fucking idea if there is an actual connection between th
 5. **Lake Shawnee (2026)**
 	- **Date:** 2026-07-05
 	- **People Involved:** [[Sam Golbach]], [[Colby Brock]], [[GroovyGavin]], and [[Tyler Blanchard]]
+	- **Statement:** "Once you enter, the door will be locked behind you forever."
+	- **Motif:** Entering / Locking sth. / Being trapped / Forever 
 ### Contradicting Information
 ## Related Patterns
 ## Alternative Explanations
