@@ -17,7 +17,7 @@ type: theory
 
 >[!Theory] 
 >So, I have notcied something across multiple Sam and Colby investigations, and I'm starting to think that there might be a recurring pattern or in this case door/gate motif.
->
+>It started with just three videos that immediately caught my attention: [[Stanley Hotel (1)]],
 
 ### Background
 ## What led to this theory?
