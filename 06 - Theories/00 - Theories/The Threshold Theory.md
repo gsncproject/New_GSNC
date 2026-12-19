@@ -44,7 +44,10 @@ But as always I have no fucking idea if there is an actual connection between th
 	- **Statements:** "Modern Gate" / "Limit" / "Closing the door"
 	- **Motif:** Gate / Boundary / Closing sth.
 3. **Black Swan Inn (2022)**
-	- **Date:** 2022
+	- **Date:** 2022-06-26
+	- **People Involved:** [[Sam Golbach]], [[Colby Brock]], and [[Nate Hardy]]
+	- **Statement:** "Closing the door"
+	- **Additional Detail:** A reference to God and prayer follows the statement.
 ### Contradicting Information
 ## Related Patterns
 ## Alternative Explanations
