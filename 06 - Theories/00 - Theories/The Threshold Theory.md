@@ -24,7 +24,9 @@ type: theory
 ## What led to this theory?
 I originally thought about the similarities between Stanley, Cresson and Shawnee.
 
-And of course I believed they were just unrelated incidences. However, when I started looking through my 
+And of course I believed they were just unrelated incidences. However, when I started looking through my older transcript, ooops there were more incidences about doors and gates. This is where it gets interesting.
+
+Because we are not talking ab
 ### Supporting Information
 ### Contradicting Information
 ## Related Patterns
