@@ -48,6 +48,8 @@ But as always I have no fucking idea if there is an actual connection between th
 	- **People Involved:** [[Sam Golbach]], [[Colby Brock]], and [[Nate Hardy]]
 	- **Statement:** "Closing the door"
 	- **Additional Detail:** A reference to God and prayer follows the statement.
+	- **Motif:** Closing sth. / Religious 
+4. **Cosmopolitican **
 ### Contradicting Information
 ## Related Patterns
 ## Alternative Explanations
