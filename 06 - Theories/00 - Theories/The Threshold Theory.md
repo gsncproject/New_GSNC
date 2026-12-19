@@ -18,7 +18,7 @@ type: theory
 >[!Theory] 
 >So, I have notcied something across multiple Sam and Colby investigations, and I'm starting to think that there might be a recurring pattern or in this case door/gate motif.
 >It started with just three videos that immediately caught my attention: [[Stanley Hotel (1)]], [[2026-08-02 - Cresson Sanatorium and Prison|The Night We Spoke to Evil]], [[Appalachian Mountains]]. But when I had gone through some of the older transcripts, I found more occurrences. And now I'm sitting here with six investigations with which I dunno what to do with now.
->WHat exactly does this mean? I have no fucking idea, I was hoping you could tell me. 
+>What exactly does this mean? I have no fucking idea, I was hoping you could tell me. But it's still interesting enough that apparently doors/gates/entering/closing are becoming recurring things.
 
 ### Background
 ## What led to this theory?
