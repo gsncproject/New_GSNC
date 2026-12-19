@@ -17,3 +17,5 @@ What if they're something that exists because of the attention, belief, experien
 After researching about this hypothesis for more than an hour I have come to the conclusion that an [[Egregore]] cannot attach itself to a human, it can only attach itself to a place or building and it can only in influence a person through emotions and thoughts. 
 
 This means this theory is a bust. 
+#### 2026-11-16 
+Sam Golbach came up with the same fucking idea. After I fucking rejected it.
