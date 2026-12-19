@@ -37,6 +37,7 @@ But as always I have no fucking idea if there is an actual connection between th
 	- **Date:** 2019-06-03
 	- **People Involved:**: [[Sam Golbach]], [[Colby Brock]], [[Corey Scherer]], and [[Jake Webber]]
 	- **Statement:** "The door that closed"
+	- **Additional Detail:** [[Lucy]] is known to close doors.
 	- **Motif:** Door / Closing sth.
 2. **Conjuring House (2021)**
 	- **Date:** 2021-07-25
@@ -54,7 +55,8 @@ But as always I have no fucking idea if there is an actual connection between th
 	- **People Involved:** [[Sam Golbach]], [[Colby Brock]], and [[FazeRug]]
 	- **Statements:** "Door" / "Close"
 	- **Additional Detail:** Sam asks whether the spirit closes doors.
-	- 
+	- **Motif:** Door / Closing sth.
+- 
 ### Contradicting Information
 ## Related Patterns
 ## Alternative Explanations
