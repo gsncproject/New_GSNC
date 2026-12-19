@@ -26,7 +26,9 @@ I originally thought about the similarities between Stanley, Cresson and Shawnee
 
 And of course I believed they were just unrelated incidences. However, when I started looking through my older transcript, ooops there were more incidences about doors and gates. This is where it gets interesting.
 
-Because we are not talking ab
+Because we are not talking about someone random mentioning random doors. Some of this references involve doors locking or closing, people entering somewhere, and maybe not being able to ever leave again.
+
+Especially the Cresson and Shawnee 
 ### Supporting Information
 ### Contradicting Information
 ## Related Patterns
