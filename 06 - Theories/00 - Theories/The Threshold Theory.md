@@ -22,7 +22,9 @@ type: theory
 
 ### Background
 ## What led to this theory?
-I originally thought tay
+I originally thought about the similarities between Stanley, Cresson and Shawnee.
+
+And of course I believed they were just unrelated incidences. However, when I started looking through my 
 ### Supporting Information
 ### Contradicting Information
 ## Related Patterns
