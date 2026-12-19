@@ -56,7 +56,8 @@ But as always I have no fucking idea if there is an actual connection between th
 	- **Statements:** "Door" / "Close"
 	- **Additional Detail:** Sam asks whether the spirit closes doors.
 	- **Motif:** Door / Closing sth.
-5. 
+5. **Lake Shawnee (2026)**
+	- **2026-**
 ### Contradicting Information
 ## Related Patterns
 ## Alternative Explanations
