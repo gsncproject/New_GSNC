@@ -57,7 +57,8 @@ But as always I have no fucking idea if there is an actual connection between th
 	- **Additional Detail:** Sam asks whether the spirit closes doors.
 	- **Motif:** Door / Closing sth.
 5. **Lake Shawnee (2026)**
-	- **2026-**
+	- **Date:** 2026-07-05
+	- **People Involved:** [[Sam Golbach]], [[Colby Brock]], [[GroovyGavin]], and [[Tyler Blanchard]]
 ### Contradicting Information
 ## Related Patterns
 ## Alternative Explanations
