@@ -51,7 +51,10 @@ But as always I have no fucking idea if there is an actual connection between th
 	- **Motif:** Closing sth. / Religious 
 4. **Cosmopolitan Hotel (2022)**
 	- **Date:** 2022-07-03
-	- ****
+	- **People Involved:** [[Sam Golbach]], [[Colby Brock]], and [[FazeRug]]
+	- **Statements:** "Door" / "Close"
+	- **Additional Detail:** Sam asks whether the spirit closes doors.
+	- 
 ### Contradicting Information
 ## Related Patterns
 ## Alternative Explanations
