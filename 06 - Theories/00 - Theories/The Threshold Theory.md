@@ -35,7 +35,10 @@ But as always I have no fucking idea if there is an actual connection between th
 ## Currently Documented Incidences
 1. **Stanley Hotel (2019)**
 	- **Date:** 2019-06-03
-	- **People Involved:**: [[Sam Golbach]], [[Colby Brock]], [[Corey Scherer]]
+	- **People Involved:**: [[Sam Golbach]], [[Colby Brock]], [[Corey Scherer]], and [[Jake Webber]]
+	- **Statement:** "The door that closed"
+	- **Motif:** Door / Closing sth.
+2. 
 ### Contradicting Information
 ## Related Patterns
 ## Alternative Explanations
