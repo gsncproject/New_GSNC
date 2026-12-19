@@ -32,7 +32,8 @@ Especially the Cresson and Shawnee references are the most interesting ones. Bot
 
 But as always I have no fucking idea if there is an actual connection between these six incidences or if they're just coincidences. Even though we all know that coincidences don't exist, right?
 ### Supporting Information
-## 
+## Currently Documented Incidences
+1. **Stanley Hotel (**
 ### Contradicting Information
 ## Related Patterns
 ## Alternative Explanations
