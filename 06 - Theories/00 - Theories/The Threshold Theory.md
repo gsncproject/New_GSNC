@@ -42,7 +42,9 @@ But as always I have no fucking idea if there is an actual connection between th
 	- **Date:** 2021-07-25
 	- **People Involved:** [[Sam Golbach]], [[Colby Brock]], [[Amanda Raye]], [[Katrina Stuart]], and [[Stas Vuu]]
 	- **Statements:** "Modern Gate" / "Limit" / "Closing the door"
-	- **Motif:** G
+	- **Motif:** Gate / Boundary / Closing sth.
+3. **Black Swan Inn (2022)**
+	- **Date:** 2022
 ### Contradicting Information
 ## Related Patterns
 ## Alternative Explanations
