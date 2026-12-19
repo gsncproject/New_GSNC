@@ -12,7 +12,7 @@ type: theory
 >**Status:** Under Research
 >**Created:** 2026-12-19
 >**Related Videos:** [[Stanley Hotel (1)]], [[2021-07-25 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]], [[2022-06-26 - Black Swan Inn|A Horrifying Encounter at Haunted Black Swan Estate]], [[2022-07-03 - Cosmo Hotel|The Hauntings of Cosmo Hotel (w/ FazeRug)]], [[Appalachian Mountains]], [[2026-08-02 - Cresson Sanatorium and Prison|The Night We Spoke to Evil]]
->**Related Locations:** [[The Stanley Hotel]], [[The Conjuring House]], [[The Black Swan Inn]], [[The Cosmopolitican Hotel]], [[The Lake Shawnee Amusement Park]], [[The Cresson Sanatorium and Prison]]
+>**Related Locations:** [[The Stanley Hotel]], [[The Conjuring House]], [[The Black Swan Inn]], [[The Cosmopolitan Hotel]], [[The Lake Shawnee Amusement Park]], [[The Cresson Sanatorium and Prison]]
 >**Related People:** [[Sam Golbach]], [[Colby Brock]], [[Jake Webber]], [[Corey Scherer]], [[Katrina Stuart]], [[Stas Vuu]], [[Amanda Raye]], [[Nate Hardy]], [[FazeRug]], [[GroovyGavin]], [[Tyler Blanchard]], [[CelinaSpookyBoo]], [[Garrett Watts]]
 
 >[!Theory] 
@@ -49,7 +49,9 @@ But as always I have no fucking idea if there is an actual connection between th
 	- **Statement:** "Closing the door"
 	- **Additional Detail:** A reference to God and prayer follows the statement.
 	- **Motif:** Closing sth. / Religious 
-4. **Cosmopolitan Hotel**
+4. **Cosmopolitan Hotel (2022)**
+	- **Date:** 2022-07-03
+	- ****
 ### Contradicting Information
 ## Related Patterns
 ## Alternative Explanations

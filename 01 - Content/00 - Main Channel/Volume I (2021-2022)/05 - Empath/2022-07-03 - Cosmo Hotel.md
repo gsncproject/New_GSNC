@@ -20,7 +20,7 @@ aliases:
 >**Series / Volume:** Empath / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Cosmopolitican Hotel]]
+>**Locations:** [[The Cosmopolitan Hotel]]
 >**Entities / Spirits:**
 >- [[Don Juan Bandini]] 
 >- [[Yisdora Bandini]]
