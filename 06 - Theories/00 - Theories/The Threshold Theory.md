@@ -16,7 +16,7 @@ type: theory
 >**Related People:** [[Sam Golbach]], [[Colby Brock]], [[Jake Webber]], [[Corey Scherer]], [[Katrina Stuart]], [[Stas Vuu]], [[Amanda Raye]], [[Nate Hardy]], [[FazeRug]], [[GroovyGavin]], [[Tyler Blanchard]], [[CelinaSpookyBoo]], [[Garrett Watts]]
 
 >[!Theory] 
->State the theory in a few clear sentences. What are you proposing, and what are you trying to explain?
+>Stat
 
 ### Background
 ## What led to this theory?
