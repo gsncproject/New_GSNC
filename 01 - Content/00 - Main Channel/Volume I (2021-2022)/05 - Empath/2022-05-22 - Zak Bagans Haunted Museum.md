@@ -15,7 +15,7 @@ aliases:
 >[!information] 
 >**Title / URL:** [Our Most Demonic Experience | Zak Bagans Haunted Museum](https://youtu.be/9oY-xLC08KA?is=y0oWz9vNRQuGFIhH)
 >**Published:** May 22nd, 2022 
->**Featuring:** [[Amanda Raye]], [[Katrina Stuart]] and [[Stas Silver]]
+>**Featuring:** [[Amanda Raye]], [[Katrina Stuart]] and [[Stas Vuu]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
 >**Series / Volume:** Empath / Volume I
 

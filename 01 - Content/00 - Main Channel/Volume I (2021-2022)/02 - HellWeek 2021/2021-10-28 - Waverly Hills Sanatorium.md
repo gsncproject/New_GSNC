@@ -15,7 +15,7 @@ aliases:
 >[!information] 
 >**Title / URL:** [Overnight in Haunted Waverly Hills Sanatorium](https://youtu.be/Hw-7thyvCSA?is=8lYypWTItcdw0InQ)
 >**Published:** October 28th, 2021
->**Featuring:** [[Stas Silver]], [[Katrina Stuart]], [[Steve Brodt]] and [[Dylan Stevens]]
+>**Featuring:** [[Stas Vuu]], [[Katrina Stuart]], [[Steve Brodt]] and [[Dylan Stevens]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
 >**Series / Volume:** HellWeek21 / Volume I
 

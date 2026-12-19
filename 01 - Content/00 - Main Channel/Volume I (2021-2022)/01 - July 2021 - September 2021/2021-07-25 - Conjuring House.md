@@ -14,7 +14,7 @@ aliases:
 >[!information] 
 >**Title / URL:** [The Night We Talked To Demons. | REAL Conjuring House](https://youtu.be/E6mwC6UwZ_c?si=s9lKOlzIK-1s1t6c)
 >**Published:** July 25th 2021 
->**Featuring:** [[Stas Silver]], [[Katrina Stuart]], [[Amanda Raye]], [[Cory Heinzen]]
+>**Featuring:** [[Stas Vuu]], [[Katrina Stuart]], [[Amanda Raye]], [[Cory Heinzen]]
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
 >**Series / Volume:** N/A / Volume I
 
