@@ -49,7 +49,7 @@ But as always I have no fucking idea if there is an actual connection between th
 	- **Statement:** "Closing the door"
 	- **Additional Detail:** A reference to God and prayer follows the statement.
 	- **Motif:** Closing sth. / Religious 
-4. **Cosmopolitican **
+4. **Cosmopolitan Hotel**
 ### Contradicting Information
 ## Related Patterns
 ## Alternative Explanations
