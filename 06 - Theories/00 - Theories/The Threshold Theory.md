@@ -22,6 +22,7 @@ type: theory
 
 ### Background
 ## What led to this theory?
+I originally thought tay
 ### Supporting Information
 ### Contradicting Information
 ## Related Patterns
