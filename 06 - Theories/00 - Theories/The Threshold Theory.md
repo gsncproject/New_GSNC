@@ -28,7 +28,9 @@ And of course I believed they were just unrelated incidences. However, when I st
 
 Because we are not talking about someone random mentioning random doors. Some of this references involve doors locking or closing, people entering somewhere, and maybe not being able to ever leave again.
 
-Especially the Cresson and Shawnee 
+Especially the Cresson and Shawnee references are the most interesting ones. Both are mentioning a door being locked forever, which is very specific btw.
+
+But as always I have no fucking idea if 
 ### Supporting Information
 ### Contradicting Information
 ## Related Patterns
