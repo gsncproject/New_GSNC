@@ -90,4 +90,6 @@ They have turned off all electricity in the room, and then suddenly the hangers 
 
 The EMF is going cray with the hangers.
 
-Colby find the Vortex in the room. It's a double V
+Colby find the Vortex in the room. It's a double Vortex.
+
+Corey goes in the bathroom with the EMF it 
