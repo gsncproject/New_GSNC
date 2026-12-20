@@ -79,7 +79,9 @@ In addition to that we don't know if either of these statements connect to each 
 		*Cresson Sanatorium and Prison*: "Go through it"
 		*Lake Shawnee*: "Once you enter [...]"
 2. **Closing / Locking**
-	This is probably 
+	This is probably the most obvious one. Doors being closed, gates being mentioned and thing seeminly getting locked. Especially interesting are the two statements from Cresson and Shawnee.
+3. **Forever**
+4. 
 ## Alternative Explanations
 ## Questions to Investigate
 ### Current Assessment 
