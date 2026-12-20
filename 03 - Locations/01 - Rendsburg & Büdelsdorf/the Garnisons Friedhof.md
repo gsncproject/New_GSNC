@@ -12,8 +12,8 @@ type: cemetery
 >[!information]
 >**Name:** Garnisonfriedhof / Militärfriedhof
 >**Location Type:** Cemetery / Military Cemetery / Memorial Site
->**Town / City:** Rendsburg
->**Country:** Germany
+>**Town / City:** [[Rendsburg]]
+>**Country:** [[Germany]]
 >**Current Status / Use:** Historical cemetery and memorial site; ordinary burials generally no longer take place
 >**Public Access:** Publicly accessible during daytime (verify current access arrangements before visiting)
 
@@ -26,7 +26,7 @@ type: cemetery
 ## History
 ### Historical Events 
 - **1805 – Establishment of the cemetery:** The Garnisonfriedhof was established outside the Neuwerk fortress ramparts. Its original layout was divided into four regular sections. Some of the original layout can still be recognised in the remaining avenues and paths.
-- **1813 – Battle of Sehestedt:** A memorial commemorates Danish soldiers who died during the Battle of Sehestedt in 1813 and were buried here. The memorial is described as a large granite boulder bearing a cloverleaf cross and the year 1813.
+- **1813 – [[Battle of Sehestedt]]:** A memorial commemorates Danish soldiers who died during the Battle of Sehestedt in 1813 and were buried here. The memorial is described as a large granite boulder bearing a cloverleaf cross and the year 1813.
 - **1848–1851 – Schleswig-Holstein uprising:** A memorial commemorates soldiers who died during the uprising, which formed part of the struggle over the political future of Schleswig and Holstein.
 - **1850 – Cholera epidemic:** A burial site and memorial commemorate victims of the cholera epidemic in Rendsburg. The cemetery therefore records the effects of disease outbreaks as well as military conflicts.
 - **7 August 1850 – Laboratorium explosion:** The military ammunition laboratory exploded, causing more than 100 deaths. A three-sided cast-iron obelisk at the Garnisonfriedhof commemorates the victims.
