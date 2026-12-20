@@ -12,7 +12,7 @@ type: location
 
 >[!information] 
 >**Name:** The Hohes Arsenal
->**Location Type:** 
+>**Location Type:** former weapon storage / now Cultural Center
 >**Town / City:** [[Rendsburg]]
 >**Country:** [[Germany]]
 >**Current Status / Use:** Library / School / Museums
