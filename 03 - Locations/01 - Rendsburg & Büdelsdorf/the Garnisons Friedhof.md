@@ -30,11 +30,11 @@ type: cemetery
 - **1848–1851 – Schleswig-Holstein uprising:** A memorial commemorates soldiers who died during the uprising, which formed part of the struggle over the political future of Schleswig and Holstein.
 - **1850 – Cholera epidemic:** A burial site and memorial commemorate victims of the cholera epidemic in Rendsburg. The cemetery therefore records the effects of disease outbreaks as well as military conflicts.
 - **7 August 1850 – Laboratorium explosion:** The military ammunition laboratory exploded, causing more than 100 deaths. A three-sided cast-iron obelisk at the Garnisonfriedhof commemorates the victims.
-- **1864 – German-Danish War:** Several graves and monuments are connected to the war. These include memorials for Austrian soldiers who fell at OberseIk, Jagel and Königshügel, as well as a burial site for Austrian officers who died during the conflict.
-- **1870–1871 – Franco-Prussian War:** A monument commemorates soldiers who died during the war. A separate memorial was erected in 1872 for French prisoners of war who died in Rendsburg.
+- **1864 – [[German-Danish War]]:** Several graves and monuments are connected to the war. These include memorials for Austrian soldiers who fell at OberseIk, Jagel and Königshügel, as well as a burial site for Austrian officers who died during the conflict.
+- **1870–1871 – [[Franco-Prussian War]]:** A monument commemorates soldiers who died during the war. A separate memorial was erected in 1872 for French prisoners of war who died in Rendsburg.
 - **1901 and 1906 – Colonial military campaigns:** A granite memorial commemorates soldiers of Infantry Regiment No. 85 who died in China and German South-West Africa.
-- **1914–1918 – First World War:** The cemetery contains a memorial for artillerymen from the Rendsburg district, graves of soldiers who died in the Rendsburg military hospital and a memorial for Russian prisoners of war who died in Rendsburg.
-- **1939–1945 – Second World War:** A war cemetery commemorates German soldiers who died in the military hospital, as well as soldiers and civilians killed during bombing raids.
+- **1914–1918 – [[First World War]]:** The cemetery contains a memorial for artillerymen from the Rendsburg district, graves of soldiers who died in the Rendsburg military hospital and a memorial for Russian prisoners of war who died in Rendsburg.
+- **1939–1945 – [[Second World War]]:** A war cemetery commemorates German soldiers who died in the military hospital, as well as soldiers and civilians killed during bombing raids.
 - **2023–2026 – Discovery and reburial of victims of the Thirty Years' War:** Human remains were discovered during construction work between Marienkirchhof and the present-day Alloheim site in September 2023. The remains were examined and identified as belonging to at least 115 people, including women, men and children who died during the Thirty Years' War. They were associated with the Swedish siege of Rendsburg in 1644. In September 2026, their remains were given a dignified burial at the Garnisonfriedhof around a memorial dedicated to the victims.
 ### Additional Historical Details
 **The former prison connection**
