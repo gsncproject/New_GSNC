@@ -7,14 +7,15 @@ tags:
   - react_channel
 type: video
 aliases:
+  - How Did We Miss This Shadow Figure
 ---
-# Video Title
+# How Did We Miss This Shadow Figure
 
 > [!information]  
-> **Title / URL:** [How Did We Miss This Shadow Figure]()
-> **Published:** 
+> **Title / URL:** [How Did We Miss This Shadow Figure](https://youtu.be/G_-qkSKLfUE?is=y2lGDumVKKKg5iZr)
+> **Published:** May 23rd, 2022
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
-> **Reacting To:**
+> **Reacting To:** Top Scariest Moments of Season One (The Attach)
 > **Series / Volume:**
 
 > [!Quick Summary]  
