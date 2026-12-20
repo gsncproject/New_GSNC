@@ -47,6 +47,8 @@ aliases:
 	- In [[West Virginia State Penitentiary]] Sam and Colby have missed an orb. Right after the RemPod goes off.
 - **[[Shadow Figures|Shadow Figure]] at Fairfield**
 	- In [[Fairfield Infirmary]] you can see a [[Shadow Figures|shadow figure]] behind [[Nate Hardy|Nate]] through the doorway.
+- **White Stuff at OSR**
+	- In [[Ohio State Reformatory]] while Sam sits in a cell by himself there is something white 
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
