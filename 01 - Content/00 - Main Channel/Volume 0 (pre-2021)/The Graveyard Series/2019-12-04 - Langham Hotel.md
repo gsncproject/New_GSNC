@@ -77,4 +77,4 @@ Corey says that if you have a headache or when the back of your neck starts hurt
 
 *They went outside for fresh air*
 ### 38:49min - Getting out the goddamn equipt.
-They bought shit in St. Augustine
+They bought shit in St. Augustine. 
