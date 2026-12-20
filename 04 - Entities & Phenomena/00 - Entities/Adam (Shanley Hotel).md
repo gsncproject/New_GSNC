@@ -1,4 +1,31 @@
-#entity #gsnc 
+---
+category: reported_spirit
+last_updated: YYYY-MM-DD
+status: in_progress
+tags:
+  - gsnc
+  - entity
+type: entity
+---
+# Entity / Reported Name
 
-#### What we know from Sam and Colby‘s video (2021-08-01):
-- ([[2021-08-01 - Shanley Hotel]]) Adam is a murderer and when he tells you to leave his room you better leave his room.
+>[!information] 
+>**Name / Label:** 
+>**Associated Location(s):**
+>**First Mentioned In:** 
+>**Associated People:**
+>**Source of Report:**
+
+>[!Quick Overview] 
+>Summarize how this entity is described in the source material.
+
+## Reported Identity / Description 
+## Reported History
+### Reported Activity
+### Appearances in Sam & Colby Content 
+- 
+## Other Public Reports
+### Similarities / Possible Connections
+## Contradicting Information
+## Sources
+## Additional Notes
