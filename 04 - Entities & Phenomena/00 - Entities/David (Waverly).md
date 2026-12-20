@@ -1,11 +1,31 @@
-#entity #gsnc 
+---
+category: reported_spirit
+last_updated: YYYY-MM-DD
+status: in_progress
+tags:
+  - gsnc
+  - entity
+type: entity
+---
+# Entity / Reported Name
 
-# David 
-**Related Notes**:
-- [[2021-10-28 - Waverly Hills Sanatorium]]
-- [[Dylan Stevens]]
-- [[Steve Brodt]]
-- [[Can the same apparent entity be attached to multiple people at the same time?]]
-## Sam and Colby‘s Videos
-#### What we know from Sam and Colby‘s Video (2021-10-28):
-- ([[2021-10-28 - Waverly Hills Sanatorium]]) After the spirit box gives the response „David“, Dylan describes afterwards that there has been an entity by the name of David that has been following him and Steve from location to location.
+>[!information] 
+>**Name / Label:** 
+>**Associated Location(s):**
+>**First Mentioned In:** 
+>**Associated People:**
+>**Source of Report:**
+
+>[!Quick Overview] 
+>Summarize how this entity is described in the source material.
+
+## Reported Identity / Description 
+## Reported History
+### Reported Activity
+### Appearances in Sam & Colby Content 
+- 
+## Other Public Reports
+### Similarities / Possible Connections
+## Contradicting Information
+## Sources
+## Additional Notes
