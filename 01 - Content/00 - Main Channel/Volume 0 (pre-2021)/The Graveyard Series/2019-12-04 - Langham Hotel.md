@@ -76,4 +76,4 @@ Around that timestamp Sam says that he's had a huge headache all day.
 Corey says that if you have a headache or when the back of your neck starts hurting something is trying to attach itself to you. 
 
 *They went outside for fresh air*
-### 38:49min - Getting ou
+### 38:49min - Getting out the goddamn equipt.
