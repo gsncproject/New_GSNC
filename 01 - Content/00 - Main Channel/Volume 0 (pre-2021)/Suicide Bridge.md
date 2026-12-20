@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume 0
 
 >[!Quick Summary] 
->**Locations:** [[The Colorado Street Bridge]]
+>**Locations:** [[the Colorado Street Bridge]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

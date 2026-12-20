@@ -20,7 +20,7 @@ aliases:
 >**Series / Volume:** HellWeek666 / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The Corvin Castle]]
+>**Locations:** [[the Corvin Castle]]
 >**Entities / Spirits:**
 >- [[Vlad the Impaler]]
 >- dark [[Poltergeists|Poltergeist]]

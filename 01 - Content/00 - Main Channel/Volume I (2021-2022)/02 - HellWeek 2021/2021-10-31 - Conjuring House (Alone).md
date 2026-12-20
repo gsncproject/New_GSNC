@@ -20,7 +20,7 @@ aliases:
 >**Series / Volume:** HellWeek21 / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Conjuring House]]
+>**Locations:** [[the Conjuring House]]
 >**Entities / Spirits:**
 >- [[James (Conjuring)]]
 >- [[John (unknown, Conjuring)]]

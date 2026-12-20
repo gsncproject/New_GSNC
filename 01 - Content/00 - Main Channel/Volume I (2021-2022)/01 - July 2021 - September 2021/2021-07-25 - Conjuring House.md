@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** N/A / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Conjuring House]] 
+>**Locations:** [[the Conjuring House]] 
 >**Entities / Spirits:** 
 >- Kid mimic (?)
 >- Soldier Spirits  

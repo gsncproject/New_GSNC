@@ -12,7 +12,7 @@ type: theory
 >**Status:** Under Research
 >**Created:** 2026-12-19
 >**Related Videos:** [[Stanley Hotel (1)]], [[2021-07-25 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]], [[2022-06-26 - Black Swan Inn|A Horrifying Encounter at Haunted Black Swan Estate]], [[2022-07-03 - Cosmo Hotel|The Hauntings of Cosmo Hotel (w/ FazeRug)]], [[Appalachian Mountains]], [[2026-08-02 - Cresson Sanatorium and Prison|The Night We Spoke to Evil]]
->**Related Locations:** [[The Stanley Hotel]], [[The Conjuring House]], [[the Black Swan Inn]], [[The Cosmopolitan Hotel]], [[The Lake Shawnee Amusement Park]], [[The Cresson Sanatorium and Prison]]
+>**Related Locations:** [[The Stanley Hotel]], [[the Conjuring House]], [[the Black Swan Inn]], [[the Cosmopolitan Hotel]], [[The Lake Shawnee Amusement Park]], [[the Cresson Sanatorium and Prison]]
 >**Related People:** [[Sam Golbach]], [[Colby Brock]], [[Jake Webber]], [[Corey Scherer]], [[Katrina Stuart]], [[Stas Vuu]], [[Amanda Raye]], [[Nate Hardy]], [[FazeRug]], [[GroovyGavin]], [[Tyler Blanchard]], [[CelinaSpookyBoo]], [[Garrett Watts]]
 
 >[!Theory] 

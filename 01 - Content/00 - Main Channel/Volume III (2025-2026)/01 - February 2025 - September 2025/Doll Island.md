@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The Doll Island]]
+>**Locations:** [[the Doll Island]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

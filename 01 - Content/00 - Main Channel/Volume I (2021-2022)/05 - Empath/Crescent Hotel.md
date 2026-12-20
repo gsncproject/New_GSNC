@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** Empath / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Crescent Hotel]]
+>**Locations:** [[the Crescent Hotel]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

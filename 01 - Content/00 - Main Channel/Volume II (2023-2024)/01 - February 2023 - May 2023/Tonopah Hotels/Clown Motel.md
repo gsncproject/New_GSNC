@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume II
 
 >[!Quick Summary] 
->**Locations:** [[The Clown Motel]]
+>**Locations:** [[the Clown Motel]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

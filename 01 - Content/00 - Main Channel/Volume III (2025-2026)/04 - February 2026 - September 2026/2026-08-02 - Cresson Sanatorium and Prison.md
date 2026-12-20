@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** N/A / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The Cresson Sanatorium and Prison]]
+>**Locations:** [[the Cresson Sanatorium and Prison]]
 >**Entities / Spirits:**
 >- [[Joseph Kallinger]]
 >- [[Creeper]]
