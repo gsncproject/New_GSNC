@@ -92,4 +92,4 @@ The EMF is going cray with the hangers.
 
 Colby find the Vortex in the room. It's a double Vortex.
 
-Corey goes in the bathroom with the EMF it 
+Corey goes in the bathroom with the EMF and it goes cray-cray by the mirror. While Sam claims that it is hot in the bathroom.
