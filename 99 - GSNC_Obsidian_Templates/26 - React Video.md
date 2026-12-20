@@ -1,11 +1,11 @@
 ---
-category: sam_and_colby  
-last_updated: YYYY-MM-DD  
-status: in_progress  
+category: sam_and_colby_react
+last_updated: YYYY-MM-DD
+status: in_progress
 tags:
-- gsnc
-- react_channel  
-type: video  
+  - gsnc
+  - react_channel
+type: video
 aliases:
 ---
 
