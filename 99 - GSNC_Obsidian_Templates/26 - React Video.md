@@ -19,28 +19,19 @@ aliases:
 > **Series / Volume:**
 
 > [!Quick Summary]  
-> **Main Topic:**    
-> Main Discussions:  
-> Important Reactions:  
-> Recurring References / Patterns:
+> **Main Topic:**
+> **Main Discussions:**
+> **Important Reactions:**
+> **Recurring References / Patterns:**
 
-Reaction Breakdown
+## Reaction Breakdown
+### Main Points
 
-Main Points
+### Sam’s Commentary
 
-- ●
+### Colby’s Commentary
 
-Sam’s Commentary
-
-- ●
-
-Colby’s Commentary
-
-- ●
-
-Shared Reactions
-
-- ●
+### Shared Reactions
 
 Connections
 
