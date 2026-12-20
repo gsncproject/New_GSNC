@@ -7,16 +7,15 @@ tags:
   - react_channel
 type: video
 aliases:
-  - How Did We Miss This Shadow Figure
 ---
-# How Did We Miss This Shadow Figure
+# Title
 
 > [!information]  
-> **Title / URL:** [How Did We Miss This Shadow Figure](https://youtu.be/G_-qkSKLfUE?is=y2lGDumVKKKg5iZr)
-> **Published:** May 23rd, 2022
+> **Title / URL:** 
+> **Published:** 
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
-> **Reacting To:** Top Scariest Moments of Season One (The Attachment)
-> **Series / Volume:** Top Scariest Moments
+> **Reacting To:** 
+> **Series / Volume:** 
 
 > [!Quick Summary]  
 > **Main Topic:** 
@@ -37,19 +36,8 @@ aliases:
 	- [[West Virginia State Penitentiary]]
 	- [[Ohio State Reformatory]]
 	- [[2022-04-16 - The Stanley Hotel (Return)|THE STANLEY: USA's Most Haunted Hotel (Our Return)]]
-- **Related React Channel Videos:** N/A
+- **Related React Channel Videos:**
 - **Related People / Entities:**
-	- [[CelinaSpookyBoo]]
-	- [[Amanda Raye]]
-	- [[Sam Golbach]]
-	- [[Colby Brock]]
-	- [[Nate Hardy]]
-	- [[Seth Borden]]
-	- ——
-	- [[Sallie]]
-	- [[Lucy]]
-	- [[Jacqueline Torin|Jackie]]
 - **Related Theories / Notes:**
-	- [[Sallie Lucy Attachment Theory]]
 ## Additional Notes
 - 
