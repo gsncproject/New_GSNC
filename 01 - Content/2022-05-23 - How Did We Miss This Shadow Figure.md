@@ -29,6 +29,7 @@ aliases:
 - **Did the start at the Queen Mary Ship?**
 	- In [[2022-04-16 - The Stanley Hotel (Return)|THE STANLEY: USA's Most Haunted Hotel (Our Return)]] Sam asked if [[Lucy]] went by another name: The response was “[[Jackie (unknown, Stanley Hotel)|Jackie]]”
 		- And there is a little ghost girl at the Queen Mary Ship named [[Jackie (Queen Mary Ship)|Jackie]]
+		- History about [[Jackie (Queen Mary Ship)|Jackie]]: Her full name is Jacqueline Torin. She is believed to be five or six years old
 ### Sam’s Commentary
 - 
 ### Colby’s Commentary
