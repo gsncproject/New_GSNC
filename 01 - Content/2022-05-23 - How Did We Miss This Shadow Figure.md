@@ -37,6 +37,8 @@ aliases:
 		- Both now assume that Sam got his attachment at [[the Queen Mary Ship]]. In addition, Sam mentions that [[Amanda Raye|Amanda]] recently said that his attachment is pre-Conjuring.
 - **[[Shadow Figures]] in Fort Henry**
 	- In [[2022-02-20 - Fort Henry|Demonic Attachment at Canada‘s Most Haunted Fortess]] you can see a [[Shadow Figures|shadow figure]] standing behind [[CelinaSpookyBoo|Celina]] through the doorway.
+- **23:20 Incident**
+	- In [[Bellaire House]] during the Estes Method [[Seth Borden|Seth]] says “23:20” 
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
