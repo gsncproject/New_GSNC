@@ -13,9 +13,9 @@ aliases:
 # Name or Agreed Alias
 >[!information] 
 >**Name / Alias:** Finja 
->**How We Know Each Other:**
-> **Relevant Shared Context:** 
-> **Archive Relevance:**
+>**How We Know Each Other:** We were in the same class in tenth grade
+>**Relevant Shared Context:** We became friends bcuz we both love Sam and Colby 
+>**Archive Relevance:** She has participated in one or two important investigations
 
 >[!Quick Overview] 
 >Brief, neutral note explaining why this person is referenced in the archive. Keep this limited to relevant shared activities.
