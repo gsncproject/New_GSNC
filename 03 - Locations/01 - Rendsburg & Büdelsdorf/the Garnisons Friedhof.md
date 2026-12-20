@@ -15,37 +15,16 @@ type: location
 >**Town / City:** Rendsburg
 >**Country:** Germany
 >**Current Status / Use:** Historical cemetery and memorial site; ordinary burials generally no longer take place
-
 >**Public Access:** Publicly accessible during daytime (verify current access arrangements before visiting)
 
-  
-
 >[!Quick Overview]
-
 >The Garnisonfriedhof is a historical military cemetery in Rendsburg, established in 1805 outside the former Neuwerk fortress fortifications. It preserves graves, war memorials and commemorative monuments connected to several conflicts and events in the town's history.
-
->
-
 >The cemetery commemorates, among others, soldiers connected to the Battle of Sehestedt in 1813, the Schleswig-Holstein uprising, the German-Danish War of 1864, the Franco-Prussian War and both World Wars. It also contains memorials connected to the cholera epidemic and the 1850 explosion at the military laboratory.
-
->
-
 >One particularly notable detail is the cemetery's former connection to the fortress prison, the Stockhaus. A section known historically as the Slavenfriedhof was used as a burial place for prisoners considered dishonourable.
-
->
-
 >The cemetery is therefore not simply a military burial ground. It documents military life, imprisonment, political conflict, disease and disasters across several periods of Rendsburg's history.
 
-  
-
 ## History
-
-  
-
-### Historical Events
-
-  
-
+### Historical Events 
 - **1805 – Establishment of the cemetery:** The Garnisonfriedhof was established outside the Neuwerk fortress ramparts. Its original layout was divided into four regular sections. Some of the original layout can still be recognised in the remaining avenues and paths.
 
   
