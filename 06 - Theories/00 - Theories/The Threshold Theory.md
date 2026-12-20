@@ -103,8 +103,11 @@ In addition to that we don't know if either of these statements connect to each 
 ## Questions to Investigate
 1. Are there more door references in Sam and Colby's videos?
 2. Are religious references common along door/gate statements?
-3. 
+3. Do any of these statements describe the same thing?
 ### Current Assessment 
+**Still Under Research!!!**
+
+So far I have only noted down like six occurrences across seven years, but 
 ### Related Notes
 - 
 ## Sources
