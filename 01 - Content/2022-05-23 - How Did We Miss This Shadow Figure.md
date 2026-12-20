@@ -1,13 +1,14 @@
 ---
-category: sam_and_colby
-last_updated: YYYY-MM-DD
+category: sam_and_colby_react
+last_updated: 2026-12-20
 status: in_progress
 tags:
   - gsnc
 type: video
 aliases:
+  - How Did We Miss This Shadow Figure
 ---
-# Video Title
+# How Did We Miss This Shadow 
 
 >[!information] 
 >**Title / URL:**
