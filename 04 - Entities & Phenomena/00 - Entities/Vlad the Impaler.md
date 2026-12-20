@@ -1,13 +1,31 @@
-#entity #gsnc 
+---
+category: reported_spirit
+last_updated: YYYY-MM-DD
+status: in_progress
+tags:
+  - gsnc
+  - entity
+type: entity
+---
+# Entity / Reported Name
 
-# Vlad the Impaler
-**Related Notes**:
-- [[2021-10-17 - Bran Castle]]
-- [[2026-10-04 - Corvin Castle]]
-- [[The Corvin Castle]]
-- [[The Bran Castle]]
-## Sam and Colby‘s Videos
-#### What we know from Sam and Colby‘s video (2021-10-17):
-- ([[2021-10-17 - Bran Castle]]) It is believed but very unlikely that Vlad Dracula has stayed at the Bran Castle.
-#### What we know from Sam and Colby‘s video (2026-10-04):
-- ([[2026-10-04 - Corvin Castle]]) It‘s pretty likely that Vlad Dracula has been imprisoned at the Corvin Castle, but no one pretty sure if he really did.
+>[!information] 
+>**Name / Label:** 
+>**Associated Location(s):**
+>**First Mentioned In:** 
+>**Associated People:**
+>**Source of Report:**
+
+>[!Quick Overview] 
+>Summarize how this entity is described in the source material.
+
+## Reported Identity / Description 
+## Reported History
+### Reported Activity
+### Appearances in Sam & Colby Content 
+- 
+## Other Public Reports
+### Similarities / Possible Connections
+## Contradicting Information
+## Sources
+## Additional Notes
