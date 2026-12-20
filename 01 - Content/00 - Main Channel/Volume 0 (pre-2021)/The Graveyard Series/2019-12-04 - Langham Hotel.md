@@ -73,4 +73,6 @@ omfg, they discovered the Grand Ballroom.
 ### 37:10min - Sam + Headache
 Around that timestamp Sam says that he's had a huge headache all day.
 
-Corey says that if you have a headache or when the back of your neck starts hurting something is trying to attach itself to you
+Corey says that if you have a headache or when the back of your neck starts hurting something is trying to attach itself to you. 
+
+*They went outside for fresh air*
