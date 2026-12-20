@@ -84,7 +84,7 @@ Mary Ship / Marison
 The human 
 
 --- 
-## At Home after [[The Haunted School]]
+## At Home after [[the Haunted School]]
 Decision 
 You 
 This 

@@ -30,7 +30,7 @@ Stanley = Toilet
 
 [[Jackie (Queen Mary Ship)]] = [[Lucy]] = [[The Stanley Hotel|Stanley]]/[[The Queen Mary Ship|Queen]] 
 
-[[The Haunted School]] = NO!
+[[the Haunted School]] = NO!
 
 [[The Stanley Hotel|Stanley]] = [[Paul (Stanley)]] / [[Eddie (Stanley Hotel)]] / [[Jackie (unknown, Stanley Hotel)]] / [[Lucy]] / Cowboy / [[Elizabeth Wilson]] / [[Flora Stanley]] / [[F.O Stanley]]
 
