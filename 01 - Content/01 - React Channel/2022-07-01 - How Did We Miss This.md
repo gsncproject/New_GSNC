@@ -13,7 +13,7 @@ aliases:
 # How Did We Miss This!? | Hell Week Reaction
 
 > [!information]  
-> **Title / URL:** 
+> **Title / URL:** [How Did We Miss This!? | Hell Week Reaction](https://youtu.be/ThpdP9WRPoE?si=joHukvC_Grgwbhgi)
 > **Published:** July 1st, 2022 
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
 > **Reacting To:** HellWeek21
