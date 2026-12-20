@@ -18,7 +18,7 @@ aliases:
 >**Archive Relevance:** She has participated in one or two important investigations
 
 >[!Quick Overview] 
->Brief, neutral note explaining why this person is referenced in the archive. Keep this limited to relevant shared activities.
+>Finja was present as one of five people including me during the [[Mirror Incident]]. 
 
 ## Shared Activities
 ### Shared Investigations / Projects 
