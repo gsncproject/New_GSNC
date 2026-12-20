@@ -1,11 +1,31 @@
-#entity #gsnc 
+---
+category: reported_spirit
+last_updated: YYYY-MM-DD
+status: in_progress
+tags:
+  - gsnc
+  - entity
+type: entity
+---
+# Entity / Reported Name
 
-# Lucy 
-**Related Notes**:
-- [[Sallie]]
-- [[Sallie Lucy Attachment Theory]]
-- [[Sallie Lucy]]
-- [[2022-04-16 - The Stanley Hotel (Return)]]
-#### Connection to Sallie:
-(*This is a theory proposed in the 2025 GSNC Version „GSNC -- For real Now.pdf“*)
-- It is the same as Sallie.
+>[!information] 
+>**Name / Label:** 
+>**Associated Location(s):**
+>**First Mentioned In:** 
+>**Associated People:**
+>**Source of Report:**
+
+>[!Quick Overview] 
+>Summarize how this entity is described in the source material.
+
+## Reported Identity / Description 
+## Reported History
+### Reported Activity
+### Appearances in Sam & Colby Content 
+- 
+## Other Public Reports
+### Similarities / Possible Connections
+## Contradicting Information
+## Sources
+## Additional Notes

@@ -1,12 +1,31 @@
-#entity #gsnc 
+---
+category: reported_spirit
+last_updated: YYYY-MM-DD
+status: in_progress
+tags:
+  - gsnc
+  - entity
+type: entity
+---
+# Entity / Reported Name
 
-# Lily 
-**Related Notes**: 
-- [[2022-10-23 - Trans-Allegheny Lunatic Asylum]]
-- [[The Trans-Allegheny Lunatic Asylum]]
-- [[Can an entity deliberately lie about its identity?]]
-- [[Entity Identification Reliability]]
-- [[Can an entity have multiple names?]]
-## Sam and Colby‘s Videos
-#### What we know from Sam and Colby‘s video (2022-10-23):
-- ([[2022-10-23 - Trans-Allegheny Lunatic Asylum]]) People believe that there is a male presence in „Lily‘s Room“ who pretends to be Lily.
+>[!information] 
+>**Name / Label:** 
+>**Associated Location(s):**
+>**First Mentioned In:** 
+>**Associated People:**
+>**Source of Report:**
+
+>[!Quick Overview] 
+>Summarize how this entity is described in the source material.
+
+## Reported Identity / Description 
+## Reported History
+### Reported Activity
+### Appearances in Sam & Colby Content 
+- 
+## Other Public Reports
+### Similarities / Possible Connections
+## Contradicting Information
+## Sources
+## Additional Notes
