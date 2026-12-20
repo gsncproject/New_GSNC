@@ -61,6 +61,9 @@ But as always I have no fucking idea if there is an actual connection between th
 	- **People Involved:** [[Sam Golbach]], [[Colby Brock]], [[GroovyGavin]], and [[Tyler Blanchard]]
 	- **Statement:** "Once you enter, the door will be locked behind you forever."
 	- **Motif:** Entering / Locking sth. / Being trapped / Forever 
+6. **Cresson Sanatorium and Prison (2026)**
+	- **Date:** 2026-08-02 
+	- **People Involved:** Sam
 ### Contradicting Information
 ## Related Patterns
 ## Alternative Explanations
