@@ -25,6 +25,7 @@ aliases:
 
 ## Shared Activities
 ### Shared Investigations / Projects 
+
 ## Relevant Connections 
 ### Related Notes
 -  
