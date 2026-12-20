@@ -86,4 +86,6 @@ They bought shit in St. Augustine -> Corey's Hometown!!!
 ### 42:17min - Investigating the room 
 **Equipment used**: EMF
 
-They have turned off all electricity in the room, and then suddenly the hangers in the closet start doing shit. 
+They have turned off all electricity in the room, and then suddenly the hangers in the closet start doing shit. Like they start moving. -> Corey and Jake both hear it while Sam and Colby don't.
+
+The EMF is going cray with the h
