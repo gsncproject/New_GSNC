@@ -46,40 +46,18 @@ type: location
 - The oldest surviving examples of the iron crosses mentioned in the monument inventory date back to 1832.
 - A number of the iron crosses were used until the 1870s.
 - The main entrance from Friedhofsallee features a three-part cast-iron gate dating from 1868.
-- The gate bears the inscription "Militair Friedhof / 1868" and the emblem of the Büdelsdorf Carlshütte.- The original cemetery layout consisted of four regular sections, although later extensions changed the path system.
-
-  
-
+- The gate bears the inscription "Militair Friedhof / 1868" and the emblem of the Büdelsdorf Carlshütte.
+- The original cemetery layout consisted of four regular sections, although later extensions changed the path system.
 ### Reported Occurrences
-
-  
-
 **Paranormal reports:** No independently verified paranormal reports or documented sightings specifically connected to the Garnisonfriedhof have been established in the sources currently listed for this entry.
 
-  
-
-This does not mean that no local stories or personal accounts exist. Further research is needed before adding alleged sightings or paranormal incidents as established local reports.
-
-  
-
-Potential research directions:
-
+**Potential research directions:**
 - Local ghost stories associated with the cemetery.
-
 - Reports of apparitions or unusual experiences.
-
 - Accounts from visitors, cemetery workers or local residents.
-
 - Historical folklore connected to the former military cemetery and its burial grounds.
-
-  
-
 ### Personal Observations
-
-  
-
 - **Date:**
-
 - **Context:**
 
 - **Observation:**
