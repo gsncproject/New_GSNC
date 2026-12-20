@@ -9,6 +9,7 @@ tags:
 type: person
 ---
 # Name or Agreed Alias
+
 >[!information] 
 >**Name / Alias:** 
 >**How We Know Each Other:**
@@ -25,7 +26,6 @@ type: person
 -  
 ## Sources / Consent Notes 
 ## Additional Notes
-
 
 >[!privacy] 
 > Privacy reminder Keep this note minimal. Do not record
