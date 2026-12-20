@@ -88,4 +88,6 @@ They bought shit in St. Augustine -> Corey's Hometown!!!
 
 They have turned off all electricity in the room, and then suddenly the hangers in the closet start doing shit. Like they start moving. -> Corey and Jake both hear it while Sam and Colby don't.
 
-The EMF is going cray with the h
+The EMF is going cray with the hangers.
+
+Colby find the Vortex in the room. It's a double V
