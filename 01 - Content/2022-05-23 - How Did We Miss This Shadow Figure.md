@@ -8,14 +8,14 @@ type: video
 aliases:
   - How Did We Miss This Shadow Figure
 ---
-# How Did We Miss This Shadow 
+# How Did We Miss This Shadow Figure
 
 >[!information] 
->**Title / URL:**
->**Published:**
->**Featuring:**
+>**Title / URL:** [How Did We Miss This Shadow Figure](https://youtu.be/G_-qkSKLfUE?is=UjbzCHLzdCcFK356)
+>**Published:** May 23rd, 2022
+>**Featuring:** N/A
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** 
 
 >[!Quick Summary] 
 >**Locations:**
