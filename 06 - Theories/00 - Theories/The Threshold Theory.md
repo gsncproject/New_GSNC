@@ -47,7 +47,7 @@ But as always I have no fucking idea if there is an actual connection between th
 3. **Black Swan Inn (2022)**
 	- **Date:** 2022-06-26
 	- **People Involved:** [[Sam Golbach]], [[Colby Brock]], and [[Nate Hardy]]
-	- **Statement:** "Closing the door"
+	- **Statement:** "Closing the door" / "Forever"
 	- **Additional Detail:** A reference to God and prayer follows the statement.
 	- **Motif:** Closing sth. / Religious 
 4. **Cosmopolitan Hotel (2022)**
@@ -81,7 +81,7 @@ In addition to that we don't know if either of these statements connect to each 
 2. **Closing / Locking**
 	This is probably the most obvious one. Doors being closed, gates being mentioned and thing seeminly getting locked. Especially interesting are the two statements from Cresson and Shawnee.
 3. **Forever**
-4. 
+	This is worth keeping in some hidden corner of my brain. This "element" is mentioned across three videos so far: Black Swan Inn, Cresson and Shawnee.
 ## Alternative Explanations
 ## Questions to Investigate
 ### Current Assessment 
