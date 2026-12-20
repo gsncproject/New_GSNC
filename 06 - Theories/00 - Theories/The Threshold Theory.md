@@ -67,7 +67,9 @@ But as always I have no fucking idea if there is an actual connection between th
 	- **Statements:** "Go through it" / "Because he's locking the doors forever" 
 	- **Motif:** Entering / Crossing / Locking sth. / Forever 
 ### Contradicting Information
-Obviously not every single statemen
+Obviously not every single statement is the exact same. 
+
+Some only mention just a door or gate, while others might be describing something way more specific, like entering somewhere and not being able to leave that 
 ## Related Patterns
 ## Alternative Explanations
 ## Questions to Investigate
