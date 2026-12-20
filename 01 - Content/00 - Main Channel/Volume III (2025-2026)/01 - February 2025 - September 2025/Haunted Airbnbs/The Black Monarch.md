@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The Black Monarch House]]
+>**Locations:** [[the Black Monarch House]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

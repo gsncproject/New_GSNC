@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** UK Trilogy pt. 2 / Volume II
 
 >[!Quick Summary] 
->**Locations:** [[The Ancient Ram Inn]]
+>**Locations:** [[the Ancient Ram Inn]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

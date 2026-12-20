@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** HellWeek22 / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Bell Witch Cave]]
+>**Locations:** [[the Bell Witch Cave]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

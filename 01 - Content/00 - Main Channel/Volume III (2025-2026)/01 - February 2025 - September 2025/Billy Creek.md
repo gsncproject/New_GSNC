@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** Billy Creek / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The Billy Creek Village]]
+>**Locations:** [[the Billy Creek Village]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** The Attachment / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Bellaire House]]
+>**Locations:** [[the Bellaire House]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
