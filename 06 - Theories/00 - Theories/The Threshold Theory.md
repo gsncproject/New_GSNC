@@ -109,7 +109,8 @@ In addition to that we don't know if either of these statements connect to each 
 
 So far I have only noted down like six occurrences across seven years, but I bet that there are more.
 
-But the one that really caught my eye are the ones from Cresson and Shawnee because they are basically the same statement, just in a different wording
+But the one that really caught my eye are the ones from Cresson and Shawnee because they are basically the same statement, just in a different wording. Both say that doors are being locked forever, but what doors?
 ### Related Notes
+- [[Stanley Hotel (1)]]
 - 
 ## Sources
