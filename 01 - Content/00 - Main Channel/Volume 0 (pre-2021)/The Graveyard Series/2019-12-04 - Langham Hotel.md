@@ -102,3 +102,5 @@ After they left the bathroom and went back in, Jake says that he saw the bed sha
 
 **As Corey and Jake were alone in the room while Sam and Colby where in the bathroom:**
 	They ask whoever if they could shake the bed again and then they hear a voice saying "We're here"
+
+Something is defo wrong with that bed.
