@@ -5,15 +5,15 @@ status: in_progress
 tags:
   - local_location
   - gsnc
-type: location
+type: cemetery
 ---
 # The Garnisons Friedhof
 
 >[!information] 
->**Name:** 
->**Location Type:** 
->**Town / City:**
->**Country:** 
+>**Name:** Garnisons Friedhof / Militärfriedhof
+>**Location Type:** Cemetery
+>**Town / City:** [[Rendsburg]]
+>**Country:** [[Germany]]
 >**Current Status / Use:** 
 >**Public Access:** (only if verified)
 
