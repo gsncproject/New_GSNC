@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The Lake Shawnee Amusement Park]]
+>**Locations:** [[the Lake Shawnee Amusement Park]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

@@ -18,7 +18,7 @@ type: video
 >**Series / Volume:** UK Trilogy pt. 0 / Volume 0 
 
 >[!Quick Summary] 
->**Location:** [[The Langham Hotel]]
+>**Location:** [[the Langham Hotel]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

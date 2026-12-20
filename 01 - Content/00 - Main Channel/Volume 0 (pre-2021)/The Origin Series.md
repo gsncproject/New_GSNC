@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume 0
 
 >[!Quick Summary] 
->**Locations:** [[The Kansas Warehouse]]
+>**Locations:** [[the Kansas Warehouse]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

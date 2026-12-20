@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** HellWeek666 / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The Lemp Caverns]]
+>**Locations:** [[the Lemp Caverns]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

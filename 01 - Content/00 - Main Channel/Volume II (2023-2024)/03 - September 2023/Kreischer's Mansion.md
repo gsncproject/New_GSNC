@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume II
 
 >[!Quick Summary] 
->**Locations:** [[The Kreischer's Mansion]]
+>**Locations:** [[the Kreischer's Mansion]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

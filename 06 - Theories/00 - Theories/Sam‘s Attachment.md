@@ -8,7 +8,7 @@
 - [[The Queen Mary Ship]]
 - [[2022-06-01 - Neidpath SnC]]
 - [[Witches Forest]]
-- [[The Kansas Warehouse]] 
+- [[the Kansas Warehouse]] 
 #### Attachment Origin?
 (*This is a theory proposed in the eighth draft of the GSNC*)
 - My focus lays on four places: Queen Mary Ship, Neidpath Castle, Witches Forest and the Warehouse back in Kansas.
