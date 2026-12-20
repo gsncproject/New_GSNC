@@ -69,7 +69,9 @@ But as always I have no fucking idea if there is an actual connection between th
 ### Contradicting Information
 Obviously not every single statement is the exact same. 
 
-Some only mention just a door or gate, while others might be describing something way more specific, like entering somewhere and not being able to leave that 
+Some only mention just a door or gate, while others might be describing something way more specific, like entering somewhere and not being able to leave that somewhere.
+
+In addition to that we don't know if either of these statements connect to each other or if it is just coincidences. 
 ## Related Patterns
 ## Alternative Explanations
 ## Questions to Investigate
