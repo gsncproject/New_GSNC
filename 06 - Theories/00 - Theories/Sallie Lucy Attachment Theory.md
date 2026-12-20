@@ -9,7 +9,7 @@
 - [[Puppeteer Theory]]
 - [[Minions Theory]]
 - [[The Sallie House]]
-- [[The Bellaire House]]
+- [[the Bellaire House]]
 - [[Bellaire House]]
 - [[2022-04-16 - The Stanley Hotel (Return)]]
 - [[Estes Method]]
@@ -34,7 +34,7 @@ Because what if Sallie isn’t actually the name of the attachment? What if Sall
 
 And THIS is where Sam’s attachment becomes important, because there are way too many moments across different investigations that make me go “okay why the fuck is this happening again?”
 
-One of the biggest moments for me is the [[The Bellaire House]], when Sam literally asks whether Emily and Sallie are the same.
+One of the biggest moments for me is the [[the Bellaire House]], when Sam literally asks whether Emily and Sallie are the same.
 
 The flashlight responds in the way they were using it as communication, and then they basically just move on because something else happens. HELLO????? YOU JUST ASKED IF TWO ENTITIES ARE THE SAME AND GOT A FUCKING ANSWER.
 
