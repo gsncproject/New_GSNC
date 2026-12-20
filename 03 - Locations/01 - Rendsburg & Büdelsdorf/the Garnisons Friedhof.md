@@ -3,9 +3,9 @@ category: local_location
 last_updated: 2026-12-20
 status: in_progress
 tags:
-- local_location
-- gsnc
-type: location
+  - local_location
+  - gsnc
+type: cemetery
 ---
 # Garnisonfriedhof
 
