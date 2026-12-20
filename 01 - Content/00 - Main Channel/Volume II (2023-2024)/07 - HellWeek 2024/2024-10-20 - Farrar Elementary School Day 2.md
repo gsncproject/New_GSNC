@@ -20,7 +20,7 @@ aliases:
 >**Series / Volume:** HellWeek24 / Volume II
 
 >[!Quick Summary] 
->**Locations:** [[The Farrar Elementary School]]
+>**Locations:** [[the Farrar Elementary School]]
 >**Entities / Spirits:** N/A
 >**Important Events:**
 >- Sam takes a Thermo Picture of some "kind of" blob in a window (the window of the principals office)

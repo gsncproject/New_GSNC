@@ -20,7 +20,7 @@ aliases:
 >**Series / Volume:** The Attachment / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Fort Henry]]
+>**Locations:** [[the Fort Henry]]
 >**Entities / Spirits:**
 >- [[Nils von Schultz]]
 >- [[John Smith]]

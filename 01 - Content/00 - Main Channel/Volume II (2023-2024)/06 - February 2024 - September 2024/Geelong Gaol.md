@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume II
 
 >[!Quick Summary] 
->**Locations:** [[The Geelong Gaol]]
+>**Locations:** [[the Geelong Gaol]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

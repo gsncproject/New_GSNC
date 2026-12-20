@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** The Attachment / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Fairfield Infirmary]] 
+>**Locations:** [[the Fairfield Infirmary]] 
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The Fairfield Infirmary]]
+>**Locations:** [[the Fairfield Infirmary]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

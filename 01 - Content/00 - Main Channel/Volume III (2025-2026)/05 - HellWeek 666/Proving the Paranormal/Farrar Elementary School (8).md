@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** HellWeek666 / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The Farrar Elementary School]]
+>**Locations:** [[the Farrar Elementary School]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

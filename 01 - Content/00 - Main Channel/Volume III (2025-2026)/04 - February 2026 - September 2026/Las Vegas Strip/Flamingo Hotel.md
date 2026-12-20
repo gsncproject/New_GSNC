@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The Flamingo Hotel]]
+>**Locations:** [[the Flamingo Hotel]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

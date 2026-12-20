@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume II
 
 >[!Quick Summary] 
->**Locations:** [[The Farnsworth House]]
+>**Locations:** [[the Farnsworth House]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

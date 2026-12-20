@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume II
 
 >[!Quick Summary] 
->**Locations:** [[The Driskill Hotel]]
+>**Locations:** [[the Driskill Hotel]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

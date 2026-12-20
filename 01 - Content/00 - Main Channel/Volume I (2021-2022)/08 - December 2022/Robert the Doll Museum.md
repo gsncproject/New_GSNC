@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Fort East Martello Museum]]
+>**Locations:** [[the Fort East Martello Museum]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
