@@ -5,7 +5,6 @@ status: in_progress
 tags:
   - local_location
   - gsnc
-  - Rendsburg
 type: location
 ---
 # The Hohes Arsenal
