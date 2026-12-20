@@ -37,40 +37,16 @@ type: location
 - **1939–1945 – Second World War:** A war cemetery commemorates German soldiers who died in the military hospital, as well as soldiers and civilians killed during bombing raids.
 - **2023–2026 – Discovery and reburial of victims of the Thirty Years' War:** Human remains were discovered during construction work between Marienkirchhof and the present-day Alloheim site in September 2023. The remains were examined and identified as belonging to at least 115 people, including women, men and children who died during the Thirty Years' War. They were associated with the Swedish siege of Rendsburg in 1644. In September 2026, their remains were given a dignified burial at the Garnisonfriedhof around a memorial dedicated to the victims.
 ### Additional Historical Details
-
-  
-
 **The former prison connection**
-
-  
-
-The northwestern corner of the Garnisonfriedhof contains an area historically referred to as the *Slavenfriedhof* (also written as *Sklavenfriedhof* in historical descriptions).
-
-  
-
-Until approximately 1849, this section served as a burial place for prisoners considered dishonourable who were held in the fortress prison, the Stockhaus.
-
-  
-
-This connects the cemetery directly to Rendsburg's former military and prison system. The cemetery was not exclusively reserved for soldiers and their families.
-
-  
-
+	The northwestern corner of the Garnisonfriedhof contains an area historically referred to as the *Slavenfriedhof* (also written as *Sklavenfriedhof* in historical descriptions).
+	Until approximately 1849, this section served as a burial place for prisoners considered dishonourable who were held in the fortress prison, the Stockhaus.
+	This connects the cemetery directly to Rendsburg's former military and prison system. The cemetery was not exclusively reserved for soldiers and their families.
 **Architecture and graves**
-
-  
-
 - Numerous historical gravestones were manufactured at the Carlshütte in neighbouring Büdelsdorf.
-
 - The oldest surviving examples of the iron crosses mentioned in the monument inventory date back to 1832.
-
 - A number of the iron crosses were used until the 1870s.
-
 - The main entrance from Friedhofsallee features a three-part cast-iron gate dating from 1868.
-
-- The gate bears the inscription "Militair Friedhof / 1868" and the emblem of the Büdelsdorf Carlshütte.
-
-- The original cemetery layout consisted of four regular sections, although later extensions changed the path system.
+- The gate bears the inscription "Militair Friedhof / 1868" and the emblem of the Büdelsdorf Carlshütte.- The original cemetery layout consisted of four regular sections, although later extensions changed the path system.
 
   
 
