@@ -13,7 +13,7 @@ alias: Abigail
 >[!information] 
 >**Name / Label:** Abigail
 >**Associated Location(s):** [[the Black Swan Inn]]
->**First Mentioned In:** 
+>**First Mentioned In:** [[the Black Swan Inn]]
 >**Associated People:**
 >**Source of Report:**
 
