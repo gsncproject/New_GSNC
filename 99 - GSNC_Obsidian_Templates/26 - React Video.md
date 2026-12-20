@@ -11,20 +11,18 @@ aliases:
 
 # Video Title
 
-[!information]  
-Title / URL:  
-Published:  
-Original Video / Source:  
-Featuring: [[Sam Golbach]] / [[Colby Brock]]  
-Reacting To:  
-Series / Volume: (if applicable)
+> [!information]  
+> **Title / URL:**
+> **Published:** 
+> **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
+> **Reacting To:**
+> **Series / Volume:**
 
-[!Quick Summary]  
-Main Topic:  
-Videos / Clips Featured:  
-Main Discussions:  
-Important Reactions:  
-Recurring References / Patterns:
+> [!Quick Summary]  
+> **Main Topic:**    
+> Main Discussions:  
+> Important Reactions:  
+> Recurring References / Patterns:
 
 Reaction Breakdown
 
