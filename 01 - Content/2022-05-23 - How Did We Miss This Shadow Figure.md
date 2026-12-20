@@ -45,6 +45,7 @@ aliases:
 		- Colby thinks that it came with Sam, bcuz Sam was sitting on the pentagram.
 - **Missed at WVSP**
 	- In [[West Virginia State Penitentiary]] Sam and Colby have missed an orb. Right after the RemPod goes off.
+- **[[Shadow Figures|Shadow Figure]] at **
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
