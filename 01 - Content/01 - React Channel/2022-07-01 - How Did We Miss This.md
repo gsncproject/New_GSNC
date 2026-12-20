@@ -16,11 +16,11 @@ aliases:
 > **Title / URL:** 
 > **Published:** July 1st, 2022 
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
-> **Reacting To:** HellWeek2021
-> **Series / Volume:** 
+> **Reacting To:** HellWeek21
+> **Series / Volume:** HellWeek21
 
 > [!Quick Summary]  
-> **Main Topic:** 
+> **Main Topic:** HellWeek21
 > **Main Discussions:**
 > **Important Reactions:**
 > **Recurring References / Patterns:**
