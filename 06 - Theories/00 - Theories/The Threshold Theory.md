@@ -82,6 +82,7 @@ In addition to that we don't know if either of these statements connect to each 
 	This is probably the most obvious one. Doors being closed, gates being mentioned and thing seeminly getting locked. Especially interesting are the two statements from Cresson and Shawnee.
 3. **Forever**
 	This is worth keeping in some hidden corner of my brain. This "element" is mentioned across three videos so far: Black Swan Inn, Cresson and Shawnee.
+4. **God / Religious **
 ## Alternative Explanations
 ## Questions to Investigate
 ### Current Assessment 
