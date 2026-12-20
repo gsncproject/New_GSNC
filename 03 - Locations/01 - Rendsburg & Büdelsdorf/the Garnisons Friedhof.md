@@ -1,33 +1,19 @@
 ---
-
 category: local_location
-
 last_updated: 2026-12-20
-
 status: in_progress
-
 tags:
-  - local_location
-  - gsnc
-
+- local_location
+- gsnc
 type: location
-
 ---
-
 # Garnisonfriedhof
 
-  
-
 >[!information]
-
 >**Name:** Garnisonfriedhof / Militärfriedhof
-
 >**Location Type:** Cemetery / Military Cemetery / Memorial Site
-
 >**Town / City:** Rendsburg
-
 >**Country:** Germany
-
 >**Current Status / Use:** Historical cemetery and memorial site; ordinary burials generally no longer take place
 
 >**Public Access:** Publicly accessible during daytime (verify current access arrangements before visiting)
