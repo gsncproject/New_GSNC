@@ -1,13 +1,13 @@
 ---
 category: reported_spirit
-last_updated: YYYY-MM-DD
+last_updated: 2026-12-20
 status: in_progress
 tags:
   - gsnc
   - entity
-type: entity
+type: doll
 ---
-# Entity / Reported Name
+# Abigail the Doll
 
 >[!information] 
 >**Name / Label:** 
