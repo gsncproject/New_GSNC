@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The Circus CIrcus Hotel]]
+>**Locations:** [[the Circus CIrcus Hotel]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

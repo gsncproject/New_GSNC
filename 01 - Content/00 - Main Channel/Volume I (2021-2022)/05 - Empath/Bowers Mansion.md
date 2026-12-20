@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** Empath / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Bowers Mansion]]
+>**Locations:** [[the Bowers Mansion]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

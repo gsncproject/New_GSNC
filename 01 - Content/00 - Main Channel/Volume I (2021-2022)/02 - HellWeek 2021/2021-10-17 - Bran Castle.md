@@ -20,7 +20,7 @@ aliases:
 >**Series / Volume:** HellWeek21 / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Bran Castle]]
+>**Locations:** [[the Bran Castle]]
 >**Entities / Spirits:**
 >- [[Strigoi]] 
 >- [[Vlad the Impaler]] (possibly)

@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** HellWeek666 / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The Brushy Mountain State Penitentiary]]
+>**Locations:** [[the Brushy Mountain State Penitentiary]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

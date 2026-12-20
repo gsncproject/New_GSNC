@@ -104,7 +104,7 @@ Bowers
 Leave me 
 Guilty 
 Queen Mary 
-[[The Bowers Mansion|Bowers Mansion]] 
+[[the Bowers Mansion|Bowers Mansion]] 
 [[Colby Brock|Colby]]
 [[Sam Golbach|Sam]] 
 Take 

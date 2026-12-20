@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume II
 
 >[!Quick Summary] 
->**Locations:** [[The Bobby Mackey's Club]]
+>**Locations:** [[the Bobby Mackey's Club]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
