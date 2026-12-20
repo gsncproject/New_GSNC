@@ -71,8 +71,9 @@ Obviously not every single statement is the exact same.
 
 Some only mention just a door or gate, while others might be describing something way more specific, like entering somewhere and not being able to leave that somewhere.
 
-In addition to that we don't know if either of these statements connect to each other or if it is just coincidences. 
+In addition to that we don't know if either of these statements connect to each other or if it is just coincidences, especially because gates and doors are pretty common words. But still, there is no such thing as fucking coincidences, right?
 ## Related Patterns
+
 ## Alternative Explanations
 ## Questions to Investigate
 ### Current Assessment 
