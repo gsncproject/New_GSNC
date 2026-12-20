@@ -13,7 +13,7 @@ aliases:
 
 > [!information]  
 > **Title / URL:** 
-> **Published:** 
+> **Published:** July 1st, 2022 
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
 > **Reacting To:** 
 > **Series / Volume:** 
