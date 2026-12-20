@@ -31,13 +31,8 @@ aliases:
 		- And there is a little ghost girl at the Queen Mary Ship named [[Jacqueline Torin|Jackie]]
 		- **History about [[Jacqueline Torin|Jackie]]:** Her full name is *Jacqueline Torin*. She is believed to be five or six years old, and is also believed to have drowned in the second class pool. You can hear her singing, laughing, giggling and calling for mommy and daddy.
 	- Sam and Colby have encountered “Mommy” in [[2021-07-25 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]].
-- ****
-### Sam’s Commentary
-- 
-### Colby’s Commentary
-- 
-### Shared Reactions
-- 
+- **Sam getting possessed(?)**
+	- In [[Queen Mary Ship Audio]] Sam zones out, acting weird, whatsoever. Could he have gotten his attachment there?
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
