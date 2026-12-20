@@ -82,3 +82,5 @@ They bought shit in St. Augustine -> Corey's Hometown!!!
 	- EMF
 	- Green Grid
 	- Dowsing Rods
+## Investigation Time:
+### 42:17min - Investigating the room 
