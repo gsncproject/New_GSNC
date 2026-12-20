@@ -20,7 +20,7 @@ aliases:
 > **Archive Relevance:** I am one of the founders of the Sam and Colby Archive.
 
 >[!Quick Overview] 
->Brief, neutral note explaining why this person is referenced in the archive. Keep this limited to relevant shared activities.
+>
 
 ## Shared Activities
 ### Shared Investigations / Projects 
