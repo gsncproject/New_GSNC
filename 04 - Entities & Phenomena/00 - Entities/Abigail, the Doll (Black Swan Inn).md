@@ -6,12 +6,13 @@ tags:
   - gsnc
   - entity
 type: doll
+alias: Abigail
 ---
-# Abigail the Doll
+# Abigail, the Doll
 
 >[!information] 
->**Name / Label:** 
->**Associated Location(s):**
+>**Name / Label:** Abigail
+>**Associated Location(s):** [[the Black Swan Inn]]
 >**First Mentioned In:** 
 >**Associated People:**
 >**Source of Report:**

@@ -20,12 +20,12 @@ aliases:
 >**Series / Volume:** Empath / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Black Swan Inn]]
+>**Locations:** [[the Black Swan Inn]]
 >**Entities / Spirits:**
 >- [[Steven Jet]] 
 >- [[Joline Woods]] 
 >- [[Park Street]] 
->- [[Abigail the Doll (Black Swan Inn)]] 
+>- [[Abigail, the Doll (Black Swan Inn)]] 
 >- [[Shadow Figures]] 
 >- [[Heinrich Mahler]] 
 >- [[Marie Mahler]] 
