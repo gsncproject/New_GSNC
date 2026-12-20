@@ -105,4 +105,5 @@ After they left the bathroom and went back in, Jake says that he saw the bed sha
 
 Something is defo wrong with that bed.
 
-They just try around in the room and bathroom, without actually capturing anything relevant.
+They just try around in the room and bathroom, without actually capturing anything relevant. They do hear a lot of creaks and sounds but never really know from where.
+
