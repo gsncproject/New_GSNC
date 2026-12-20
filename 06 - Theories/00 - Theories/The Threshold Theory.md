@@ -96,7 +96,7 @@ In addition to that we don't know if either of these statements connect to each 
 	This is pretty much self-explainatory. The statement from Lake Shawnee specifically sounds like someone is entering somewhere and not being able to leave as a consequence of entering.
 ###### Possibility C:
 **Something Entering or Leaving**
-	
+	Maybe the real question isn't about the door itself but whatever is supposed to be going through it
 ## Questions to Investigate
 ### Current Assessment 
 ### Related Notes
