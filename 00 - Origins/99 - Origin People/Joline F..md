@@ -20,7 +20,8 @@ aliases:
 > **Archive Relevance:** I am one of the founders of the Sam and Colby Archive.
 
 >[!Quick Overview] 
->Hi, its myself. I was born on October 14th, 2007 and now I am at the point of my life where I wonder, how the fuck I ended up building a fucking paranormal database. And in addition to that (bucz the database apparently wasn't enough), I have done some rather reckless/stupid shit for the p Thank you.
+>Hi, its myself. I was born on October 14th, 2007 and now I am at the point of my life where I wonder, how the fuck I ended up building a fucking paranormal database. And in addition to that (bucz the database apparently wasn't enough), I have done some rather reckless/stupid shit for the purpose of research for this project, namely one of those things is that I summoned the fucking Devil when I was fourteen/fifteen years old. FUNNY ENOUGH THAT WAS ON MY BIRTHDAY AHHHHHH.
+>Thank you.
 
 ## Shared Activities
 ### Shared Investigations / Projects 
