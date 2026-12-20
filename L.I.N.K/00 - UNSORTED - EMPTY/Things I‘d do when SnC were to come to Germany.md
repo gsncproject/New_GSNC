@@ -19,8 +19,8 @@
 - I‘d wanna play it with them at [[the Haunted School]], [[the Neuwerk]] and [[the Tunnel]]. But in different mixture.
 	- (*these are just examples of teaming up*)
 		1. At [[the Haunted School]] I would wanna do it that Sam/Colby and me/Vero/Neele/whoev. sit in our spot at the old building, while Sam/Colby and me/Vero/Neele/whoev. go around the back to the new building on the soccer court.
-		2. At [[the Neuwerk]], I‘d split up even further. Sam/Colby and me/Vero/Neele/whoev. at [[the Parade Platz]] while Sam/Colby and me/Vero/Neele/whoev. sit in the courtyard of [[the Hohes Arsenal]] or way at Herderschule at the [[the Pulverschuppen]] at the water.
-		3. At [[the Neuwerk]] as well, I‘d split even more. Sam/Colby and me/Vero/Neele/whoev. at [[the Garnisons Friedhof]] (near the NOK) while Sam/Colby and me/Vero/Neele/whoev. stay in the [[the Parade Platz]] area. 
+		2. At [[the Neuwerk|Neuwerk]], I‘d split up even further. Sam/Colby and me/Vero/Neele/whoev. at [[the Parade Platz]] while Sam/Colby and me/Vero/Neele/whoev. sit in the courtyard of [[the Hohes Arsenal]] or way at Herderschule at the [[the Pulverschuppen]] at the water.
+		3. At [[the Neuwerk|Neuwerk]] as well, I‘d split even more. Sam/Colby and me/Vero/Neele/whoev. at [[the Garnisons Friedhof]] (near the NOK) while Sam/Colby and me/Vero/Neele/whoev. stay in the [[the Parade Platz]] area. 
 		4. A version I‘d really like to see is Sam/Colby and me/Vero/Neele/whoev. being at the [[the Tunnel]] while Sam/Colby and me/Vero/Neele/whoev. are at either the Parade Platz area or [[the Haunted School]]
 ## Investigation at Hundewiese (old trash throw away spot)
 **How it works (simply)**: Easy peasy going into Eider Forest, all the way to Borgsteht and then go onto Hundewiese to conduct a normal investigation. The meadow is in the middle of nowhere between Büdelsdorf and Borgsteht and its an open spot in the forest. 
