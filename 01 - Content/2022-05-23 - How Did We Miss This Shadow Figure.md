@@ -35,6 +35,8 @@ aliases:
 	- In [[Queen Mary Ship Audio]] Sam zones out, acting weird, whatsoever. Could he have gotten his attachment there?
 	- According to Colby Sam was just sitting there, rocking back and forth and just staring straight ahead.
 		- Both now assume that Sam got his attachment at [[the Queen Mary Ship]]. In addition, Sam mentions that [[Amanda Raye|Amanda]] recently said that his attachment is pre-Conjuring.
+- **Something in Fort Henry**
+	- 
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
