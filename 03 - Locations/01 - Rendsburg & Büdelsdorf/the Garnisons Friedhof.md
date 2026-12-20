@@ -59,45 +59,21 @@ type: location
 ### Personal Observations
 - **Date:**
 - **Context:**
-
 - **Observation:**
-
 - **Possible explanations:**
-
-  
-
 ### Associated People
-
-  
-
 - **Leopold Schroeder (1820–1850):** Rittmeister in the 2nd Squadron of the 1st Dragoon Regiment. His large cast-iron grave cross was manufactured at the Carlshütte and funded by members of his approximately 300-man squadron. It was restored in 2025.
-
 - **Friedrich Anton Ludwig von Bonnivet (died 1833):** Premierleutnant whose cast-iron grave cross is among the historically significant monuments at the cemetery. His grave monument was restored in recent years.
-
 - **Georg Adolph Wilhelm von Gerstenberg (died 1830):** Major of artillery, commemorated by an elaborate cast-iron grave monument.
-
 - **Andreas Nicolaus Julius von Brakel (died 1832):** Colonel whose grave is marked by a cast-iron cross.
-
 - **Gustav Apel (died 1850):** Law student and lieutenant, also buried at the cemetery.
-
 - **The unknown victims of the Thirty Years' War:** At least 115 people, including women, men and children, whose remains were discovered in Rendsburg and reburied at the Garnisonfriedhof in 2026. Their individual identities remain unknown.
-
-  
-
 ### Related Locations
-
-  
-
 - **Neuwerker Friedhof:** The neighbouring cemetery, located beside the Garnisonfriedhof.
-
 - **Neuwerk fortress ramparts:** The historical fortifications outside which the cemetery was originally established.
-
 - **Carlshütte, Büdelsdorf:** The ironworks responsible for manufacturing numerous historical grave monuments and the cemetery's cast-iron entrance gate.
-
 - **Sehestedt:** Location of the 1813 battle commemorated at the cemetery.
-
 - **Laboratorium / Eider:** Location of the military ammunition laboratory that exploded in 1850.
-
 - **Marienkirchhof:** Area near which the remains of the Thirty Years' War victims were rediscovered in 2023.
 
 - **Alloheim, Rendsburg:** Present-day location associated with the construction work that led to the rediscovery of the remains.
