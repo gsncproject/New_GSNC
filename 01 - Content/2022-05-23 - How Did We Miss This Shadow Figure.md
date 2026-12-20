@@ -53,7 +53,7 @@ aliases:
 	- In [[2022-04-16 - The Stanley Hotel (Return)|THE STANLEY: USA's Most Haunted Hotel (Our Return)]] during the investigation in the Cowboy Room there are again lots of orbs. But could be dust particles, lol.
 - Damn bitch there are so many clips I can’t even manage.
 - **Ohio State Prison compared to the Conjuring House**
-	- In [[Ohio State Reformatory]] during the EM there are responses like “Shin
+	- In [[Ohio State Reformatory]] during the EM there are responses like “Shining” / “Light” / “From the basement” and in [[2021-07-25 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]] there is a shining light on the ceiling of the basement.
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
