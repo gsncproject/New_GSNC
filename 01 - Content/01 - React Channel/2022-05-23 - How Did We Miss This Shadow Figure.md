@@ -79,6 +79,6 @@ aliases:
 	- [[Lucy]]
 	- [[Jacqueline Torin|Jackie]]
 - **Related Theories / Notes:**
-	- Sall
+	- [[Sallie Lucy Attachment Theory]]
 ## Additional Notes
 - 
