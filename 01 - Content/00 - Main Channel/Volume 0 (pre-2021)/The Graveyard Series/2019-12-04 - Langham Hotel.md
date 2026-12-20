@@ -96,4 +96,6 @@ Corey goes in the bathroom with the EMF and it goes cray-cray by the mirror. Whi
 
 They start thinking that the murders happened in the bathroom. Because it was never specified.
 
-Both Sam and Corey now have a headache. And the bathr
+Both Sam and Corey now have a headache. And the bathroom is still fucking hot.
+
+After they left the bathroom and went back in, Jake says that he saw t
