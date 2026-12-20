@@ -107,7 +107,9 @@ In addition to that we don't know if either of these statements connect to each 
 ### Current Assessment 
 **Still Under Research!!!**
 
-So far I have only noted down like six occurrences across seven years, but 
+So far I have only noted down like six occurrences across seven years, but I bet that there are more.
+
+But the one that really caught my eye are the ones from Cresson and Shawnee because they are basically the same statement, just in a different wording
 ### Related Notes
 - 
 ## Sources
