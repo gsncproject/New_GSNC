@@ -164,7 +164,7 @@ They go and are about to create their own Vortexes (WHAT THE FUCK DID U THINK?!?
 - Amanda sees some white mist behind her in the basement 
 
 - They found another room with an altar and a pentagram drawn on the ground.
-- Colby says this reminds him of [[The Sallie House]].
+- Colby says this reminds him of [[the Sallie House]].
 - Colby sits down on the pentagram in the basement 
 
 Equipment used: RemPod, Flashlight 

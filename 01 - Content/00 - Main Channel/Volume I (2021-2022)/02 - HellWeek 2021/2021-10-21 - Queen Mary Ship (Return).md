@@ -20,7 +20,7 @@ aliases:
 >**Series / Volume:** HellWeek21 / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Queen Mary Ship]]
+>**Locations:** [[the Queen Mary Ship]]
 >**Entities / Spirits:**
 >- [[John (Queen Mary Ship)]]
 >- [[Cook (Queen Mary Ship)]]

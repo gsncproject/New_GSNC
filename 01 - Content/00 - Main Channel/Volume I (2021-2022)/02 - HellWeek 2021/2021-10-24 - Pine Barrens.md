@@ -20,7 +20,7 @@ aliases:
 >**Series / Volume:** HellWeek21 / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Pine Barrens]]
+>**Locations:** [[the Pine Barrens]]
 >**Entities / Spirits:** 
 >- [[The Jersey Devil]] 
 >- [[White Stag]] 

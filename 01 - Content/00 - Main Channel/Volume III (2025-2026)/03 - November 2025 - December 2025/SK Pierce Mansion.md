@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The SK Pierce Mansion]]
+>**Locations:** [[the SK Pierce Mansion]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** N/A / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Sallie House]]
+>**Locations:** [[the Sallie House]]
 >**Entities / Spirits:**
 >- [[Sallie]] 
 >- Male presence

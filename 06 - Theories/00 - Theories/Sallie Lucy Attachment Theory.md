@@ -8,7 +8,7 @@
 - [[Emily (Bellaire House)]]
 - [[Puppeteer Theory]]
 - [[Minions Theory]]
-- [[The Sallie House]]
+- [[the Sallie House]]
 - [[the Bellaire House]]
 - [[Bellaire House]]
 - [[2022-04-16 - The Stanley Hotel (Return)]]

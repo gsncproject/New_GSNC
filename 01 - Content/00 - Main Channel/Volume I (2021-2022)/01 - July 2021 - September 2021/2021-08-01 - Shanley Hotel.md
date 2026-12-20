@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** N/A / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Shanley Hotel]]
+>**Locations:** [[the Shanley Hotel]]
 >**Entities / Spirits:**
 >- [[Henry (Shanley Hotel)]]
 >- [[TJ (Shanley Hotel)]]

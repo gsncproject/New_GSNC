@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** N/A / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Saratoga County Hospital]]
+>**Locations:** [[the Saratoga County Hospital]]
 >**Entities / Spirits:**
 >- [[Charlie (Saratoga)]]
 >- [[Kid (unnamed, Saratoga)]]

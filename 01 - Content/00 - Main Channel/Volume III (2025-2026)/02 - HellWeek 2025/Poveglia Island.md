@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** HellWeek25 / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The Poveglia Island]]
+>**Locations:** [[the Poveglia Island]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
