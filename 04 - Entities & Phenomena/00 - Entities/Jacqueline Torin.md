@@ -1,9 +1,31 @@
-#entity #gsnc 
+---
+category: reported_spirit
+last_updated: YYYY-MM-DD
+status: in_progress
+tags:
+  - gsnc
+  - entity
+type: entity
+---
+# Entity / Reported Name
 
-# Jackie 
-**Related Notes**:
-- [[The Queen Mary Ship]]
-- [[2021-10-21 - Queen Mary Ship (Return)]]
-- [[Mommy]]
-#### What we know Sam and Colby‘s video (2021-10-21):
-- ([[2021-10-21 - Queen Mary Ship (Return)]]) Jackie is described as spirit often associated with the first-class pool on the Queen Mary Ship. She also associated with calling out for „Mommy“.
+>[!information] 
+>**Name / Label:** 
+>**Associated Location(s):**
+>**First Mentioned In:** 
+>**Associated People:**
+>**Source of Report:**
+
+>[!Quick Overview] 
+>Summarize how this entity is described in the source material.
+
+## Reported Identity / Description 
+## Reported History
+### Reported Activity
+### Appearances in Sam & Colby Content 
+- 
+## Other Public Reports
+### Similarities / Possible Connections
+## Contradicting Information
+## Sources
+## Additional Notes

@@ -1,4 +1,31 @@
-#entity #gsnc 
+---
+category: reported_spirit
+last_updated: YYYY-MM-DD
+status: in_progress
+tags:
+  - gsnc
+  - entity
+type: entity
+---
+# Entity / Reported Name
 
-#### What we know from Sam and Colby‘s video (2021-10-24):
-She is said to have killed herself because her lover didn‘t come back (?). And said lover is said to be the [[The Jersey Devil]].
+>[!information] 
+>**Name / Label:** 
+>**Associated Location(s):**
+>**First Mentioned In:** 
+>**Associated People:**
+>**Source of Report:**
+
+>[!Quick Overview] 
+>Summarize how this entity is described in the source material.
+
+## Reported Identity / Description 
+## Reported History
+### Reported Activity
+### Appearances in Sam & Colby Content 
+- 
+## Other Public Reports
+### Similarities / Possible Connections
+## Contradicting Information
+## Sources
+## Additional Notes
