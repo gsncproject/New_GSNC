@@ -61,7 +61,11 @@ aliases:
 	- [[Queen Mary Ship Audio]]
 	- [[Queen Mary Ship (1)]]
 	- [[2022-02-20 - Fort Henry|Demonic Attachment at Canada‘s Most Haunted Fortess]]
-	- [[Our]]
+	- [[2021-12-19 - Sallie House|Our Demonic Encounter at Haunted Sallie House]]
+	- [[Bellaire House]]
+	- [[West Virginia State Penitentiary]]
+	- [[Ohio State Reformatory]]
+	- [[2022-04-16 - The Stanley Hotel (Return)|THE STANLEY: USA's Most Haunted Hotel (Our Return)]]
 - **Related React Channel Videos:**
 - **Related People / Entities:**
 - **Related Theories / Notes:**
