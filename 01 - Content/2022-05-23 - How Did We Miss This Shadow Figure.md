@@ -75,7 +75,10 @@ aliases:
 	- [[Nate Hardy]]
 	- [[Seth Borden]]
 	- ——
-	- 
+	- [[Sallie]]
+	- [[Lucy]]
+	- [[Jacqueline Torin|Jackie]]
 - **Related Theories / Notes:**
+	- Sall
 ## Additional Notes
 - 
