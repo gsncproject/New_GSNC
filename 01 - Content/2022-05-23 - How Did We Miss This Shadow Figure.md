@@ -39,7 +39,8 @@ aliases:
 	- In [[2022-02-20 - Fort Henry|Demonic Attachment at Canada‘s Most Haunted Fortess]] you can see a [[Shadow Figures|shadow figure]] standing behind [[CelinaSpookyBoo|Celina]] through the doorway.
 - **23:20 Incident**
 	- In [[Bellaire House]] during the Estes Method [[Seth Borden|Seth]] says “23:20”, and the fandom has connected this to [[2021-12-19 - Sallie House|Our Demonic Encounter at Haunted Sallie House]] due to that being the timestamp when the burned Pentagram in the basement had been mentioned for the first time.
-		- Colby points out that this “big fat black blob” on the floor is where the Pentagram used to be. And that 23:20min is actually when Sam mentioned the pent
+		- Colby points out that this “big fat black blob” on the floor is where the Pentagram used to be. And that 23:20min is actually when Sam pointed the pentagram out for the first time.
+- ****
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
