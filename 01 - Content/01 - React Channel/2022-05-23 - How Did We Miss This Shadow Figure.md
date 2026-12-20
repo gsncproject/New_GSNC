@@ -81,4 +81,4 @@ aliases:
 - **Related Theories / Notes:**
 	- [[Sallie Lucy Attachment Theory]]
 ## Additional Notes
-- 
+- This is the first video on React Channel, lmao.
