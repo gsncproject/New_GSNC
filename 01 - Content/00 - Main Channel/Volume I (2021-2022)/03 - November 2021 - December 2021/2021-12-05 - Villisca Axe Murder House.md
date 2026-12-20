@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** N/A / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Villisca Axe Murder House]] 
+>**Locations:** [[the Villisca Axe Murder House]] 
 >**Entities / Spirits:**
 >- [[Shadow Figures]]
 >- [[Josiah Moore]]

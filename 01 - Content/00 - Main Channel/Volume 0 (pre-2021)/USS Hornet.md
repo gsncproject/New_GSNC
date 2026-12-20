@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume 0
 
 >[!Quick Summary] 
->**Locations:** [[The USS Hornet Ship]]
+>**Locations:** [[the USS Hornet Ship]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

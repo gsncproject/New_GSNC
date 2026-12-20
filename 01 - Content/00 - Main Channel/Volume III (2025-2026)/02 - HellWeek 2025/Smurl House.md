@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** HellWeek25 / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The Smurl House]]
+>**Locations:** [[the Smurl House]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

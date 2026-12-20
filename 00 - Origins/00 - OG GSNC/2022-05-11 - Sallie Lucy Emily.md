@@ -9,7 +9,7 @@ Also [[Sam Golbach|Sam]] is easy to get.
 Maybe we can get rid of it the next days, if so yeah, we‘ve won, yes!
 
 ---
-[[Lucy]]/[[Eddie (Stanley Hotel)]] = [[The Stanley Hotel|Stanley]]
+[[Lucy]]/[[Eddie (Stanley Hotel)]] = [[the Stanley Hotel|Stanley]]
 [[Sallie]] = [[the Sallie House|Sallie House]]
 [[Emily (Bellaire House)]]/[[Susie (Fairfield)]] = Madison 
 Sarah = Fairfield 
@@ -28,11 +28,11 @@ Stanley = Toilet
 
 [[Breathe]] (EM) = [[Jacqueline Torin]] gasping for air.
 
-[[Jacqueline Torin]] = [[Lucy]] = [[The Stanley Hotel|Stanley]]/[[the Queen Mary Ship|Queen]] 
+[[Jacqueline Torin]] = [[Lucy]] = [[the Stanley Hotel|Stanley]]/[[the Queen Mary Ship|Queen]] 
 
 [[the Haunted School]] = NO!
 
-[[The Stanley Hotel|Stanley]] = [[Paul (Stanley)]] / [[Eddie (Stanley Hotel)]] / [[Jackie (unknown, Stanley Hotel)]] / [[Lucy]] / Cowboy / [[Elizabeth Wilson]] / [[Flora Stanley]] / [[F.O Stanley]]
+[[the Stanley Hotel|Stanley]] = [[Paul (Stanley)]] / [[Eddie (Stanley Hotel)]] / [[Jackie (unknown, Stanley Hotel)]] / [[Lucy]] / Cowboy / [[Elizabeth Wilson]] / [[Flora Stanley]] / [[F.O Stanley]]
 
 --- 
 ## Release Ritual

@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume II
 
 >[!Quick Summary] 
->**Locations:** [[The Sorrel-Weed House]]
+>**Locations:** [[the Sorrel-Weed House]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

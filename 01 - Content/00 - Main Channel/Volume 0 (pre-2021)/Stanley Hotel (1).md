@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume 0
 
 >[!Quick Summary] 
->**Locations:** [[The Stanley Hotel]]
+>**Locations:** [[the Stanley Hotel]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

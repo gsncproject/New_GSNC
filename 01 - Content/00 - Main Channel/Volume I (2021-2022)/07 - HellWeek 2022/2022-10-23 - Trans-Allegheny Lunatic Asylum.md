@@ -20,7 +20,7 @@ aliases:
 >**Series / Volume:** HellWeek22 / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Trans-Allegheny Lunatic Asylum]]
+>**Locations:** [[the Trans-Allegheny Lunatic Asylum]]
 >**Entities / Spirits:**
 >- [[Shadow Figures]] 
 >- [[Creeper]] 

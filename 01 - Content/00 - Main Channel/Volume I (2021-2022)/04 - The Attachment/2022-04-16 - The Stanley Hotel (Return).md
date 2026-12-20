@@ -20,7 +20,7 @@ aliases:
 >**Series / Volume:** The Attachment / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Stanley Hotel]]
+>**Locations:** [[the Stanley Hotel]]
 >**Entities / Spirits:** 
 >- [[F.O Stanley]] 
 >- [[Flora Stanley]] 
