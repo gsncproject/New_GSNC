@@ -57,7 +57,11 @@ aliases:
 		- There are also other similar responses like “Seven” (both) and “The biggest guy” (OSP) / “Bigger” (Conjuring) and “It’s time” (both) and “Go” (both) and “I’m trying to be free” (OSP) / “My freedom” (Conjuring) and “All” (OSP) / “All of them” (Conjuring)
 ## Connections
 - **Related Main Channel Videos:**
-	- [[Conuur]]
+	- [[2021-07-25 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]]
+	- [[Queen Mary Ship Audio]]
+	- [[Queen Mary Ship (1)]]
+	- [[2022-02-20 - Fort Henry|Demonic Attachment at Canada‘s Most Haunted Fortess]]
+	- [[Our]]
 - **Related React Channel Videos:**
 - **Related People / Entities:**
 - **Related Theories / Notes:**
