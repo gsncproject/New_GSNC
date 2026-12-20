@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The Pennhurst Asylum]]
+>**Locations:** [[the Pennhurst Asylum]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** HellWeek25 / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The Paris Catacombs]]
+>**Locations:** [[the Paris Catacombs]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

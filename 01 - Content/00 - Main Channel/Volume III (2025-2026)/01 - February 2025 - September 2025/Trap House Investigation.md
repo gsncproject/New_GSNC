@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The Old Trap House]]
+>**Locations:** [[the Old Trap House]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

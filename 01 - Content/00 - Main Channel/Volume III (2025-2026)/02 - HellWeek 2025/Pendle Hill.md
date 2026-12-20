@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** HellWeek25 / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The Pendle Hill]]
+>**Locations:** [[the Pendle Hill]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

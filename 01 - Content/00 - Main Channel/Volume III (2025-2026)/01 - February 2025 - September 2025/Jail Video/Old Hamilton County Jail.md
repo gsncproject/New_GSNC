@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The Old Hamilton County Jail]]
+>**Locations:** [[the Old Hamilton County Jail]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

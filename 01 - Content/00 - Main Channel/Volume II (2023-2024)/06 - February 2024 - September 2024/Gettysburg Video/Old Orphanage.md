@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume II
 
 >[!Quick Summary] 
->**Locations:** [[The Old Orphanage]]
+>**Locations:** [[the Old Orphanage]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
