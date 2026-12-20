@@ -65,7 +65,7 @@ But as always I have no fucking idea if there is an actual connection between th
 	- **Date:** 2026-08-02 
 	- **People Involved:** [[Sam Golbach]], [[Colby Brock]], [[CelinaSpookyBoo]], and [[Garrett Watts]]
 	- **Statements:** "Go through it" / "Because he's locking the doors forever" 
-	- **Motif:** E
+	- **Motif:** Entering / Crossing / Locking sth. / Forever 
 ### Contradicting Information
 ## Related Patterns
 ## Alternative Explanations
