@@ -9,16 +9,16 @@ type: cemetery
 ---
 # The Garnisonfriedhof
 
-## Information
-**Name:** Garnisonfriedhof / Militärfriedhof  
-**Location Type:** Cemetery / Military Cemetery / Memorial Site  
-**Town / City:** Rendsburg  
-**Country:** Germany  
-**Address:** Friedhofsallee 13, 24768 Rendsburg  
-**Established:** 1805  
-**Current Status / Use:** Historical cemetery and memorial site; ordinary burials generally no longer take place  
-**Public Access:** Publicly accessible during daytime, throughout the year  
-**Heritage Status:** Listed historic monument; parts of the cemetery and its monuments are protected.
+>[!Information]
+>**Name:** Garnisonfriedhof / Militärfriedhof  
+>**Location Type:** Cemetery / Military Cemetery / Memorial Site  
+>**Town / City:** Rendsburg  
+>**Country:** Germany  
+>**Address:** Friedhofsallee 13, 24768 Rendsburg  
+>**Established:** 1805  
+>**Current Status / Use:** Historical cemetery and memorial site; ordinary burials generally no longer take place  
+>**Public Access:** Publicly accessible during daytime, throughout the year  
+>**Heritage Status:** Listed historic monument; parts of the cemetery and its monuments are protected.
 
 ## Quick overview
 
