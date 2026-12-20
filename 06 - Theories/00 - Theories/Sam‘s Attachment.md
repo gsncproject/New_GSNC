@@ -5,7 +5,7 @@
 - [[Lucy]]
 - [[Sam Golbach]]
 - [[2021-12-19 - Sallie House]]
-- [[The Queen Mary Ship]]
+- [[the Queen Mary Ship]]
 - [[2022-06-01 - Neidpath SnC]]
 - [[Witches Forest]]
 - [[Kansas Warehouse]] 
@@ -19,7 +19,7 @@ Let‘s talk about Sam Golbach‘s attachment cuz I feel like no one talks about
 
 Most people assume that Sam‘s attachment originates from [[The Sallie House]]. Some people still believe it, I don‘t call anyone out for it but u might be wrong.
 
-Other people always believed he got it from [[The Queen Mary Ship]] due to him kinda zoning out at their first visit.
+Other people always believed he got it from [[the Queen Mary Ship]] due to him kinda zoning out at their first visit.
 
 But then again people also believe that because Sam did so many 3am challenges that something attached itself to him back then.
 
