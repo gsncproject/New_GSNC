@@ -1,17 +1,31 @@
-#entity #gsnc 
-# Emily Davis 
-#### What we know from Sam and Colby‘s video (xxxx/xx/xx):
-- ([[Bellaire House]]) 
-## Who is Emily Davis?
-Emily Davis is the name of a known spirit at the Bellaire House in Bellaire, Ohio. She is known to either be a spirit of a child who died tragically or a malevolent entity in disguise of a child. She is known to live on the second floor on the said house.
-## Key Details
-* **Location**: Emily inhabits the so-called “Emily Davis Room” on the second floor of the Bellaire House.
-* **The Child Spirit Theory**: Some people believe that Emily was the daughter, of the founder of Bellaire, OH, [[Jacob Davis]], who allegedly died tragically. Most investigators use bouncy balls or light-up toys to interact with Emily.
-* **The Demonic Disguise Theory**: A darker theory popular among paranormal teams suggests that there are no official records of an Emily Davis dying on the property. Instead, it is theorized to be a malevolent or demonic entity taking the form of a child to lower investigators' defenses.
-* Phenomena: Associated with electronic voice phenomena (EVPs), sudden temperature drops, moving objects, and heavy spiritual manipulation within the home.
-## Related Notes
-- [[Bellaire House]]
-- [[The Bellaire House]]
-- [[Entity Identification Reliability]]
-## Sources & External Links
-* [Official Bellaire House Tours & History](https://bellairehousetours.com) 
+---
+category: reported_spirit
+last_updated: YYYY-MM-DD
+status: in_progress
+tags:
+  - gsnc
+  - entity
+type: entity
+---
+# Entity / Reported Name
+
+>[!information] 
+>**Name / Label:** 
+>**Associated Location(s):**
+>**First Mentioned In:** 
+>**Associated People:**
+>**Source of Report:**
+
+>[!Quick Overview] 
+>Summarize how this entity is described in the source material.
+
+## Reported Identity / Description 
+## Reported History
+### Reported Activity
+### Appearances in Sam & Colby Content 
+- 
+## Other Public Reports
+### Similarities / Possible Connections
+## Contradicting Information
+## Sources
+## Additional Notes
