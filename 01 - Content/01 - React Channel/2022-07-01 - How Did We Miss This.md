@@ -5,6 +5,7 @@ status: in_progress
 tags:
   - gsnc
   - react_channel
+  - HellWeek21
 type: video
 aliases:
   - How Did We Miss This!? | Hell Week Reaction
@@ -15,7 +16,7 @@ aliases:
 > **Title / URL:** 
 > **Published:** July 1st, 2022 
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
-> **Reacting To:** 
+> **Reacting To:** HellWeek2021
 > **Series / Volume:** 
 
 > [!Quick Summary]  
