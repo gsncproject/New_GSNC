@@ -66,8 +66,16 @@ aliases:
 	- [[West Virginia State Penitentiary]]
 	- [[Ohio State Reformatory]]
 	- [[2022-04-16 - The Stanley Hotel (Return)|THE STANLEY: USA's Most Haunted Hotel (Our Return)]]
-- **Related React Channel Videos:**
+- **Related React Channel Videos:** N/A
 - **Related People / Entities:**
+	- [[CelinaSpookyBoo]]
+	- [[Amanda Raye]]
+	- [[Sam Golbach]]
+	- [[Colby Brock]]
+	- [[Nate Hardy]]
+	- [[Seth Borden]]
+	- ——
+	- 
 - **Related Theories / Notes:**
 ## Additional Notes
 - 
