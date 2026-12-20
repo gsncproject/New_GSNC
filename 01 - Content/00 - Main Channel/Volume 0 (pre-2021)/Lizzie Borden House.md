@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume 0
 
 >[!Quick Summary] 
->**Locations:** [[The Lizzie Borden House]]
+>**Locations:** [[the Lizzie Borden House]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

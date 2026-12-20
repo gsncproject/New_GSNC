@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume II
 
 >[!Quick Summary] 
->**Locations:** [[The Mineral Springs Hotel]]
+>**Locations:** [[the Mineral Springs Hotel]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

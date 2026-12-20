@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume 0
 
 >[!Quick Summary] 
->**Locations:** [[The Millennium Biltmore Hotel]]
+>**Locations:** [[the Millennium Biltmore Hotel]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

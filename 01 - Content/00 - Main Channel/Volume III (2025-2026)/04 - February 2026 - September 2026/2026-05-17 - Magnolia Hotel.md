@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** N/A / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The Magnolia Hotel]]
+>**Locations:** [[the Magnolia Hotel]]
 >**Entities / Spirits:**
 >- [[James Campbell]] 
 >- [[Emma Voelcker]] 

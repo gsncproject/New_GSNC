@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** HellWeek22 / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The McRaven Mansion]]
+>**Locations:** [[the McRaven Mansion]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

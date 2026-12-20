@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The Luxor Hotel]]
+>**Locations:** [[the Luxor Hotel]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

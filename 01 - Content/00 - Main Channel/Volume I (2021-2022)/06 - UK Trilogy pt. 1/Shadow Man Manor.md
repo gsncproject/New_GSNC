@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** UK Trilogy pt. 1 / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Llancaiach Fawr Manor]]
+>**Locations:** [[the Llancaiach Fawr Manor]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
