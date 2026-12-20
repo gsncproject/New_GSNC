@@ -118,4 +118,4 @@ But the one that really caught my eye are the ones from Cresson and Shawnee beca
 - [[Appalachian Mountains]]
 - [[2026-08-02 - Cresson Sanatorium and Prison|The Night We Spoke to Evil]]
 ## Sources
-(see)
+(see the related notes above. That are my sources, lmao.)
