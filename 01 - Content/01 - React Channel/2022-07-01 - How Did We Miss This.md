@@ -7,8 +7,9 @@ tags:
   - react_channel
 type: video
 aliases:
+  - How Did We Miss This!? | Hell Week Reaction
 ---
-# Title
+# How Did We Miss This!? | Hell Week Reaction
 
 > [!information]  
 > **Title / URL:** 
