@@ -2,6 +2,7 @@
 
 # GSNC Sources
 ## Video sources
+**Main Channel:**
 - [Sam and Colby: Villisca Axe Murder House](https://youtu.be/_nu1-II8klI?is=NYQLl1mpQQLULu46)
 - [Sam and Colby: Pendle Hill](https://youtu.be/MF1mHV9gXVw)
 - [Sam and Colby: Cresson Asylum](https://youtu.be/SnFlIN1SW3Y?is=bmxS2yBdvJICkha9)
@@ -37,6 +38,8 @@
 - [Sam and Colby: Biltmore Hotel (Presidential Suite)](https://youtu.be/dhbiS7ZSRpA?si=fA6TxUajzNx33dTD)
 - [Sam and Colby: Farrar Day Six and Seven](https://youtu.be/oUV-u7CRyKE?si=2ve_gipF336oI-a7)
 - [Sam and Colby: The Graveyard Series](https://youtu.be/jMonTLNCGfI?si=Cz3sUb748drJu7aL)
+**React Channel:**
+- [Sam and Colby React: Reacti]()
 ## Other external sources
 - [PBS: Villisca Axe Murder House Documentary](https://www.pbs.org/video/the-villisca-axe-murder-house-part-1-4kexoy/)
 - [(Outside Transcript) Sam and Colby: Cression Asylum](https://iamtypist.dev/tools/youtube-transcript/SnFlIN1SW3Y)
