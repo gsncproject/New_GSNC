@@ -1,13 +1,13 @@
 ---
 category: local_location
-last_updated: 
+last_updated: 2026-12-20
 status: in_progress
 tags:
   - local_location
   - gsnc
 type: location
 ---
-# Location Name
+# The Garnisons Friedhof
 
 >[!information] 
 >**Name:** 
