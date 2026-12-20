@@ -54,6 +54,7 @@ aliases:
 - Damn bitch there are so many clips I can’t even manage.
 - **Ohio State Prison compared to the Conjuring House**
 	- In [[Ohio State Reformatory]] during the EM there are responses like “Shining” / “Light” / “From the basement” and in [[2021-07-25 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]] there is a shining light on the ceiling of the basement.
+		- There are also other similar responses like “Seven” and “The biggest guy” / “Bigger”
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
