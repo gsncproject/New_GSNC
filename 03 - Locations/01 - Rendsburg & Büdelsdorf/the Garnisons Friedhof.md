@@ -77,12 +77,12 @@ type: location
 - **Marienkirchhof:** Area near which the remains of the Thirty Years' War victims were rediscovered in 2023.
 - **Alloheim, Rendsburg:** Present-day location associated with the construction work that led to the rediscovery of the remains.
 ## Sources
-1. [Denkmal-Datenbank Schleswig-Holstein – Garnisonfriedhof, Object No. 3613](https://efi2.schleswig-holstein.de/dish/dish_pdf/dish_pdfgenerate.php?id=3613)
-2. [Tag des offenen Denkmals – Garnisonfriedhof Rendsburg](https://www.tag-des-offenen-denkmals.de/denkmal/clzch09x20000mm0czl2m0v5x)
-3. [Ev.-Luth. Kirchengemeinde Rendsburg – Friedhöfe](https://www.kirchengemeinde-rendsburg.de/orte/friedhofe) – Cemetery information and current use.
-4. [Ev.-Luth. Kirchengemeinde Rendsburg – Restaurierung von Grabmalen auf dem Garnisonfriedhof](https://www.kirchengemeinde-rendsburg.de/restaurierung-von-grabmalen-auf-dem-garnisonfriedhof) – Restoration work and historical grave monuments.
-5. [Kirchenkreis Rendsburg-Eckernförde – Rittmeister Schroeders Grabkreuz instandgesetzt](https://www.kkre.de/aktuelles/details/news/rittmeister-schroeders-grabkreuz-instandgesetzt) – Information about Leopold Schroeder and the restoration of his grave cross.
-6. [Kirchenkreis Rendsburg-Eckernförde – Vom Straßenfund zur würdigen Grabstätte](https://www.kkre.de/aktuelles/details/news/vom-strassenfund-zur-wuerdigen-grabstaette) – Discovery, archaeological examination and reburial of the Thirty Years' War victims.
+- [Denkmal-Datenbank Schleswig-Holstein – Garnisonfriedhof, Object No. 3613](https://efi2.schleswig-holstein.de/dish/dish_pdf/dish_pdfgenerate.php?id=3613)
+- [Tag des offenen Denkmals – Garnisonfriedhof Rendsburg](https://www.tag-des-offenen-denkmals.de/denkmal/clzch09x20000mm0czl2m0v5x)
+- [Ev.-Luth. Kirchengemeinde Rendsburg – Friedhöfe](https://www.kirchengemeinde-rendsburg.de/orte/friedhofe)
+- [Ev.-Luth. Kirchengemeinde Rendsburg – Restaurierung von Grabmalen auf dem Garnisonfriedhof](https://www.kirchengemeinde-rendsburg.de/restaurierung-von-grabmalen-auf-dem-garnisonfriedhof)
+- [Kirchenkreis Rendsburg-Eckernförde – Rittmeister Schroeders Grabkreuz instandgesetzt](https://www.kkre.de/aktuelles/details/news/rittmeister-schroeders-grabkreuz-instandgesetzt)
+- [Kirchenkreis Rendsburg-Eckernförde – Vom Straßenfund zur würdigen Grabstätte](https://www.kkre.de/aktuelles/details/news/vom-strassenfund-zur-wuerdigen-grabstaette)
 ## Additional Notes
 - The official spelling is **Garnisonfriedhof**. "Garnisonsfriedhof" is also understandable as a descriptive spelling.
 - The cemetery is historically significant because it brings together several centuries of Rendsburg's military, political and social history.
