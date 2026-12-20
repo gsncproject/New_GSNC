@@ -89,7 +89,8 @@ In addition to that we don't know if either of these statements connect to each 
 		*Cresson Sanatorium and Prison*
 ## Alternative Explanations
 ###### Possibility A:
-**A**
+**A Boundary Between Worlds**
+	Could doors and gates represent some sort of boundary or limit between the living and the dead, or maybe between the physical world and whatever is beyond that?
 ## Questions to Investigate
 ### Current Assessment 
 ### Related Notes
