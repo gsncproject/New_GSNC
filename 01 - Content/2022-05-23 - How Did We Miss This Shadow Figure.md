@@ -51,7 +51,7 @@ aliases:
 	- In [[Ohio State Reformatory]] while Sam sits in a cell by himself there is something white to see on the right side and of the screen, but no one knows what the fuck that actually is.
 - **More Orbs**
 	- In [[2022-04-16 - The Stanley Hotel (Return)|THE STANLEY: USA's Most Haunted Hotel (Our Return)]] during the investigation in the Cowboy Room there are again lots of orbs. But could be dust particles, lol.
-- 
+- Damn bitch there are so many clips I can’t even manage.👁️👄👁️
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
