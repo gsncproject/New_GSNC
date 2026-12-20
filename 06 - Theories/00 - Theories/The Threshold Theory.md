@@ -101,6 +101,7 @@ In addition to that we don't know if either of these statements connect to each 
 **Restriction / Permission**
 	Another possibility is that the door or gate could be representing something that controls who can leave and who can enter. But then again, who decides to open the door? Who opens that door?
 ## Questions to Investigate
+1. Are there more door references in Sam and Colby's vd
 ### Current Assessment 
 ### Related Notes
 - 
