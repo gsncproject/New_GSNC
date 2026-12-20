@@ -63,7 +63,9 @@ But as always I have no fucking idea if there is an actual connection between th
 	- **Motif:** Entering / Locking sth. / Being trapped / Forever 
 6. **Cresson Sanatorium and Prison (2026)**
 	- **Date:** 2026-08-02 
-	- **People Involved:** Sam
+	- **People Involved:** [[Sam Golbach]], [[Colby Brock]], [[CelinaSpookyBoo]], and [[Garrett Watts]]
+	- **Statements:** "Go through it" / "Because he's locking the doors forever" 
+	- **Motif:** E
 ### Contradicting Information
 ## Related Patterns
 ## Alternative Explanations
