@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** The Attachment / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The West Virginia State Penitentiary]]
+>**Locations:** [[the West Virginia State Penitentiary]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

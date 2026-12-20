@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** N/A / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The Wangi Wangi Factory]]
+>**Locations:** [[the Wangi Wangi Factory]]
 >**Entities / Spirits:**
 >- [[Irene McColl]] 
 >- [[Arthur (Wangi Wangi)]]

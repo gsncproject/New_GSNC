@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The White Hill Mansion]]
+>**Locations:** [[the White Hill Mansion]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

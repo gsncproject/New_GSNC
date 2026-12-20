@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume 0
 
 >[!Quick Summary] 
->**Locations:** [[The Winchester Mystery House]]
+>**Locations:** [[the Winchester Mystery House]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

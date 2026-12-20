@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** N/A / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Wilson Castle]]
+>**Locations:** [[the Wilson Castle]]
 >**Entities / Spirits:**
 >- [[Sara Johnson]] 
 >- [[John Johnson]] 

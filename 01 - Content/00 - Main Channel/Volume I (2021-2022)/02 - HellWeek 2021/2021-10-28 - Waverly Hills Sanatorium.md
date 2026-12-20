@@ -20,7 +20,7 @@ aliases:
 >**Series / Volume:** HellWeek21 / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Waverly Hills Sanatorium]]
+>**Locations:** [[the Waverly Hills Sanatorium]]
 >**Entities / Spirits:** 
 >- [[Timmy (Waverly Hills)]]
 >- [[Creeper]]

@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume II
 
 >[!Quick Summary] 
->**Locations:** [[The Warren Museum]]
+>**Locations:** [[the Warren Museum]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume II
 
 >[!Quick Summary] 
->**Locations:** [[The Whaley House]]
+>**Locations:** [[the Whaley House]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
