@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** HellWeek666 / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The Greenback Castle]]
+>**Locations:** [[the Greenback Castle]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

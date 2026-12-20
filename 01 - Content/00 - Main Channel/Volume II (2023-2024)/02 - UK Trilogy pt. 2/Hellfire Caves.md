@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** UK Trilogy pt. 2 / Volume II
 
 >[!Quick Summary] 
->**Locations:** [[The Hellfire Caves]]
+>**Locations:** [[the Hellfire Caves]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

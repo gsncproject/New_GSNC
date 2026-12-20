@@ -21,7 +21,7 @@ aliases:
 >[!Quick Summary] 
 >**Locations:** [[The Indiana State Sanatorium]]
 >**Entities / Spirits:**
->- [[The Hat Man]]
+>- [[the Hat Man]]
 >- [[Shadow Figures]]
 >- [[Steven (Indiana State Sanatorium)]]
 >

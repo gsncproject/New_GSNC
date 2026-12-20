@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume II
 
 >[!Quick Summary] 
->**Locations:** [[The Goldfield Hotel]]
+>**Locations:** [[the Goldfield Hotel]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

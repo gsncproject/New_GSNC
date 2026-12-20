@@ -20,7 +20,7 @@ aliases:
 >**Series / Volume:** Empath / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Goatman's Bridge]]
+>**Locations:** [[the Goatman's Bridge]]
 >**Entities / Spirits:**
 >- Demons 
 >- [[Steve (Goatman‘s Bridge)]]

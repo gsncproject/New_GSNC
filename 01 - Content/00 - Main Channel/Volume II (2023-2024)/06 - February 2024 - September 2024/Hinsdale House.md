@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume II
 
 >[!Quick Summary] 
->**Locations:** [[The Hinsdale House]]
+>**Locations:** [[the Hinsdale House]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

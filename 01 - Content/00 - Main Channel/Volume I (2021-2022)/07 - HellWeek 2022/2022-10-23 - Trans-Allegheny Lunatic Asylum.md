@@ -24,7 +24,7 @@ aliases:
 >**Entities / Spirits:**
 >- [[Shadow Figures]] 
 >- [[Creeper]] 
->- [[The Hat Man]] 
+>- [[the Hat Man]] 
 >- [[Doppelgänger]] 
 >- [[Lily (disguise, Trans-Allegheny)]]
 >- [[Charlie (Trans-Allegheny)]]
