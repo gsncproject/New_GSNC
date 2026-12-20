@@ -20,7 +20,7 @@ aliases:
 > **Archive Relevance:** I am one of the founders of the Sam and Colby Archive.
 
 >[!Quick Overview] 
->
+>Hi, its myself. I was born on October 14th, 2007 and now I ma a
 
 ## Shared Activities
 ### Shared Investigations / Projects 
