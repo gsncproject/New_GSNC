@@ -33,6 +33,7 @@ aliases:
 	- Sam and Colby have encountered “Mommy” in [[2021-07-25 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]].
 - **Sam getting possessed(?)**
 	- In [[Queen Mary Ship Audio]] Sam zones out, acting weird, whatsoever. Could he have gotten his attachment there?
+	- According to Colby Sam was just sitting there, rocking back and forth and just staring straight ahead.
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**

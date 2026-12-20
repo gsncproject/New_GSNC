@@ -27,12 +27,6 @@ aliases:
 ## Reaction Breakdown
 ### Main Points
 - 
-### Sam’s Commentary
-- 
-### Colby’s Commentary
-- 
-### Shared Reactions
-- 
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
