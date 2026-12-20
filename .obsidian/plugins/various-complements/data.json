@@ -88,7 +88,7 @@
   "preserveFirstLetterCaseOnInternalLink": false,
   "excludeInternalLinkPathPrefixPatterns": "",
   "excludeInternalLinkPathGlobPatterns": [],
-  "excludeSelfInternalLink": true,
+  "excludeSelfInternalLink": false,
   "excludeExistingInActiveFileInternalLinks": false,
   "excludeUnresolvedInternalLinks": false,
   "excludeInternalLinksInCode": false,
