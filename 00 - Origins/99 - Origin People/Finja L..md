@@ -1,7 +1,7 @@
 ---
 category: private_individual
-last_updated: YYYY-MM-DD
-status: in_progress
+last_updated: 2026-12-20
+status: finished
 tags:
   - person
   - personal
@@ -11,6 +11,7 @@ aliases:
   - Finja
 ---
 # Finja 
+
 >[!information] 
 >**Name / Alias:** Finja 
 >**How We Know Each Other:** We were in the same class in tenth grade
