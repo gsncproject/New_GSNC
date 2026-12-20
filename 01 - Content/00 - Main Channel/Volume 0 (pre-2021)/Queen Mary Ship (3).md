@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume 0
 
 >[!Quick Summary] 
->**Locations:** [[the Queen Mary Ship]]
+>**Locations:** [[The Queen Mary Ship]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

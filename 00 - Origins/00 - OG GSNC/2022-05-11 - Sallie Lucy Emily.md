@@ -13,7 +13,7 @@ Maybe we can get rid of it the next days, if so yeah, we‘ve won, yes!
 [[Sallie]] = [[The Sallie House|Sallie House]]
 [[Emily (Bellaire House)]]/[[Susie (Fairfield)]] = Madison 
 Sarah = Fairfield 
-[[Jacqueline Torin]] = [[the Queen Mary Ship|Queen Mary]]
+[[Jackie (Queen Mary Ship)]] = [[The Queen Mary Ship|Queen Mary]]
 
 It just wants a friend (all of them). No one did actually exist.
 	*Calling out for [[Mommy]]* —> All of them.
@@ -21,14 +21,14 @@ It just wants a friend (all of them). No one did actually exist.
 Queen Mary = Faucet
 Stanley = Toilet 
 
-[[Lucy]] goes by the name [[Jacqueline Torin]] 
+[[Lucy]] goes by the name [[Jackie (Queen Mary Ship)]] 
 [[Peter James]] 
 
-[[the Queen Mary Ship|Queen Mary]] = [[Sam‘s Attachment]] 
+[[The Queen Mary Ship|Queen Mary]] = [[Sam‘s Attachment]] 
 
-[[Breathe]] (EM) = [[Jacqueline Torin]] gasping for air.
+[[Breathe]] (EM) = [[Jackie (Queen Mary Ship)]] gasping for air.
 
-[[Jacqueline Torin]] = [[Lucy]] = [[The Stanley Hotel|Stanley]]/[[the Queen Mary Ship|Queen]] 
+[[Jackie (Queen Mary Ship)]] = [[Lucy]] = [[The Stanley Hotel|Stanley]]/[[The Queen Mary Ship|Queen]] 
 
 [[the Haunted School]] = NO!
 

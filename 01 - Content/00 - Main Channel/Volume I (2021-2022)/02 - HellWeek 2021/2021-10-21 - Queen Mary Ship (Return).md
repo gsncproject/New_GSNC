@@ -20,14 +20,14 @@ aliases:
 >**Series / Volume:** HellWeek21 / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[the Queen Mary Ship]]
+>**Locations:** [[The Queen Mary Ship]]
 >**Entities / Spirits:**
 >- [[John (Queen Mary Ship)]]
 >- [[Cook (Queen Mary Ship)]]
 >- [[White Lady (Queen Mary Ship)]]
 >- [[Navy Blue Man (Queen Mary Ship)]]
 >- [[Shadow Figures]]
->- [[Jacqueline Torin]]
+>- [[Jackie (Queen Mary Ship)]]
 >- [[Egregore]]
 >
 >**Important Events:**
