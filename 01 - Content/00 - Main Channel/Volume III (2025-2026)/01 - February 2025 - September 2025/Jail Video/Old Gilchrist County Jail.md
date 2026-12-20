@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The Old Gilchrist County Jail]]
+>**Locations:** [[the Old Gilchrist County Jail]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

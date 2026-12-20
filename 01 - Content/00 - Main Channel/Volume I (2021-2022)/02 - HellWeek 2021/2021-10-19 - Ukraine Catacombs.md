@@ -20,7 +20,7 @@ aliases:
 >**Series / Volume:** HellWeek21 / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Odessa Catacombs]]
+>**Locations:** [[the Odessa Catacombs]]
 >**Entities / Spirits:** N/A
 >**Important Events:** N/A
 >**Patterns:** N/A

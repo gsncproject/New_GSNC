@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** The Attachment / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Ohio State Reformatory]]
+>**Locations:** [[the Ohio State Reformatory]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** UK Trilogy pt. 0 / Volume 0
 
 >[!Quick Summary] 
->**Locations:** [[The Neidpath Castle]]
+>**Locations:** [[the Neidpath Castle]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

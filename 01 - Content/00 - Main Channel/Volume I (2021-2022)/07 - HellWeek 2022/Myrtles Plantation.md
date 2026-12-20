@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** HellWeek22 / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Myrtles Plantation]]
+>**Locations:** [[the Myrtles Plantation]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

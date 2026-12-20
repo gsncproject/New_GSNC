@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** Empath / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Mizpah Hotel]] 
+>**Locations:** [[the Mizpah Hotel]] 
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

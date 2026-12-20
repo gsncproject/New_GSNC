@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume II
 
 >[!Quick Summary] 
->**Locations:** [[The Moon River Brewing Company]]
+>**Locations:** [[the Moon River Brewing Company]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
