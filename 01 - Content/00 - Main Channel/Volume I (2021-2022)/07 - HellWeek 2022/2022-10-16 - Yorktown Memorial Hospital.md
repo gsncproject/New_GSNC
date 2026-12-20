@@ -20,7 +20,7 @@ aliases:
 >**Series / Volume:** HellWeek22 / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Yorktown Memorial Hospital]]
+>**Locations:** [[the Yorktown Memorial Hospital]]
 >**Entities / Spirits:**
 >- [[Stacie (Yorktown)]] 
 >- Nuns (who hate Tattoos)

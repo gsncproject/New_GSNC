@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume 0
 
 >[!Quick Summary] 
->**Locations:** [[The Witches Forest]]
+>**Locations:** [[the Witches Forest]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

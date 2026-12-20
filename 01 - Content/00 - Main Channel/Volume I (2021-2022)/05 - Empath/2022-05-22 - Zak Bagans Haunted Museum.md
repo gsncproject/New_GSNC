@@ -20,7 +20,7 @@ aliases:
 >**Series / Volume:** Empath / Volume I
 
 >[!Quick Summary] 
->**Locations:** [[The Zak Bagans Haunted Museum]]
+>**Locations:** [[the Zak Bagans Haunted Museum]]
 >**Entities / Spirits:** 
 >- [[Peggy the Doll]] 
 >- [[Dennis Hof (ZB Museum)]] 

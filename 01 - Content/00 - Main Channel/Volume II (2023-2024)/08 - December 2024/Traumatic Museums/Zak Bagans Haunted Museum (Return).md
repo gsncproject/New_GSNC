@@ -17,7 +17,7 @@ aliases:
 >**Series / Volume:** N/A / Volume II
 
 >[!Quick Summary] 
->**Locations:** [[The Zak Bagans Haunted Museum]]
+>**Locations:** [[the Zak Bagans Haunted Museum]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
