@@ -57,6 +57,7 @@ aliases:
 		- There are also other similar responses like “Seven” (both) and “The biggest guy” (OSP) / “Bigger” (Conjuring) and “It’s time” (both) and “Go” (both) and “I’m trying to be free” (OSP) / “My freedom” (Conjuring) and “All” (OSP) / “All of them” (Conjuring)
 ## Connections
 - **Related Main Channel Videos:**
+	- [[Conuur]]
 - **Related React Channel Videos:**
 - **Related People / Entities:**
 - **Related Theories / Notes:**
