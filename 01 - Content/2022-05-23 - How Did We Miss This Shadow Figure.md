@@ -27,7 +27,7 @@ aliases:
 ## Reaction Breakdown
 ### Main Points
 - **Did the start at the Queen Mary Ship?**
-	- In [[2022-04-16 - The Stanley Hotel (Return)|THE STANLEY: USA's Most Haunted Hotel (Our Return)]] Sam asked if Lucy went by another name: The response was “Jackie”
+	- In [[2022-04-16 - The Stanley Hotel (Return)|THE STANLEY: USA's Most Haunted Hotel (Our Return)]] Sam asked if [[Lucy]] went by another name: The response was “[[Jackie (unknown, Stanley Hotel)|Jackie]]”
 		- And there is a little ghost girl at the Queen Mary Ship named [[Jackie (Queen Mary Ship)|Jackie]]
 ### Sam’s Commentary
 - 
