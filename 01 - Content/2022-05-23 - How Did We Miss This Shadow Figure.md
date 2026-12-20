@@ -26,7 +26,8 @@ aliases:
 
 ## Reaction Breakdown
 ### Main Points
-- **Did The **
+- **Did the start at the Queen Mary Ship?**
+	- In [[Return]]
 ### Sam’s Commentary
 - 
 ### Colby’s Commentary
