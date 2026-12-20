@@ -39,7 +39,7 @@
 - [Sam and Colby: Farrar Day Six and Seven](https://youtu.be/oUV-u7CRyKE?si=2ve_gipF336oI-a7)
 - [Sam and Colby: The Graveyard Series](https://youtu.be/jMonTLNCGfI?si=Cz3sUb748drJu7aL)
 **React Channel:**
-- [Sam and Colby React: Reacti]()
+- [Sam and Colby React: What Did We Miss (The Attachment)](https://youtu.be/G_-qkSKLfUE?is=y2lGDumVKKKg5iZr)
 ## Other external sources
 - [PBS: Villisca Axe Murder House Documentary](https://www.pbs.org/video/the-villisca-axe-murder-house-part-1-4kexoy/)
 - [(Outside Transcript) Sam and Colby: Cression Asylum](https://iamtypist.dev/tools/youtube-transcript/SnFlIN1SW3Y)
