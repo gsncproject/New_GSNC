@@ -17,7 +17,7 @@ aliases:
 >**Name / Alias:** Joline / Jojo 
 >**How We Know Each Other:** It's myself.
 > **Relevant Shared Context:** Hi, it's me. It's Verity.
-> **Archive Relevance:** I am 
+> **Archive Relevance:** I am one of the founders of the Sam and Colby Archive.
 
 >[!Quick Overview] 
 >Brief, neutral note explaining why this person is referenced in the archive. Keep this limited to relevant shared activities.
