@@ -79,4 +79,6 @@ Corey says that if you have a headache or when the back of your neck starts hurt
 ### 38:49min - Getting out the goddamn equipt.
 They bought shit in St. Augustine -> Corey's Hometown!!!
 	They bought:
-	- 
+	- EMF
+	- Green Grid
+	- Dowsing Rods
