@@ -74,7 +74,10 @@ Some only mention just a door or gate, while others might be describing somethin
 In addition to that we don't know if either of these statements connect to each other or if it is just coincidences, especially because gates and doors are pretty common words. But still, there is no such thing as fucking coincidences, right?
 ## Related Patterns
 1. **Entering / Crossing**
-	There are multiple references involving going somewhere or crossing something
+	There are multiple references involving going somewhere or crossing something. Such as:
+		Conjuring House 
+		Cresson Sanatorium and Prison: 
+		Lake Shawnee: "Once you enter [...]"
 ## Alternative Explanations
 ## Questions to Investigate
 ### Current Assessment 
