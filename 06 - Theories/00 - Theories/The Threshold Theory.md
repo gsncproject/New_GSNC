@@ -75,9 +75,11 @@ In addition to that we don't know if either of these statements connect to each 
 ## Related Patterns
 1. **Entering / Crossing**
 	There are multiple references involving going somewhere or crossing something. Such as:
-		Conjuring House 
-		Cresson Sanatorium and Prison: 
-		Lake Shawnee: "Once you enter [...]"
+		*Conjuring House*: "Modern Gate"
+		*Cresson Sanatorium and Prison*: "Go through it"
+		*Lake Shawnee*: "Once you enter [...]"
+2. **Closing / Locking**
+	This is probably 
 ## Alternative Explanations
 ## Questions to Investigate
 ### Current Assessment 
