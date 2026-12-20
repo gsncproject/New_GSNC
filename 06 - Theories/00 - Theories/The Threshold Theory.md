@@ -99,7 +99,7 @@ In addition to that we don't know if either of these statements connect to each 
 	Maybe the real question isn't about the door itself but whatever is supposed to be going through it once you open it.
 ###### Possibility D:
 **Restriction / Permission**
-	Another possibility is that the door or gate could be representing something that controls who can leave and who can e
+	Another possibility is that the door or gate could be representing something that controls who can leave and who can enter. But then again, who decides to open the door? Who opens that door?
 ## Questions to Investigate
 ### Current Assessment 
 ### Related Notes
