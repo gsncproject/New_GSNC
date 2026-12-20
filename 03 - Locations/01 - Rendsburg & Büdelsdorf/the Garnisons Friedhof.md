@@ -14,8 +14,8 @@ type: cemetery
 >**Location Type:** Cemetery
 >**Town / City:** [[Rendsburg]]
 >**Country:** [[Germany]]
->**Current Status / Use:** 
->**Public Access:** (only if verified)
+>**Current Status / Use:** Not in use / Memorial
+>**Public Access:** Publicly Accessible
 
 >[!Quick Overview] 
 >Brief description of the place and why it is included in your local research.
