@@ -93,7 +93,10 @@ In addition to that we don't know if either of these statements connect to each 
 	Could doors and gates represent some sort of boundary or limit between the living and the dead, or maybe between the physical world and whatever is beyond that?
 ###### Possibility B:
 **Entrapment**
-	This is pretty much self-explainatory. The statement from Lake Shawnee specifically sounds like someone is entering somewhere and not being able to leave as a 
+	This is pretty much self-explainatory. The statement from Lake Shawnee specifically sounds like someone is entering somewhere and not being able to leave as a consequence of entering.
+###### Possibility C:
+**Something Entering or Leaving**
+	
 ## Questions to Investigate
 ### Current Assessment 
 ### Related Notes
