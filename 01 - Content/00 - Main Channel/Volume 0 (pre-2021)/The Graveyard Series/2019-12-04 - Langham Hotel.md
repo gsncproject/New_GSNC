@@ -98,4 +98,4 @@ They start thinking that the murders happened in the bathroom. Because it was ne
 
 Both Sam and Corey now have a headache. And the bathroom is still fucking hot.
 
-After they left the bathroom and went back in, Jake says that he saw t
+After they left the bathroom and went back in, Jake says that he saw the bed shaking, as if someone was getting up from the bed.
