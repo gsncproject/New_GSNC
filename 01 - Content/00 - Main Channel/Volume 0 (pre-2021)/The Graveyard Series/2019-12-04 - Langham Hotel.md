@@ -104,3 +104,5 @@ After they left the bathroom and went back in, Jake says that he saw the bed sha
 	They ask whoever if they could shake the bed again and then they hear a voice saying "We're here"
 
 Something is defo wrong with that bed.
+
+They just try around in the room and bathroom, without actually capturing anything relevant.
