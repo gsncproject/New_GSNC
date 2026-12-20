@@ -95,3 +95,5 @@ Colby find the Vortex in the room. It's a double Vortex.
 Corey goes in the bathroom with the EMF and it goes cray-cray by the mirror. While Sam claims that it is hot in the bathroom.
 
 They start thinking that the murders happened in the bathroom. Because it was never specified.
+
+Both Sam and Corey now have a headache.
