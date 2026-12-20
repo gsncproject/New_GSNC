@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume II
 
 >[!Quick Summary] 
->**Locations:** [[The Jenny Wade House]]
+>**Locations:** [[the Jenny Wade House]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

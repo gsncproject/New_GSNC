@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume II
 
 >[!Quick Summary] 
->**Locations:** [[The Joe Rogan's Comedy Club]]
+>**Locations:** [[the Joe Rogan's Comedy Club]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

@@ -18,7 +18,7 @@ aliases:
 >**Series / Volume:** N/A / Volume III
 
 >[!Quick Summary] 
->**Locations:** [[The House that belongs to Sam and Colby]]
+>**Locations:** [[the House that belongs to Sam and Colby]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**

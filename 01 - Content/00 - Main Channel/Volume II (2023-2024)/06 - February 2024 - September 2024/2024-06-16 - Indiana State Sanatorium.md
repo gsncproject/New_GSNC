@@ -19,7 +19,7 @@ aliases:
 >**Series / Volume:** N/A / Volume II
 
 >[!Quick Summary] 
->**Locations:** [[The Indiana State Sanatorium]]
+>**Locations:** [[the Indiana State Sanatorium]]
 >**Entities / Spirits:**
 >- [[the Hat Man]]
 >- [[Shadow Figures]]

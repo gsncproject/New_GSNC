@@ -20,7 +20,7 @@ aliases:
 >**Series / Volume:**
 
 >[!Quick Summary] 
->**Locations:** [[The Hotel Del Coronado]]
+>**Locations:** [[the Hotel Del Coronado]]
 >**Entities / Spirits:**
 >- [[Kate Morgan]]
 >
