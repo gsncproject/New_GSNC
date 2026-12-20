@@ -43,6 +43,8 @@ aliases:
 - **Following(?): Bellaire vs. Sallie**
 	- Whatever was talking to them in [[the Bellaire House]], came with either Sam or Colby. 
 		- Colby thinks that it came with Sam, bcuz Sam was sitting on the pentagram.
+- **Missed at WVSP**
+	- In [[West Virginia State Penitentiary]] Sam and Colby have missed an orb. Right after the RemPod goes off.
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
