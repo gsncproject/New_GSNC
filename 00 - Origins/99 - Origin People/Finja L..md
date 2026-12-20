@@ -25,8 +25,13 @@ aliases:
 - [[Mirror Incident]]
 ## Relevant Connections 
 ### Related Notes
--  
+-  [[Mirror Incident]]
+- [[Malina H.|Malina]]
+- [[Neele J.|Neele]]
+- [[Veronique N.|Veronique]]
+- [[Joline F.|Joline]]
 ## Sources / Consent Notes 
+- [[Mirror Incident]]
 ## Additional Notes
 
 
