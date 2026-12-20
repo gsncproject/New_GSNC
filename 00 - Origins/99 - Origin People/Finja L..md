@@ -10,7 +10,7 @@ type: person
 aliases:
   - Finja
 ---
-# Name or Agreed Alias
+# Finja 
 >[!information] 
 >**Name / Alias:** Finja 
 >**How We Know Each Other:** We were in the same class in tenth grade
@@ -33,7 +33,6 @@ aliases:
 ## Sources / Consent Notes 
 - [[Mirror Incident]]
 ## Additional Notes
-
 
 >[!privacy] 
 > Privacy reminder Keep this note minimal. Do not record
