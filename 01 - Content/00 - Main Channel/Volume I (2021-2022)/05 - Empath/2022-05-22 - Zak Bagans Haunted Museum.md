@@ -23,7 +23,7 @@ aliases:
 >**Locations:** [[the Zak Bagans Haunted Museum]]
 >**Entities / Spirits:** 
 >- [[Peggy the Doll]] 
->- [[Dennis Hof (ZB Museum)]] 
+>- [[Dennis Hof]] 
 >- [[Anne (unknown, ZB Museum)]] 
 >- [[Shadow Figures]]
 >- [[Dybbuk]] 
