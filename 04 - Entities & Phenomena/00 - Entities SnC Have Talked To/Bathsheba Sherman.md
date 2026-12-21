@@ -1,4 +1,4 @@
----  
+---
 category: historical_figure  
 last_updated: 2026-12-21  
 status: in_progress  
@@ -7,8 +7,7 @@ tags:
 - history  
 - gsnc  
 type: person  
----  
-  
+---
 # Bathsheba Thayer Sherman  
   
 >[!information]  
@@ -17,7 +16,7 @@ type: person
 >**Born:** March 10, 1812, Rhode Island, United States  
 >**Died:** May 25, 1885, Harrisville, Burrillville, Providence County, Rhode Island  
 >**Occupation / Role:** Nineteenth-century Rhode Island resident; wife and mother. No reliable evidence establishes a formal occupation.  
->**Associated Places:** Harrisville and Burrillville, Rhode Island; Harrisville Cemetery; the farmhouse later associated with the Perron family and *The Conjuring*.  
+>**Associated Places:** Harrisville and Burrillville, Rhode Island; [[Harrisville Cemetery]]; the farmhouse ([[The]]) later associated with the Perron family and The Conjuring.
   
 >[!Quick Overview]  
 >Bathsheba Thayer Sherman was a real woman who lived in nineteenth-century Rhode Island. Genealogical and cemetery records identify her as the wife of Judson Sherman and document her birth, marriage, family, death, and burial. After her death, later paranormal accounts connected her name with the Harrisville farmhouse made famous by the Perron family and the 2013 film *The Conjuring*. The historical record does not substantiate claims that she was a witch, murdered a child, practiced Satanism, hanged herself, or haunted the property. [^1^] [^2^] [^3^]  
