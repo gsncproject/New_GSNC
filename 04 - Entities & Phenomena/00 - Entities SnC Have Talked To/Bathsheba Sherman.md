@@ -55,6 +55,7 @@ Bathsheba Sherman became associated with the Harrisville farmhouse after paranor
 - [WikiTree: Bathsheba Sherman](https://www.wikitree.com/wiki/Thayer-6935)
 - [FamilySearch.org: Bathsheba Sherman](https://ancestors.familysearch.org/en/GQJY-4ZX/bathsheba-thayer-1812-1885)
 - [FaG: Bathsheba Sherman](https://www.findagrave.com/memorial/59524410/bathsheba-sherman)
-- 
+- [Ancestry: Bathsheba Sherman](https://www.ancestry.com/genealogy/records/bathsheba-thayer-24-14h45t7)
+- [All That's Interesting: The Real Bathsheba Sherman Story](https://allthatsinteresting.com/bathsheba-sherman)
 ## Additional Notes  
 This entry should distinguish clearly between documented biography, later paranormal claims, and film dramatization. The dates and family relationships are drawn from genealogical and cemetery databases, which may contain transcription or family-tree errors and should ideally be checked against primary records such as census schedules, marriage registers, death records, probate files, and cemetery documentation.
