@@ -1,31 +1,33 @@
 ---
-category: reported_spirit
+category: historical_figure
 last_updated: YYYY-MM-DD
 status: in_progress
 tags:
+  - person
+  - history
   - gsnc
-  - entity
-type: entity
+type: person
 ---
-# Entity / Reported Name
+# Full Name
 
 >[!information] 
->**Name / Label:** 
->**Associated Location(s):**
->**First Mentioned In:** 
->**Associated People:**
->**Source of Report:**
+>**Full Name:** 
+>**Known As:** 
+>**Born:** 
+>**Died:**
+>**Occupation / Role:** 
+>**Associated Places:**
 
 >[!Quick Overview] 
->Summarize how this entity is described in the source material.
+>Brief identification and explanation of the person's historical relevance to this archive.
 
-## Reported Identity / Description 
-## Reported History
-### Reported Activity
-### Appearances in Sam & Colby Content 
-- 
-## Other Public Reports
-### Similarities / Possible Connections
-## Contradicting Information
+## Biography 
+## Historical Context 
+### Important Events 
+## Connection to Location / Investigation 
+## Public or Historical Accounts
+### Claims, Legends & Disputed Details
+### Related People
+-  
 ## Sources
 ## Additional Notes
