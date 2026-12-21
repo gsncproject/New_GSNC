@@ -8,11 +8,11 @@ tags:
   - gsnc
 type: person
 ---
-# Full Name
+# Bathsheeba Sherman
 
 >[!information] 
->**Full Name:** 
->**Known As:** 
+>**Full Name:** Bathsheeba Thayer Sherman 
+>**Known As:** Bathsheeba Sherman 
 >**Born:** 
 >**Died:**
 >**Occupation / Role:** 
