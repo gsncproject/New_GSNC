@@ -15,8 +15,8 @@ type: research
 >**Related Videos:**
 >**Related Locations:**
 
->[!Quick Overview\] Short explanation of the subject and why it
-> matters to the archive.
+>[!Quick Overview] 
+>Short explanation of the subject and why it matters to the archive.
 
 ## Background
 ## Key Information

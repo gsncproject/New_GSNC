@@ -7,14 +7,16 @@ tags:
   - research
 type: research
 ---
-
 # Topic Name
 
-> \[!information\] **Topic:** **Research Focus:** **Related Videos:**
-> \[\[ \]\] **Related Locations:** \[\[ \]\]
+>[!information] 
+>**Topic:** 
+>**Research Focus:** 
+>**Related Videos:**
+>**Related Locations:**
 
-> \[!Quick Overview\] Short explanation of the subject and why it
-> matters to the archive.
+>[!Quick Overview] 
+>Short explanation of the subject and why it matters to the archive.
 
 ## Background
 ## Key Information
