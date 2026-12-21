@@ -44,13 +44,13 @@ Bathsheba Sherman became associated with the Harrisville farmhouse after paranor
 - **Haunting:** The claim that Sherman’s spirit haunted the Perron property remains unverified and belongs to paranormal folklore.  
 - **Photographic identification:** Images circulated online as portraits of Bathsheba Sherman are not securely authenticated.  
 ### Related People  
-- Judson Sherman — Husband.  
-- Julia Sherman — Daughter.  
-- Edward Francis Sherman — Son.  
-- Herbert Leander Sherman — Son.  
-- George Edgar Sherman — Son.  
-- Andrea Perron — Member of the family whose accounts helped popularize the Harrisville haunting story.  
-- Ed and Lorraine Warren — Paranormal investigators associated with the case. 
+- [[Judson Sherman]] — Husband.  
+- [[Julia Sherman]] — Daughter.  
+- [[Edward Francis Sherman]] — Son.  
+- [[Herbert Leander Sherman]] — Son.  
+- [[George Edgar Sherman]] — Son.  
+- [[Andrea Perron]] — Member of the family whose accounts helped popularize the Harrisville haunting story.  
+- [[Ed Warren]] and [[Lorraine Warren]] — Paranormal investigators associated with the case. 
 ## Sources  
 - [WikiTree: Bathsheba Sherman](https://www.wikitree.com/wiki/Thayer-6935)
 - [FamilySearch.org: Bathsheba Sherman](https://ancestors.familysearch.org/en/GQJY-4ZX/bathsheba-thayer-1812-1885)
@@ -58,4 +58,3 @@ Bathsheba Sherman became associated with the Harrisville farmhouse after paranor
 - [Ancestry: Bathsheba Sherman](https://www.ancestry.com/genealogy/records/bathsheba-thayer-24-14h45t7)
 - [All That's Interesting: The Real Bathsheba Sherman Story](https://allthatsinteresting.com/bathsheba-sherman)
 ## Additional Notes  
-This entry should distinguish clearly between documented biography, later paranormal claims, and film dramatization. The dates and family relationships are drawn from genealogical and cemetery databases, which may contain transcription or family-tree errors and should ideally be checked against primary records such as census schedules, marriage registers, death records, probate files, and cemetery documentation.

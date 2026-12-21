@@ -86,3 +86,8 @@
 - [Ev.-Luth. Kirchengemeinde Rendsburg – Restaurierung von Grabmalen auf dem Garnisonfriedhof](https://www.kirchengemeinde-rendsburg.de/restaurierung-von-grabmalen-auf-dem-garnisonfriedhof)
 - [Kirchenkreis Rendsburg-Eckernförde – Rittmeister Schroeders Grabkreuz instandgesetzt](https://www.kkre.de/aktuelles/details/news/rittmeister-schroeders-grabkreuz-instandgesetzt)
 - [Kirchenkreis Rendsburg-Eckernförde – Vom Straßenfund zur würdigen Grabstätte](https://www.kkre.de/aktuelles/details/news/vom-strassenfund-zur-wuerdigen-grabstaette)
+- [WikiTree: Bathsheba Sherman](https://www.wikitree.com/wiki/Thayer-6935)
+- [FamilySearch.org: Bathsheba Sherman](https://ancestors.familysearch.org/en/GQJY-4ZX/bathsheba-thayer-1812-1885)
+- [FaG: Bathsheba Sherman](https://www.findagrave.com/memorial/59524410/bathsheba-sherman)
+- [Ancestry: Bathsheba Sherman](https://www.ancestry.com/genealogy/records/bathsheba-thayer-24-14h45t7)
+- [All That's Interesting: The Real Bathsheba Sherman Story](https://allthatsinteresting.com/bathsheba-sherman)
