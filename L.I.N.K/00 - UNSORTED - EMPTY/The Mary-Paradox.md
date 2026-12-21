@@ -24,7 +24,10 @@ type: research
 ## Relevant Terminology
 ## Connection to Sam & Colby
 ### Related People 
-- 
+- [[Queen Mary Stuart]]
+- [[Queen Mary Teck]]
+- [[Queen Mary Tudor]]
+- [[Bloody Mary]]
 ### Related Events 
 - 
 ### Related Theories
