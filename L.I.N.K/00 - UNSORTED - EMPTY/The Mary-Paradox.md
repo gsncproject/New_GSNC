@@ -7,7 +7,7 @@ tags:
   - research
 type: research
 ---
-# Topic Name
+# The Mary-Paradox 
 
 >[!information] 
 >**Topic:** 
