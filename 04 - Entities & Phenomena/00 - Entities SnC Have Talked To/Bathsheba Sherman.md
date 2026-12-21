@@ -20,48 +20,37 @@ type: person
   
 >[!Quick Overview]  
 >Bathsheba Thayer Sherman was a real woman who lived in nineteenth-century Rhode Island. Genealogical and cemetery records identify her as the wife of Judson Sherman and document her birth, marriage, family, death, and burial. After her death, later paranormal accounts connected her name with the Harrisville farmhouse made famous by the Perron family and the 2013 film *The Conjuring*. The historical record does not substantiate claims that she was a witch, murdered a child, practiced Satanism, hanged herself, or haunted the property.
-  
+
 ## Biography  
 Bathsheba Thayer was born in Rhode Island on March 10, 1812. Genealogical records identify her parents as Enoch A. Thayer and Rhoda Aldrich, although some online family-history databases provide conflicting parental information. She married Judson Sherman on March 10, 1844, in Thompson, Windham County, Connecticut. The couple had four recorded children: Julia, Edward Francis, Herbert Leander, and George Edgar Sherman.
 
 She lived for many years in Burrillville, Rhode Island, and died in Harrisville on May 25, 1885, at the age of 73. She was buried in Harrisville Cemetery. 
-  
 ## Historical Context  
 Bathsheba Sherman lived during a period when rural Rhode Island communities were organized around farms, family networks, churches, local commerce, and oral tradition. Available records provide only limited information about her daily life. Her later reputation is therefore based less on contemporary documentation than on twentieth- and twenty-first-century paranormal narratives.  
-  
 ### Important Events  
-  
 - **1812** — Bathsheba Thayer was born in Rhode Island.  
 - **1844** — She married Judson Sherman in Thompson, Connecticut.  
 - **Nineteenth century** — She and her family were associated with Burrillville and Harrisville, Rhode Island.  
 - **1885** — She died and was buried in Harrisville Cemetery.  
 - **1970s** — The Perron family reported paranormal experiences at a Harrisville farmhouse later associated with her name.  
-- **2013** — *The Conjuring* popularized a fictionalized version of Bathsheba as a malevolent supernatural figure.  
-  
+- **2013** — The Conjuring popularized a fictionalized version of Bathsheba as a malevolent supernatural figure.  
 ## Connection to Location / Investigation  
-  
->Bathsheba Sherman became associated with the Harrisville farmhouse after paranormal investigators Ed and Lorraine Warren investigated reports from the Perron family. The connection between Sherman and the alleged haunting is not established by reliable nineteenth-century records. The farmhouse’s association with her appears to be a later interpretation rather than a documented historical relationship.  
-  
+Bathsheba Sherman became associated with the Harrisville farmhouse after paranormal investigators Ed and Lorraine Warren investigated reports from the Perron family. The connection between Sherman and the alleged haunting is not established by reliable nineteenth-century records. The farmhouse’s association with her appears to be a later interpretation rather than a documented historical relationship.  
 ## Public or Historical Accounts  
-  
 ### Claims, Legends & Disputed Details  
-  
 - **Child murder:** A recurring legend claims that Sherman killed a child with a sewing needle. No reliable court, coroner, or contemporary newspaper record has been identified to substantiate this claim.  
 - **Witchcraft and Satanism:** These accusations appear in later paranormal retellings and are not supported by verified historical evidence.  
 - **Suicide by hanging:** The legend commonly places her death decades earlier than the documented 1885 death date.  
 - **Haunting:** The claim that Sherman’s spirit haunted the Perron property remains unverified and belongs to paranormal folklore.  
 - **Photographic identification:** Images circulated online as portraits of Bathsheba Sherman are not securely authenticated.  
-  
 ### Related People  
-  
 - Judson Sherman — Husband.  
 - Julia Sherman — Daughter.  
 - Edward Francis Sherman — Son.  
 - Herbert Leander Sherman — Son.  
 - George Edgar Sherman — Son.  
 - Andrea Perron — Member of the family whose accounts helped popularize the Harrisville haunting story.  
-- Ed and Lorraine Warren — Paranormal investigators associated with the case.  
-  
+- Ed and Lorraine Warren — Paranormal investigators associated with the case. 
 ## Sources  
   
 - WikiTree, “Bathsheba (Thayer) Sherman (1812–1885).” [^1^]  
