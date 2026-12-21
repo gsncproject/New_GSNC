@@ -14,7 +14,8 @@ type: person
 >**Known As:** 
 >**Born:** 
 >**Died:**
->**Occupation / Role:** **Associated Places:**
+>**Occupation / Role:** 
+>**Associated Places:**
 
 >[!Quick Overview] 
 >Brief identification and explanation of the person's historical relevance to this archive.
