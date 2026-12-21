@@ -52,11 +52,7 @@ Bathsheba Sherman became associated with the Harrisville farmhouse after paranor
 - Andrea Perron — Member of the family whose accounts helped popularize the Harrisville haunting story.  
 - Ed and Lorraine Warren — Paranormal investigators associated with the case. 
 ## Sources  
-- WikiTree, “Bathsheba (Thayer) Sherman (1812–1885).” [^1^]  
-- FamilySearch, “Bathsheba Thayer (1812–1885).” [^2^]  
-- Find a Grave, “Bathsheba Thayer Sherman (1812–1885).” [^3^]  
-- Ancestry, “Bathsheba Thayer.” [^4^]  
-- All That’s Interesting, “The Real Bathsheba Sherman and the True Story of *The Conjuring*.” This source is useful for documenting the legend’s circulation but should not be treated as proof of the supernatural claims. [^5^]  
-  
+-   [WikiTree: Bathsheba Sherman](https://www.wikitree.com/wiki/Thayer-6935)
+- 
 ## Additional Notes  
-This entry should distinguish clearly between **documented biography**, **later paranormal claims**, and **film dramatization**. The dates and family relationships are drawn from genealogical and cemetery databases, which may contain transcription or family-tree errors and should ideally be checked against primary records such as census schedules, marriage registers, death records, probate files, and cemetery documentation.
+This entry should distinguish clearly between documented biography, later paranormal claims, and film dramatization. The dates and family relationships are drawn from genealogical and cemetery databases, which may contain transcription or family-tree errors and should ideally be checked against primary records such as census schedules, marriage registers, death records, probate files, and cemetery documentation.
