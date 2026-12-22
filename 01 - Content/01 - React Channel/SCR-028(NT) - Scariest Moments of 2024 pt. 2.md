@@ -7,11 +7,12 @@ tags:
   - react_channel
 type: video
 aliases:
+  - SCARIEST Sam and Colby Moments of 2024
 ---
-# Title
+# SCARIEST Sam and Colby Moments of 2024
 
 > [!information]  
-> **Title / URL:** 
+> **Title / URL:** [SCARIEST Sam and Colby Moments of 2024](https://youtu.be/7yHvvTZ3E_g?si=RP2abWR6DKb30RYj)
 > **Published:** 
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
 > **Reacting To:** 
