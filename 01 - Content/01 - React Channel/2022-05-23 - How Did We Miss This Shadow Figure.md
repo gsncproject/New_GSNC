@@ -59,7 +59,7 @@ aliases:
 - **Related Main Channel Videos:**
 	- [[2021-07-25 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]]
 	- [[Queen Mary Ship Audio]]
-	- [[Queen Mary Ship (1)]]
+	- [[SNC-002 - Queen Mary Ship (1)]]
 	- [[2022-02-20 - Fort Henry|Demonic Attachment at Canada‘s Most Haunted Fortess]]
 	- [[2021-12-19 - Sallie House|Our Demonic Encounter at Haunted Sallie House]]
 	- [[Bellaire House]]
