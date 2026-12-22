@@ -31,11 +31,17 @@ aliases:
 - [[Soldier Incident]]
 ## Relevant Connections 
 ### Related Notes
--  [[Malina H.|Malina]]
-- [[Neele J.|Neele]]
-- [[Veronique N.|Veronique]]
-- [[Finja L.|Finja]]
-- [[Lindsey K.|Lindsey]]
+- [[Malina‘s Trances]]
+- [[Vero‘s Trances]]
+- [[Axe Murder Incident]]
+- [[Soldier Incident]]
+
+-  [[Malina H.|Malina]] - friend 
+- [[Neele J.|Neele]] - friend 
+- [[Veronique N.|Veronique]] - friend 
+- [[Finja L.|Finja]] - friend 
+- [[Lindsey K.|Lindsey]] - friend
+- [[Lena B.|Lena]] - acquaintance
 ## Sources / Consent Notes 
 ## Additional Notes
 
