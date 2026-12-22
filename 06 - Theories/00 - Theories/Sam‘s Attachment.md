@@ -4,7 +4,7 @@
 - [[Emily (Bellaire House)]]
 - [[Lucy]]
 - [[Sam Golbach]]
-- [[2021-12-19 - Sallie House]]
+- [[SNC-031 - Sallie House]]
 - [[the Queen Mary Ship]]
 - [[2022-06-01 - Neidpath SnC]]
 - [[SNC-010 - Witches Forest]]

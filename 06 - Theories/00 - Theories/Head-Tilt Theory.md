@@ -5,7 +5,7 @@
 - [[Sam Golbach]]
 - [[Colby Brock]]
 - [[Jake Webber]]
-- [[2021-12-19 - Sallie House]]
+- [[SNC-031 - Sallie House]]
 - [[Farrar Elementary School Day 7]]
 ### Short Explanation
 By now everyone who has started watching Sam and Colby has eventually reached the Millennium Biltmore Video where they stay at the Presidential Suite. And those who have watched it, argue whether it should be talked about more. But is it really worth talking about so thoroughly?

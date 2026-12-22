@@ -38,7 +38,7 @@ aliases:
 - **[[Shadow Figures]] in Fort Henry**
 	- In [[2022-02-20 - Fort Henry|Demonic Attachment at Canada‘s Most Haunted Fortess]] you can see a [[Shadow Figures|shadow figure]] standing behind [[CelinaSpookyBoo|Celina]] through the doorway.
 - **23:20 Incident**
-	- In [[Bellaire House]] during the Estes Method [[Seth Borden|Seth]] says “23:20”, and the fandom has connected this to [[2021-12-19 - Sallie House|Our Demonic Encounter at Haunted Sallie House]] due to that being the timestamp when the burned pentagram in the basement had been mentioned for the first time.
+	- In [[Bellaire House]] during the Estes Method [[Seth Borden|Seth]] says “23:20”, and the fandom has connected this to [[SNC-031 - Sallie House|Our Demonic Encounter at Haunted Sallie House]] due to that being the timestamp when the burned pentagram in the basement had been mentioned for the first time.
 		- Colby points out that this “big fat black blob” on the floor is where the pentagram used to be. And that 23:20min is actually when Sam pointed the pentagram out for the first time.
 - **Following(?): Bellaire vs. Sallie**
 	- Whatever was talking to them in [[the Bellaire House]], came with either Sam or Colby. 
@@ -61,7 +61,7 @@ aliases:
 	- [[SNC-004 - Queen Mary Ship Audio]]
 	- [[SNC-002 - Queen Mary Ship (1)]]
 	- [[2022-02-20 - Fort Henry|Demonic Attachment at Canada‘s Most Haunted Fortess]]
-	- [[2021-12-19 - Sallie House|Our Demonic Encounter at Haunted Sallie House]]
+	- [[SNC-031 - Sallie House|Our Demonic Encounter at Haunted Sallie House]]
 	- [[Bellaire House]]
 	- [[West Virginia State Penitentiary]]
 	- [[Ohio State Reformatory]]
