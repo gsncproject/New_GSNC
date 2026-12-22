@@ -7,12 +7,12 @@ tags:
   - react_channel
   - empath
 type: video
-aliases:
+aliases: How Did We Miss This? | Demonic Goatman's Bridge
 ---
-# Title
+# How Did We Miss This? | Demonic Goatman's Bridge
 
 > [!information]  
-> **Title / URL:** 
+> **Title / URL:** [How Did We Miss This? | Demonic Goatman's Bridge](https://youtu.be/KvoFQbKTmeg?si=q7TARJWqfmvA3cVs)
 > **Published:** 
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
 > **Reacting To:** [[SNC-043 - Goatman's Bridge|The Demon on Goatman’s Bridge (w/ KallmeKris)]]
