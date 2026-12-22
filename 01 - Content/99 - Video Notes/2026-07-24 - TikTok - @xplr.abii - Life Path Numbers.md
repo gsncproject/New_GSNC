@@ -1,7 +1,7 @@
 #notes  #gsnc 
 
 # Life Path Numbers
-**Video targeted**: [[Winchester Mystery House (Return)]]
+**Video targeted**: [[SNC-056(NT) - Winchester Mystery House (Return)]]
 **TikTok Video**: https://vm.tiktok.com/ZGdCqwUqR/
 
 - *Celina*: Her life path number is number [[Six]], which means „The Protector“
