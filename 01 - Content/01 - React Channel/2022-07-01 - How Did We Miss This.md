@@ -49,7 +49,9 @@ aliases:
 	- The face in the window, as they were walking outside. 
 		- Said face matches the face they caught in [[SNC-019 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]] on the thermo.
 	- In the séance room you see a shadow moving in the mirror, but they think that it is just [[Seth Borden|Seth]].
-		- Though, later in the video you can se another [[Shadow Figures|shadow figure]] in a window, that looks pretty similar to the one in the mirror.
+		- Though, later in the video you can se another [[Shadow Figures|shadow figure]] in the window, as [[Sam Golbach|Sam]] was outside by himself, that looks pretty similar to the one in the mirror.
+			- [[Colby Brock|Colby]] remarks that he thinks that it looks like [[the Hat Man|the Shadow Man]].
+			- 
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
