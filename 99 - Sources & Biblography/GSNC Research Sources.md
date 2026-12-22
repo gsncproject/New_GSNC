@@ -48,6 +48,7 @@
 - [Sam and Colby React: What Did We Miss (The Empath)](https://youtu.be/1qd4gsJ7PHg?si=2V-tw9GHQ79oKjh6)
 - [Sam and Colby React: What Did We Miss (HellWeek22)](https://youtu.be/r78kE39oLw8?si=E_lSJV17BE9veaYM)
 - [Sam and Colby React: Terrifying Cities in USA](https://youtu.be/H-UxHn9Qgxw?si=AtEnTjV0_w2_vr-p)
+- [Sam and Colby React: ]()
 ## Other external sources
 - [PBS: Villisca Axe Murder House Documentary](https://www.pbs.org/video/the-villisca-axe-murder-house-part-1-4kexoy/)
 - [(Outside Transcript) Sam and Colby: Cression Asylum](https://iamtypist.dev/tools/youtube-transcript/SnFlIN1SW3Y)
