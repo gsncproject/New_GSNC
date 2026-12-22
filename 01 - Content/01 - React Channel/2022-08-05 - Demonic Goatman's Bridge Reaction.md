@@ -14,7 +14,7 @@ aliases:
 > **Title / URL:** 
 > **Published:** 
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
-> **Reacting To:** 
+> **Reacting To:** [[SNC-043 - Goatman's Bridge|The Demon on Goatman’s Bridge (w/ KallmeKris)]]
 > **Series / Volume:** 
 
 > [!Quick Summary]  
