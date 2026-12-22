@@ -6,7 +6,7 @@ tags:
   - gsnc
   - react_channel
 type: video
-aliases:
+aliases: SCARIEST Sam and Colby Moments of All Time!
 ---
 # Title
 
