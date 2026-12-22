@@ -7,11 +7,12 @@ tags:
   - react_channel
 type: video
 aliases:
+  - I can't believe we missed this... | Season Two
 ---
 # Title
 
 > [!information]  
-> **Title / URL:** 
+> **Title / URL:** [I can't believe we missed this... | Season Two](https://youtu.be/1qd4gsJ7PHg?si=2V-tw9GHQ79oKjh6)
 > **Published:** 
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
 > **Reacting To:** 
