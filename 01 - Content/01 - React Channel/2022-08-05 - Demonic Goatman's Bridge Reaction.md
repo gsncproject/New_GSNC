@@ -26,12 +26,13 @@ aliases: How Did We Miss This? | Demonic Goatman's Bridge
 
 ## Reaction Breakdown
 ### Main Points
-- *The activity at the bridge compares to the Conjuring House*
+- *The activity at the bridge compares to [[the Conjuring House]]*
 - **Face in the woods**
 	- As they were still kinda exploring people have spotted a face in the woods, but that might as well just have been the light or the reflection of a light.
 		- At the same time [[Sam Golbach|Sam]] still can't comprehend how close these footsteps where that they have heard.
 - **[[CelinaSpookyBoo|Celina]] calling**
-	- She was 
+	- She was supposed to come with them to [[the Goatman's Bridge]], but she got violently ill. So, she went home.
+	- On the call she 
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
