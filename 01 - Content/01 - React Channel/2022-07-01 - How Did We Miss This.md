@@ -48,8 +48,8 @@ aliases:
 - **Everything they missed in [[SNC-029 - Conjuring House (Alone)|ALONE in The Real Conjuring House | Sam and Colby]]**
 	- The face in the window, as they were walking outside. 
 		- Said face matches the face they caught in [[SNC-019 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]] on the thermo.
-			- In the séance room you see a shadow moving in the mirror, but they think that it is just [[Seth Borden|Seth]].
-				- 
+	- In the séance room you see a shadow moving in the mirror, but they think that it is just [[Seth Borden|Seth]].
+		- Though, later in the video you can se another [[Shadow Figures|shadow figure]] in a window, that looks pretty similar to the one in the mirror.
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
