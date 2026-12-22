@@ -19,7 +19,7 @@ aliases:
 > **Series / Volume:** Empath
 
 > [!Quick Summary]  
-> **Main Topic:** What th
+> **Main Topic:** What they missed 
 > **Main Discussions:**
 > **Important Reactions:**
 > **Recurring References / Patterns:**
