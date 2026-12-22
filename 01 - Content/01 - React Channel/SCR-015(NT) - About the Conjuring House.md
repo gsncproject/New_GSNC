@@ -7,8 +7,9 @@ tags:
   - react_channel
 type: video
 aliases:
+  - Let's Talk About The Conjuring House
 ---
-# Title
+# Let's Talk About The Conjuring House
 
 > [!information]  
 > **Title / URL:** [Let's Talk About The Conjuring House](https://youtu.be/RI_WrM-zrxg?si=KwSPPL3LAF_KHfGX)
