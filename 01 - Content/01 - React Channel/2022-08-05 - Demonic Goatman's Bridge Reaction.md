@@ -26,7 +26,8 @@ aliases:
 
 ## Reaction Breakdown
 ### Main Points
-- *The activity at the bridge compares to *
+- *The activity at the bridge compares to the Conjuring House*
+- 
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
