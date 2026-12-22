@@ -53,7 +53,7 @@ Open
 ([[Jean Douglas|Jean]] is with [[Colby Brock|Colby]])
 
 --- 
-[[Eddie (Stanley Hotel)]] —> [[the Haunted School]] / [[SNC- - The Stanley Hotel (Return)]]
+[[Eddie (Stanley Hotel)]] —> [[the Haunted School]] / [[SNC-039 - The Stanley Hotel (Return)]]
 [[Lucy]] —> [[Tulpa]] (?)
 
 [[Eddie (Stanley Hotel)]] was probs in M&A‘s room 

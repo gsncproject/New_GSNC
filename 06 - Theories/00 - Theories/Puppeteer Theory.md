@@ -9,7 +9,7 @@
 - [[Sallie Lucy Attachment Theory]]
 - [[SNC-031 - Sallie House]]
 - [[SNC-034(NT) - Bellaire House]]
-- [[SNC- - The Stanley Hotel (Return)]]
+- [[SNC-039 - The Stanley Hotel (Return)]]
 - [[SNC-034(NT) - Bellaire House]]
 - [[Sam‘s Attachment]]
 - [[Minions Theory]]

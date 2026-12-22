@@ -22,6 +22,7 @@
 		- [ ] - Casa Loma [in progess]
 		- [ ] - Bellaire House 
 		- [ ] - West Virginia State Penitentiary
+		- [ ] - Fairfield Infirmary
 		- [ ] - Madison Seminary 
 		- [ ] - Ohio State Reformatory
 		- [x] - Stanley Hotel (2)  [completion:: 2026-04-12]

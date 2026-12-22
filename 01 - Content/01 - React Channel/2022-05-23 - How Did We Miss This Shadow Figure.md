@@ -27,7 +27,7 @@ aliases:
 ## Reaction Breakdown
 ### Main Points
 - **Did the start at the Queen Mary Ship?**
-	- In [[SNC- - The Stanley Hotel (Return)|THE STANLEY: USA's Most Haunted Hotel (Our Return)]] Sam asked if [[Lucy]] went by another name: The response was “[[Jackie (unknown, Stanley Hotel)|Jackie]]”
+	- In [[SNC-039 - The Stanley Hotel (Return)|THE STANLEY: USA's Most Haunted Hotel (Our Return)]] Sam asked if [[Lucy]] went by another name: The response was “[[Jackie (unknown, Stanley Hotel)|Jackie]]”
 		- And there is a little ghost girl at the Queen Mary Ship named [[Jacqueline Torin|Jackie]]
 		- **History about [[Jacqueline Torin|Jackie]]:** Her full name is *Jacqueline Torin*. She is believed to be five or six years old, and is also believed to have drowned in the second class pool. You can hear her singing, laughing, giggling and calling for mommy and daddy.
 	- Sam and Colby have encountered “Mommy” in [[SNC-019 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]].
@@ -46,14 +46,14 @@ aliases:
 - **Missed at WVSP**
 	- In [[SNC-035(NT) - West Virginia State Penitentiary]] Sam and Colby have missed an orb. Right after the RemPod goes off.
 - **[[Shadow Figures|Shadow Figure]] at Fairfield**
-	- In [[Fairfield Infirmary]] you can see a [[Shadow Figures|shadow figure]] behind [[Nate Hardy|Nate]] through the doorway.
+	- In [[SNC-036(NT) - Fairfield Infirmary]] you can see a [[Shadow Figures|shadow figure]] behind [[Nate Hardy|Nate]] through the doorway.
 - **White Stuff at OSR**
-	- In [[Ohio State Reformatory]] while Sam sits in a cell by himself there is something white to see on the right side and of the screen, but no one knows what the fuck that actually is.
+	- In [[SNC-038(NT) - Ohio State Reformatory]] while Sam sits in a cell by himself there is something white to see on the right side and of the screen, but no one knows what the fuck that actually is.
 - **More Orbs**
-	- In [[SNC- - The Stanley Hotel (Return)|THE STANLEY: USA's Most Haunted Hotel (Our Return)]] during the investigation in the Cowboy Room there are again lots of orbs. But could be dust particles, lol.
+	- In [[SNC-039 - The Stanley Hotel (Return)|THE STANLEY: USA's Most Haunted Hotel (Our Return)]] during the investigation in the Cowboy Room there are again lots of orbs. But could be dust particles, lol.
 - Damn bitch there are so many clips I can’t even manage.
 - **Ohio State Prison compared to the Conjuring House**
-	- In [[Ohio State Reformatory]] during the EM there are responses like “Shining” / “Light” / “From the basement” and in [[SNC-019 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]] there is a shining light on the ceiling of the basement.
+	- In [[SNC-038(NT) - Ohio State Reformatory]] during the EM there are responses like “Shining” / “Light” / “From the basement” and in [[SNC-019 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]] there is a shining light on the ceiling of the basement.
 		- There are also other similar responses like “Seven” (both) and “The biggest guy” (OSP) / “Bigger” (Conjuring) and “It’s time” (both) and “Go” (both) and “I’m trying to be free” (OSP) / “My freedom” (Conjuring) and “All” (OSP) / “All of them” (Conjuring)
 ## Connections
 - **Related Main Channel Videos:**
@@ -64,8 +64,8 @@ aliases:
 	- [[SNC-031 - Sallie House|Our Demonic Encounter at Haunted Sallie House]]
 	- [[SNC-034(NT) - Bellaire House]]
 	- [[SNC-035(NT) - West Virginia State Penitentiary]]
-	- [[Ohio State Reformatory]]
-	- [[SNC- - The Stanley Hotel (Return)|THE STANLEY: USA's Most Haunted Hotel (Our Return)]]
+	- [[SNC-038(NT) - Ohio State Reformatory]]
+	- [[SNC-039 - The Stanley Hotel (Return)|THE STANLEY: USA's Most Haunted Hotel (Our Return)]]
 - **Related React Channel Videos:** N/A
 - **Related People / Entities:**
 	- [[CelinaSpookyBoo]]
