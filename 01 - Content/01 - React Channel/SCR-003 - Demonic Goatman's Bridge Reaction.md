@@ -1,6 +1,6 @@
 ---
 category: sam_and_colby_react
-last_updated: YYYY-MM-DD
+last_updated: 2026-12-22
 status: in_progress
 tags:
   - gsnc
