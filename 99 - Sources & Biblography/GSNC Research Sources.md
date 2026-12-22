@@ -45,6 +45,7 @@
 - [Sam and Colby React: Scariest Moments of All Time](https://youtu.be/GesUUV4-fgA?si=RfqFytKsKF6hRaSN)
 - [Sam and Colby React: Opening Two Dybbuk Boxes](https://youtu.be/gPSX6sfgc1U?si=Oy5oySQb1S8yQXw-)
 - [Sam and Colby React: Top 3 Haunted Dolls](https://youtu.be/44_ToNEdnNU?si=3_pggSMIZetHpFoG)
+- [Sam and Colby React: What Did We Miss (The Empath)](https://youtu.be/1qd4gsJ7PHg?si=2V-tw9GHQ79oKjh6)
 ## Other external sources
 - [PBS: Villisca Axe Murder House Documentary](https://www.pbs.org/video/the-villisca-axe-murder-house-part-1-4kexoy/)
 - [(Outside Transcript) Sam and Colby: Cression Asylum](https://iamtypist.dev/tools/youtube-transcript/SnFlIN1SW3Y)
