@@ -33,6 +33,7 @@ aliases:
 	- Right as the light gets turned on you can see something ducking behind the bed in Room B340. At the same time something above the pillow pops up
 		- When [[Amanda Raye|Amanda]] walks into the room it seems as though she makes directly eye contact with it.
 		- Also, according to a legend, a father strangled his wife and one of his children (his daughter) near the bed, and left their dead bodies on the bed.
+- **Colby drawing a pentagram**
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
