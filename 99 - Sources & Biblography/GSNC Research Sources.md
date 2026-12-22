@@ -55,7 +55,7 @@
 - [Sam and Colby React: Cody and Satori Interview](https://youtu.be/gM28bqRuu3w?si=rA-o9Q0IccjsfIfv)
 - [Sam and Colby React: About the Conjuring House...](https://youtu.be/RI_WrM-zrxg?si=KwSPPL3LAF_KHfGX)
 - [Sam and Colby React: Opening Four Dybbuk Boxes](https://youtu.be/Mm-ns-vEAe8?si=KFUNIn0kyAcjT5lt)
-- [Sam and Colby React: Oujia Board at Smurl House]()
+- [Sam and Colby React: Oujia Board at Smurl House](https://youtu.be/QvLyc8RDGF0?si=y-6wMwtkky53IAKN)
 ## Other external sources
 - [PBS: Villisca Axe Murder House Documentary](https://www.pbs.org/video/the-villisca-axe-murder-house-part-1-4kexoy/)
 - [(Outside Transcript) Sam and Colby: Cression Asylum](https://iamtypist.dev/tools/youtube-transcript/SnFlIN1SW3Y)
