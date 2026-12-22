@@ -32,7 +32,8 @@ aliases: How Did We Miss This? | Demonic Goatman's Bridge
 		- At the same time [[Sam Golbach|Sam]] still can't comprehend how close these footsteps where that they have heard.
 - **[[CelinaSpookyBoo|Celina]] calling**
 	- She was supposed to come with them to [[the Goatman's Bridge]], but she got violently ill. So, she went home.
-	- On the call she 
+	- On the call she tells them how she was woken up by a stewardess because she was screaming, and she apparently had a pretty fucked up dream.
+		- 
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
