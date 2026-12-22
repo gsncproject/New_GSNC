@@ -1,20 +1,22 @@
 ---
 category: personal_observation
-created: YYYY-MM-DD
 last_updated: YYYY-MM-DD
-status: documented
+status: in_progress
 tags:
-- personal
-- gsnc
+  - personal
+  - gsnc
 type: experience
 ---
-
 # Experience Title
 
-> \[!information\] **Date:** **Location:** \[\[ \]\] **People Present:**
-> (use only appropriate names or aliases) **Context:**
+>[!information] 
+>**Date:** 
+>**Location:** 
+>**People Present:**
+>**Context:**
 
-> \[!Quick Summary\] Brief, neutral summary of the experience.
+>[!Quick Summary] 
+>Brief, neutral summary of the experience.
 
 ------------------------------------------------------------------------
 
