@@ -107,17 +107,6 @@ Something is defo wrong with that bed.
 
 They just try around in the room and bathroom, without actually capturing anything relevant. They do hear a lot of creaks and sounds but never really know from where.
 
----
-category: sam_and_colby
-last_updated: YYYY-MM-DD
-status: not_started
-tags:
-  - gsnc
-  - vol_0
-  - uk_trilogy_0
-type: video
-aliases:
----
 # Video Title
 
 >[!information] 

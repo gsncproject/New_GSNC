@@ -1,11 +1,9 @@
 ---
 category: sam_and_colby
 last_updated: YYYY-MM-DD
-status: not_started
+status: in_progress
 tags:
   - gsnc
-  - vol_0
-  - uk_trilogy_0
 type: video
 aliases:
 ---
@@ -16,10 +14,10 @@ aliases:
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:** UK Trilogy pt. 0 / Volume 0
+>**Series / Volume:**
 
 >[!Quick Summary] 
->**Locations:** [[the St. Andrews Church]]
+>**Locations:**
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
