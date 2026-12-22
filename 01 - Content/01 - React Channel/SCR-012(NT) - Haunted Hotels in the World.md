@@ -7,11 +7,12 @@ tags:
   - react_channel
 type: video
 aliases:
+  - Most HAUNTED Hotel in the World
 ---
 # Title
 
 > [!information]  
-> **Title / URL:** 
+> **Title / URL:** [Most HAUNTED Hotel in the World](https://youtu.be/2DN2qYzlwWU?si=YADNQD5AzL42KeBX)
 > **Published:** 
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
 > **Reacting To:** 
