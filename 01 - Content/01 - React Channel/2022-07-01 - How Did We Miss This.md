@@ -46,7 +46,7 @@ aliases:
 - **Handprint in the window in [[SNC-028 - Waverly Hills Sanatorium|Overnight in Haunted Waverly Hills Sanatorium]]**
 	- DEBUNKED
 - **Everything they missed in [[SNC-029 - Conjuring House (Alone)|ALONE in The Real Conjuring House | Sam and Colby]]**
-	- 
+	- The face in the window, as they were walking outside. Said face matches the face they caught in [[SNC-019 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]] on 
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
