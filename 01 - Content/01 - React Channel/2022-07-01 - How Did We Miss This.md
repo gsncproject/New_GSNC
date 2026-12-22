@@ -45,7 +45,8 @@ aliases:
 			- He also recalls how they turned on the *faucet* to trigger her.
 - **Handprint in the window in [[SNC-028 - Waverly Hills Sanatorium|Overnight in Haunted Waverly Hills Sanatorium]]**
 	- DEBUNKED
-- **Everything they missed in **
+- **Everything they missed in [[SNC-029 - Conjuring House (Alone)|ALONE in The Real Conjuring House | Sam and Colby]]**
+	- 
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
