@@ -8,10 +8,10 @@ tags:
 type: video
 aliases:
 ---
-# Title
+# How Did We Miss This!? | Hell Week Reaction 2024
 
 > [!information]  
-> **Title / URL:** 
+> **Title / URL:** [How Did We Miss This!? | Hell Week Reaction 2024](https://youtu.be/SxFI5XyaOOw?si=ZOSNMPfuJJywQFcS)
 > **Published:** 
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
 > **Reacting To:** 
