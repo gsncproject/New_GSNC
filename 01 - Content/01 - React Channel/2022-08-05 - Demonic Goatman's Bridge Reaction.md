@@ -29,7 +29,9 @@ aliases: How Did We Miss This? | Demonic Goatman's Bridge
 - *The activity at the bridge compares to the Conjuring House*
 - **Face in the woods**
 	- As they were still kinda exploring people have spotted a face in the woods, but that might as well just have been the light or the reflection of a light.
-		- At the same time [[Sam Golbach|Sam]] still can't comprehend how close these footstep
+		- At the same time [[Sam Golbach|Sam]] still can't comprehend how close these footsteps where that they have heard.
+- **[[CelinaSpookyBoo|Celina]] calling**
+	- She was 
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
