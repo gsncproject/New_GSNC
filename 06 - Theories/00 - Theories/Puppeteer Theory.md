@@ -8,9 +8,9 @@
 - [[Emily (Bellaire House)]]
 - [[Sallie Lucy Attachment Theory]]
 - [[SNC-031 - Sallie House]]
-- [[Bellaire House]]
-- [[2022-04-16 - The Stanley Hotel (Return)]]
-- [[Bellaire House]]
+- [[SNC-034(NT) - Bellaire House]]
+- [[SNC- - The Stanley Hotel (Return)]]
+- [[SNC-034(NT) - Bellaire House]]
 - [[Sam‘s Attachment]]
 - [[Minions Theory]]
 - [[Queen Mary Tudor]] (Bloody Mary) 

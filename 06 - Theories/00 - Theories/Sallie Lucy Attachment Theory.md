@@ -10,12 +10,12 @@
 - [[Minions Theory]]
 - [[the Sallie House]]
 - [[the Bellaire House]]
-- [[Bellaire House]]
-- [[2022-04-16 - The Stanley Hotel (Return)]]
+- [[SNC-034(NT) - Bellaire House]]
+- [[SNC- - The Stanley Hotel (Return)]]
 - [[Estes Method]]
 #### 2026-10-02:
 - The Sam‘s attachment theory kinda feels pretty incomplete, so what the fuck is missing? Because it can‘t just be this one „explanation“ for this. 
-- In [[2022-04-16 - The Stanley Hotel (Return)]] Lucy gets identified as Sam‘s possible attachment, **if** its not Sallie.
+- In [[SNC- - The Stanley Hotel (Return)]] Lucy gets identified as Sam‘s possible attachment, **if** its not Sallie.
 - The [[Pendle Hill]] investigation might be one turning point of the attachment thing, because what if due to Sam summoning the [[Devil]] something entirely changed?
 #### The Whole Theory Better Explained
 Okay so hear me out.
@@ -40,7 +40,7 @@ The flashlight responds in the way they were using it as communication, and then
 
 Anyway.
 
-Then there’s the [[2022-04-16 - The Stanley Hotel (Return)]], Lucy, the [[Estes Method]], and all the other weird overlaps that start piling up.
+Then there’s the [[SNC- - The Stanley Hotel (Return)]], Lucy, the [[Estes Method]], and all the other weird overlaps that start piling up.
 
 And this is also where things like “[[Alice]],” “[[Friend]](s),” and “It’s me” start getting interesting to me.
 
