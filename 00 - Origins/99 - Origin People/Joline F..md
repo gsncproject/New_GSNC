@@ -33,8 +33,9 @@ aliases:
 ### Related Notes
 - [[Malina‘s Trances]] - participant
 - [[Vero‘s Trances]] - participant 
-- [[Axe Murder Incident]] - part
-- [[Soldier Incident]]
+- [[Axe Murder Incident]] - participant
+- [[Soldier Incident]] - participant
+- [[Lena's Red Door, Yellow Door]] - participant
 
 - [[Malina H.|Malina]] - friend 
 - [[Neele J.|Neele]] - friend 
