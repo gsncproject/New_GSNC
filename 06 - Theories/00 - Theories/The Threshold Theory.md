@@ -11,7 +11,7 @@ type: theory
 >[!information] 
 >**Status:** Under Research
 >**Created:** 2026-12-19
->**Related Videos:** [[SNC-009 - Stanley Hotel (1)]], [[2021-07-25 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]], [[2022-06-26 - Black Swan Inn|A Horrifying Encounter at Haunted Black Swan Estate]], [[2022-07-03 - Cosmo Hotel|The Hauntings of Cosmo Hotel (w/ FazeRug)]], [[Appalachian Mountains]], [[2026-08-02 - Cresson Sanatorium and Prison|The Night We Spoke to Evil]]
+>**Related Videos:** [[SNC-009 - Stanley Hotel (1)]], [[SNC-019 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]], [[2022-06-26 - Black Swan Inn|A Horrifying Encounter at Haunted Black Swan Estate]], [[2022-07-03 - Cosmo Hotel|The Hauntings of Cosmo Hotel (w/ FazeRug)]], [[Appalachian Mountains]], [[2026-08-02 - Cresson Sanatorium and Prison|The Night We Spoke to Evil]]
 >**Related Locations:** [[the Stanley Hotel]], [[the Conjuring House]], [[the Black Swan Inn]], [[the Cosmopolitan Hotel]], [[the Lake Shawnee Amusement Park]], [[the Cresson Sanatorium and Prison]]
 >**Related People:** [[Sam Golbach]], [[Colby Brock]], [[Jake Webber]], [[Corey Scherer]], [[Katrina Stuart]], [[Stas Vuu]], [[Amanda Raye]], [[Nate Hardy]], [[FazeRug]], [[GroovyGavin]], [[Tyler Blanchard]], [[CelinaSpookyBoo]], [[Garrett Watts]]
 
@@ -112,7 +112,7 @@ So far I have only noted down like six occurrences across seven years, but I bet
 But the one that really caught my eye are the ones from Cresson and Shawnee because they are basically the same statement, just in a different wording. Both say that doors are being locked forever, but what doors?
 ### Related Notes
 - [[SNC-009 - Stanley Hotel (1)]]
-- [[2021-07-25 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]]
+- [[SNC-019 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]]
 - [[2022-06-26 - Black Swan Inn|A Horrifying Encounter at Haunted Black Swan Estate]]
 - [[2022-07-03 - Cosmo Hotel|The Hauntings of Cosmo Hotel (w/ FazeRug)]]
 - [[Appalachian Mountains]]

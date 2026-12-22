@@ -30,7 +30,7 @@ aliases:
 	- In [[2022-04-16 - The Stanley Hotel (Return)|THE STANLEY: USA's Most Haunted Hotel (Our Return)]] Sam asked if [[Lucy]] went by another name: The response was “[[Jackie (unknown, Stanley Hotel)|Jackie]]”
 		- And there is a little ghost girl at the Queen Mary Ship named [[Jacqueline Torin|Jackie]]
 		- **History about [[Jacqueline Torin|Jackie]]:** Her full name is *Jacqueline Torin*. She is believed to be five or six years old, and is also believed to have drowned in the second class pool. You can hear her singing, laughing, giggling and calling for mommy and daddy.
-	- Sam and Colby have encountered “Mommy” in [[2021-07-25 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]].
+	- Sam and Colby have encountered “Mommy” in [[SNC-019 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]].
 - **Sam getting possessed(?)**
 	- In [[SNC-004 - Queen Mary Ship Audio]] Sam zones out, acting weird, whatsoever. Could he have gotten his attachment there?
 	- According to Colby Sam was just sitting there, rocking back and forth and just staring straight ahead.
@@ -53,11 +53,11 @@ aliases:
 	- In [[2022-04-16 - The Stanley Hotel (Return)|THE STANLEY: USA's Most Haunted Hotel (Our Return)]] during the investigation in the Cowboy Room there are again lots of orbs. But could be dust particles, lol.
 - Damn bitch there are so many clips I can’t even manage.
 - **Ohio State Prison compared to the Conjuring House**
-	- In [[Ohio State Reformatory]] during the EM there are responses like “Shining” / “Light” / “From the basement” and in [[2021-07-25 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]] there is a shining light on the ceiling of the basement.
+	- In [[Ohio State Reformatory]] during the EM there are responses like “Shining” / “Light” / “From the basement” and in [[SNC-019 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]] there is a shining light on the ceiling of the basement.
 		- There are also other similar responses like “Seven” (both) and “The biggest guy” (OSP) / “Bigger” (Conjuring) and “It’s time” (both) and “Go” (both) and “I’m trying to be free” (OSP) / “My freedom” (Conjuring) and “All” (OSP) / “All of them” (Conjuring)
 ## Connections
 - **Related Main Channel Videos:**
-	- [[2021-07-25 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]]
+	- [[SNC-019 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]]
 	- [[SNC-004 - Queen Mary Ship Audio]]
 	- [[SNC-002 - Queen Mary Ship (1)]]
 	- [[2022-02-20 - Fort Henry|Demonic Attachment at Canada‘s Most Haunted Fortess]]
