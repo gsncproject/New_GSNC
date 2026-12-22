@@ -33,7 +33,7 @@ aliases: How Did We Miss This? | Demonic Goatman's Bridge
 - **[[CelinaSpookyBoo|Celina]] calling**
 	- She was supposed to come with them to [[the Goatman's Bridge]], but she got violently ill. So, she went home.
 	- On the call she tells them how she was woken up by a stewardess because she was screaming, and she apparently had a pretty fucked up dream.
-		- 
+		- She dreamt that [[Sam Golbach|Sam]], [[Colby Brock|Colby]], and [[KallmeKris|Kris]] were on a trail, and there were these two trees on each side of the trail
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
