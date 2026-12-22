@@ -40,7 +40,7 @@ aliases:
 		- At one point you can see a "misty" creature moving in front of the grass behind Josh.
 		- Both SnC think it might just be a ghost rather than the Jersey Devil.
 - **Dark blob in [[SNC-027 - Hotel Del Coronado|The Night We‘ll Never Forget.. | Haunted Hotel Del Coronado]]**
-	- While [[Colby Brock|Colby]] was doing the Estes Method you can see a black blob in the background by the sho
+	- While [[Colby Brock|Colby]] was doing the Estes Method you can see a black blob in the background by the shower in the bathroom.
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**

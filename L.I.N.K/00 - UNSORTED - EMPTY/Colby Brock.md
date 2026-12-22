@@ -6,6 +6,9 @@ tags:
   - gsnc
   - person
 type: person
+aliases:
+  - Colby
+  - Brock
 ---
 # Full Name
 
