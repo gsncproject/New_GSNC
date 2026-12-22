@@ -28,7 +28,8 @@ aliases:
 ## Reaction Breakdown
 ### Main Points
 - **[[Shadow Figures|Shadow Figure]] in [[SNC-023 - Bran Castle|Our Horrifying Night at Haunted DRACULA'S CASTLE (Real Vampire)]]**
-	- While Vlad (who according ) was explaining something, you can see a shadow figure behind him in the hallway
+	- While Vlad (who according Colby and Nate is a vampire) was explaining something, you can see a shadow figure behind him in the hallway.
+- 
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
