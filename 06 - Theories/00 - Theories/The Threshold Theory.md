@@ -11,13 +11,13 @@ type: theory
 >[!information] 
 >**Status:** Under Research
 >**Created:** 2026-12-19
->**Related Videos:** [[Stanley Hotel (1)]], [[2021-07-25 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]], [[2022-06-26 - Black Swan Inn|A Horrifying Encounter at Haunted Black Swan Estate]], [[2022-07-03 - Cosmo Hotel|The Hauntings of Cosmo Hotel (w/ FazeRug)]], [[Appalachian Mountains]], [[2026-08-02 - Cresson Sanatorium and Prison|The Night We Spoke to Evil]]
+>**Related Videos:** [[SNC-009 - Stanley Hotel (1)]], [[2021-07-25 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]], [[2022-06-26 - Black Swan Inn|A Horrifying Encounter at Haunted Black Swan Estate]], [[2022-07-03 - Cosmo Hotel|The Hauntings of Cosmo Hotel (w/ FazeRug)]], [[Appalachian Mountains]], [[2026-08-02 - Cresson Sanatorium and Prison|The Night We Spoke to Evil]]
 >**Related Locations:** [[the Stanley Hotel]], [[the Conjuring House]], [[the Black Swan Inn]], [[the Cosmopolitan Hotel]], [[the Lake Shawnee Amusement Park]], [[the Cresson Sanatorium and Prison]]
 >**Related People:** [[Sam Golbach]], [[Colby Brock]], [[Jake Webber]], [[Corey Scherer]], [[Katrina Stuart]], [[Stas Vuu]], [[Amanda Raye]], [[Nate Hardy]], [[FazeRug]], [[GroovyGavin]], [[Tyler Blanchard]], [[CelinaSpookyBoo]], [[Garrett Watts]]
 
 >[!Theory] 
 >So, I have notcied something across multiple Sam and Colby investigations, and I'm starting to think that there might be a recurring pattern or in this case door/gate motif.
->It started with just three videos that immediately caught my attention: [[Stanley Hotel (1)]], [[2026-08-02 - Cresson Sanatorium and Prison|The Night We Spoke to Evil]], [[Appalachian Mountains]]. But when I had gone through some of the older transcripts, I found more occurrences. And now I'm sitting here with six investigations with which I dunno what to do with now.
+>It started with just three videos that immediately caught my attention: [[SNC-009 - Stanley Hotel (1)]], [[2026-08-02 - Cresson Sanatorium and Prison|The Night We Spoke to Evil]], [[Appalachian Mountains]]. But when I had gone through some of the older transcripts, I found more occurrences. And now I'm sitting here with six investigations with which I dunno what to do with now.
 >What exactly does this mean? I have no fucking idea, I was hoping you could tell me. But it's still interesting enough that apparently doors/gates/entering/closing are becoming recurring things.
 
 ### Background
@@ -111,7 +111,7 @@ So far I have only noted down like six occurrences across seven years, but I bet
 
 But the one that really caught my eye are the ones from Cresson and Shawnee because they are basically the same statement, just in a different wording. Both say that doors are being locked forever, but what doors?
 ### Related Notes
-- [[Stanley Hotel (1)]]
+- [[SNC-009 - Stanley Hotel (1)]]
 - [[2021-07-25 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]]
 - [[2022-06-26 - Black Swan Inn|A Horrifying Encounter at Haunted Black Swan Estate]]
 - [[2022-07-03 - Cosmo Hotel|The Hauntings of Cosmo Hotel (w/ FazeRug)]]
