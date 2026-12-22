@@ -61,6 +61,7 @@
 - [Sam and Colby React: Scariest Moments of 2023](https://youtu.be/zatxMpNTUhE?si=fDB0kVN1YmfHZR7S)
 - [Sam and Colby React: 3am Challenges](https://youtu.be/vEUDC4UEfwM?si=13inWx_MnqfEq-Oz)
 - [Sam and Colby React: 3am Challenges pt2](https://youtu.be/lGrulk4C2-M?si=_T96oesfsecI19LA)
+- [Sam and Colby React: Opening ]()
 ## Other external sources
 - [PBS: Villisca Axe Murder House Documentary](https://www.pbs.org/video/the-villisca-axe-murder-house-part-1-4kexoy/)
 - [(Outside Transcript) Sam and Colby: Cression Asylum](https://iamtypist.dev/tools/youtube-transcript/SnFlIN1SW3Y)
