@@ -9,7 +9,7 @@ type: video
 aliases:
   - Most HAUNTED Hotel in the World
 ---
-# Title
+# Most HAUNTED Hotel in the World
 
 > [!information]  
 > **Title / URL:** [Most HAUNTED Hotel in the World](https://youtu.be/2DN2qYzlwWU?si=YADNQD5AzL42KeBX)
