@@ -26,7 +26,9 @@ aliases:
 ## Shared Activities
 ### Shared Investigations / Projects 
 - [[Malina‘s Trances]]
-- Veros
+- [[Vero‘s Trances]]
+- [[Axe Murder Incident]]
+- [[Soldier Incident]]
 ## Relevant Connections 
 ### Related Notes
 -  
