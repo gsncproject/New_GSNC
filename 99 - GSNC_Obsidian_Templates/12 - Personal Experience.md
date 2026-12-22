@@ -21,15 +21,10 @@ type: experience
 ## Context / Background 
 ### What I Observed
 ### Equipment / Conditions
-## Other Accounts
+### Other Accounts
 ## My Interpretation
-
-## \### Alternative Explanations
-
-### Related Notes
-
--   \[\[ \]\]
-
-## \### Sources / Supporting Material
-
-## \### Additional Notes
+## Alternative Explanations
+### Related Notes 
+-  
+## Sources / Supporting Material
+## Additional Notes 
