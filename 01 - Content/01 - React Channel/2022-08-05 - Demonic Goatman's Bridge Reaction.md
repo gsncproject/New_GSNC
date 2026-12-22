@@ -26,7 +26,7 @@ aliases:
 
 ## Reaction Breakdown
 ### Main Points
-
+- *The activity at the bridge compares to *
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
