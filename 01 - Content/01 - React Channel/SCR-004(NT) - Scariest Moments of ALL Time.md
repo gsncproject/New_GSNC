@@ -8,7 +8,7 @@ tags:
 type: video
 aliases: SCARIEST Sam and Colby Moments of All Time!
 ---
-# Title
+# SCARIEST Sam and Colby Moments of All Time!
 
 > [!information]  
 > **Title / URL:** [SCARIEST Sam and Colby Moments of All Time!](https://youtu.be/GesUUV4-fgA?si=RfqFytKsKF6hRaSN)

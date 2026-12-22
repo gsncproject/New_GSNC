@@ -6,9 +6,9 @@ tags:
   - gsnc
   - react_channel
 type: video
-aliases:
+aliases: We Opened TWO Dybbuk Boxes (DEMONIC)
 ---
-# Title
+# We Opened TWO Dybbuk Boxes (DEMONIC)
 
 > [!information]  
 > **Title / URL:** [We Opened TWO Dybbuk Boxes (DEMONIC)](https://youtu.be/gPSX6sfgc1U?si=Oy5oySQb1S8yQXw-)
