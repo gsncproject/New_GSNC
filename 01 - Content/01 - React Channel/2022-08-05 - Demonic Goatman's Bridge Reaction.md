@@ -37,7 +37,8 @@ aliases: How Did We Miss This? | Demonic Goatman's Bridge
 		- She also says that there was something off to the side, kinda with them (?)
 		- And then she says, she saw Sam crying his eyes out with dirt all over his face and there's blood.
 - **Trying to contact [[Oscar Washburn]]**
-	- 
+	- *After calling out for [[Oscar Washburn]] they get no apparent answer, so they call out for FUCKING [[Steve (Goatman‘s Bridge)]]*
+		- 
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
