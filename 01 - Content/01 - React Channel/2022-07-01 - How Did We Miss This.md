@@ -28,10 +28,11 @@ aliases:
 ## Reaction Breakdown
 ### Main Points
 - **[[Shadow Figures|Shadow Figure]] in [[SNC-023 - Bran Castle|Our Horrifying Night at Haunted DRACULA'S CASTLE (Real Vampire)]]**
-	- While Vlad (who according [[Colb]] and Nate is a vampire) was explaining something, you can see a shadow figure behind him in the hallway.
+	- While Vlad (who according [[Colby Brock|Colby]] and [[Nate Hardy|Nate]] is a vampire) was explaining something, you can see a shadow figure behind him in the hallway.
 - **Something ducking behind the bed in [[SNC-025 - Queen Mary Ship (Return)|Returning to Queen Mary Room B340 | The Night That Changed Our Lives]]**
 	- Right as the light gets turned on you can see something ducking behind the bed in Room B340. At the same time something above the pillow pops up
 		- When [[Amanda Raye|Amanda]] walks into the room it seems as though she makes directly eye contact with it.
+		- Also, according to a legend, 
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
