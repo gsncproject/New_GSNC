@@ -36,6 +36,7 @@ aliases:
 - [[Axe Murder Incident]] - participant
 - [[Soldier Incident]] - participant
 - [[Lena's Red Door, Yellow Door]] - participant
+- [[Summoning the Devil;Lillith]] - participant
 
 - [[Malina H.|Malina]] - friend 
 - [[Neele J.|Neele]] - friend 
