@@ -2,6 +2,7 @@
 
  - [ ] - Volume II (2023-2024)
 	- [ ] - February 2023 - May 2023 
+		- [ ] - Whaley House 
 		- [ ] - Savannah Video
 			- [ ] - Moon River Brewing Company 
 			- [ ] - Sorrel-Weed House 
@@ -9,7 +10,6 @@
 			- [ ] - Clown Motel 
 			- [ ] - Mizpah Hotel (1)
 			- [ ] - Goldfield Hotel 
-		- [ ] - Whaley House 
 	- [ ] - UK Trilogy pt. 2
 		- [ ] - Ancient Ram Inn 
 		- [ ] - Hellfire Caves 
