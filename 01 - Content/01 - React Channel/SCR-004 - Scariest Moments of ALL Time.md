@@ -11,7 +11,7 @@ aliases:
 # Title
 
 > [!information]  
-> **Title / URL:** 
+> **Title / URL:** [SCARIEST Sam and Colby Moments of All Time!](https://youtu.be/GesUUV4-fgA?si=RfqFytKsKF6hRaSN)
 > **Published:** 
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
 > **Reacting To:** 
