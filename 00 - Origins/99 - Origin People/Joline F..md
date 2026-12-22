@@ -31,7 +31,11 @@ aliases:
 - [[Soldier Incident]]
 ## Relevant Connections 
 ### Related Notes
--  
+-  [[Malina H.|Malina]]
+- [[Neele J.|Neele]]
+- [[Veronique N.|Veronique]]
+- [[Finja L.|Finja]]
+- [[Lindsey K.|Lindsey]]
 ## Sources / Consent Notes 
 ## Additional Notes
 

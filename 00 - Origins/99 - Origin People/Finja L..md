@@ -26,11 +26,11 @@ aliases:
 - [[Mirror Incident]]
 ## Relevant Connections 
 ### Related Notes
--  [[Mirror Incident]]
-- [[Malina H.|Malina]]
-- [[Neele J.|Neele]]
-- [[Veronique N.|Veronique]]
-- [[Joline F.|Joline]]
+- [[Mirror Incident]] - participant
+- [[Malina H.|Malina]] - friend 
+- [[Neele J.|Neele]] - acquaintance
+- [[Veronique N.|Veronique]] - friend 
+- [[Joline F.|Joline]] - friend 
 ## Sources / Consent Notes 
 - [[Mirror Incident]]
 ## Additional Notes
