@@ -53,6 +53,7 @@
 - [Sam and Colby React: Haunted Hotels in the World](https://youtu.be/2DN2qYzlwWU?si=YADNQD5AzL42KeBX)
 - [Sam and Colby React: Testing the Knocking Method](https://youtu.be/OiQ76r4raQE?si=jNsxjnwHMORI1BQF)
 - [Sam and Colby React: Cody and Satori Interview](https://youtu.be/gM28bqRuu3w?si=rA-o9Q0IccjsfIfv)
+- [Sam and Colby React: About the Conjurin]()
 ## Other external sources
 - [PBS: Villisca Axe Murder House Documentary](https://www.pbs.org/video/the-villisca-axe-murder-house-part-1-4kexoy/)
 - [(Outside Transcript) Sam and Colby: Cression Asylum](https://iamtypist.dev/tools/youtube-transcript/SnFlIN1SW3Y)
