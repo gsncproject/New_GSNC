@@ -28,7 +28,7 @@ aliases:
 ### Main Points
 - *The activity at the bridge compares to the Conjuring House*
 - **Face in the woods**
-	- 
+	- As they were still kinda exploring people have spotted a face in the woods, but that might as well just have been the light or the reflection of a light.
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
