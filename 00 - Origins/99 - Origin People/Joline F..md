@@ -25,7 +25,8 @@ aliases:
 
 ## Shared Activities
 ### Shared Investigations / Projects 
-
+- [[Malina‘s Trances]]
+- Veros
 ## Relevant Connections 
 ### Related Notes
 -  
