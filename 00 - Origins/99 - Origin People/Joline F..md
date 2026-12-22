@@ -37,6 +37,7 @@ aliases:
 - [[Soldier Incident]] - participant
 - [[Lena's Red Door, Yellow Door]] - participant
 - [[Summoning the Devil;Lillith]] - participant
+- [[Arsenal Incident]] - participant
 
 - [[Malina H.|Malina]] - friend 
 - [[Neele J.|Neele]] - friend 
