@@ -7,8 +7,9 @@ tags:
   - react_channel
 type: video
 aliases:
+  - We Survived the Scariest 3AM CHALLENGES
 ---
-# Title
+# We Survived the Scariest 3AM CHALLENGES
 
 > [!information]  
 > **Title / URL:** [We Survived the Scariest 3AM CHALLENGES](https://youtu.be/vEUDC4UEfwM?si=13inWx_MnqfEq-Oz)
