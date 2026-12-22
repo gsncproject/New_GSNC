@@ -36,6 +36,8 @@ aliases: How Did We Miss This? | Demonic Goatman's Bridge
 		- She dreamt that [[Sam Golbach|Sam]], [[Colby Brock|Colby]], and [[KallmeKris|Kris]] were on a trail, and there were these two trees on each side of the trail, they kinda leaned into the trail and she said that they should that.
 		- She also says that there was something off to the side, kinda with them (?)
 		- And then she says, she saw Sam crying his eyes out with dirt all over his face and there's blood.
+- **Trying to contact [[Oscar Washburn]]**
+	- 
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
