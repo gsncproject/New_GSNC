@@ -39,6 +39,8 @@ aliases: How Did We Miss This? | Demonic Goatman's Bridge
 - **Trying to contact [[Oscar Washburn]]**
 	- *After calling out for [[Oscar Washburn]] they get no apparent answer, so they call out for FUCKING [[Steve (Goatman‘s Bridge)]]*
 		- Apparently there was a desease in the town, that made people so sick that they actually had to leave, which is weird cuz [[CelinaSpookyBoo|Celina]] got sick and couldn't even go to that town.
+- **No Open-Ended Questions**
+	- THEY DO A FUCKING OPEN ENDED QUESTION
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
