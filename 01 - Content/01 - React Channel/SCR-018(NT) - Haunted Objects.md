@@ -7,11 +7,12 @@ tags:
   - react_channel
 type: video
 aliases:
+  - Scariest Possessed Demonic Objects! (SATANIC)
 ---
-# Title
+# Scariest Possessed Demonic Objects! (SATANIC)
 
 > [!information]  
-> **Title / URL:** [Scariest Possessed Demonic Objects! ]()
+> **Title / URL:** [Scariest Possessed Demonic Objects! (SATANIC)](https://youtu.be/eat5ZTdcvEs?si=-00Vc_k61OowdjFh)
 > **Published:** 
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
 > **Reacting To:** 
