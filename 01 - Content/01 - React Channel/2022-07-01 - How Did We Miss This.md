@@ -39,6 +39,7 @@ aliases:
 	- For the [[SNC-026 - Pine Barrens|We Hunted the Devil of Appalachia: It Found Us]] people have reported seeing the actual Jersey Devil in the video.
 		- At one point you can see a "misty" creature moving in front of the grass behind Josh.
 		- Both SnC think it might just be a ghost rather than the Jersey Devil.
+- **Dark blob in [[Hotel**
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
