@@ -7,11 +7,12 @@ tags:
   - react_channel
 type: video
 aliases:
+  - Full Cody & Satori Interview at The Conjuring House
 ---
-# Title
+# Full Cody & Satori Interview at The Conjuring House
 
 > [!information]  
-> **Title / URL:** [Full Cody & Satori Interview at The Co]()
+> **Title / URL:** [Full Cody & Satori Interview at The Conjuring House](https://youtu.be/gM28bqRuu3w?si=rA-o9Q0IccjsfIfv)
 > **Published:** 
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
 > **Reacting To:** 
