@@ -44,7 +44,7 @@ aliases:
 ### Modern Reports / Sightings
 ### Encounters
 ## Appearances in Sam & Colby Content
-- [[2021-10-28 - Waverly Hills Sanatorium|Overnight in Haunted Waverly Hills Sanatorium]]
+- [[SNC-028 - Waverly Hills Sanatorium|Overnight in Haunted Waverly Hills Sanatorium]]
 - [[2022-10-23 - Trans-Allegheny Lunatic Asylum|Terrifying Encounter in Appalachian Asylum]]
 ## Other Public Reports / Depictions
 ### Similar Accounts
