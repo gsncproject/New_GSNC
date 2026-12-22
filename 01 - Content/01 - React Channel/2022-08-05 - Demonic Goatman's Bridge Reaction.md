@@ -13,7 +13,7 @@ aliases: How Did We Miss This? | Demonic Goatman's Bridge
 
 > [!information]  
 > **Title / URL:** [How Did We Miss This? | Demonic Goatman's Bridge](https://youtu.be/KvoFQbKTmeg?si=q7TARJWqfmvA3cVs)
-> **Published:** 
+> **Published:** August 5th, 2022
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
 > **Reacting To:** [[SNC-043 - Goatman's Bridge|The Demon on Goatman’s Bridge (w/ KallmeKris)]]
 > **Series / Volume:** Empath
@@ -29,6 +29,7 @@ aliases: How Did We Miss This? | Demonic Goatman's Bridge
 - *The activity at the bridge compares to the Conjuring House*
 - **Face in the woods**
 	- As they were still kinda exploring people have spotted a face in the woods, but that might as well just have been the light or the reflection of a light.
+		- At the same time [[Sam Golbach|Sam]] still can't comprehend how close these footstep
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
