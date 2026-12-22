@@ -5,6 +5,7 @@ status: in_progress
 tags:
   - gsnc
   - react_channel
+  - empath
 type: video
 aliases:
 ---
@@ -15,10 +16,10 @@ aliases:
 > **Published:** 
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
 > **Reacting To:** [[SNC-043 - Goatman's Bridge|The Demon on Goatman’s Bridge (w/ KallmeKris)]]
-> **Series / Volume:** 
+> **Series / Volume:** Empath
 
 > [!Quick Summary]  
-> **Main Topic:** 
+> **Main Topic:** What th
 > **Main Discussions:**
 > **Important Reactions:**
 > **Recurring References / Patterns:**
