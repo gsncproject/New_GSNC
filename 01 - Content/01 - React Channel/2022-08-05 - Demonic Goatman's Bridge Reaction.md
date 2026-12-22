@@ -41,7 +41,8 @@ aliases: How Did We Miss This? | Demonic Goatman's Bridge
 		- Apparently there was a desease in the town, that made people so sick that they actually had to leave, which is weird cuz [[CelinaSpookyBoo|Celina]] got sick and couldn't even go to that town.
 - **No Open-Ended Questions**
 	- THEY DO A FUCKING OPEN ENDED QUESTION.
-		- Shortly after 
+		- Shortly after [[Colby Brock|Colby]] makes the open-ended question, [[Sam Golbach|Sam]] gets a pain in his back.
+			- Turns out he's been scratched. [[Sam Golbach|Sam]] himself says that it f
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
