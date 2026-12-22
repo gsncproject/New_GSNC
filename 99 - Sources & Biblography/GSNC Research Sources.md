@@ -59,6 +59,7 @@
 - [Sam and Colby React: Haunted Objects](https://youtu.be/eat5ZTdcvEs?si=-00Vc_k61OowdjFh)
 - [Sam and Colby React: Scariest Demonic Possessions](https://youtu.be/cctfVD0q7Vg?si=V0AmBrs-ty3bLLbP)
 - [Sam and Colby React: Scariest Moments of 2023](https://youtu.be/zatxMpNTUhE?si=fDB0kVN1YmfHZR7S)
+- [Sam and Colby React: 3am Challenges](https://youtu.be/vEUDC4UEfwM?si=13inWx_MnqfEq-Oz)
 ## Other external sources
 - [PBS: Villisca Axe Murder House Documentary](https://www.pbs.org/video/the-villisca-axe-murder-house-part-1-4kexoy/)
 - [(Outside Transcript) Sam and Colby: Cression Asylum](https://iamtypist.dev/tools/youtube-transcript/SnFlIN1SW3Y)
