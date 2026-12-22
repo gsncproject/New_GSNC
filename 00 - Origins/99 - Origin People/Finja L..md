@@ -27,10 +27,12 @@ aliases:
 ## Relevant Connections 
 ### Related Notes
 - [[Mirror Incident]] - participant
+
 - [[Malina H.|Malina]] - friend 
-- [[Neele J.|Neele]] - acquaintance
+- [[Neele J.|Neele]] - former-classmate
 - [[Veronique N.|Veronique]] - friend 
 - [[Joline F.|Joline]] - friend 
+- [[Lena B.|Lena]] - former-classmate
 ## Sources / Consent Notes 
 - [[Mirror Incident]]
 ## Additional Notes

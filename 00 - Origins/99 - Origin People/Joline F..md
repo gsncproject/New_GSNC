@@ -31,12 +31,12 @@ aliases:
 - [[Soldier Incident]]
 ## Relevant Connections 
 ### Related Notes
-- [[Malina‘s Trances]]
-- [[Vero‘s Trances]]
-- [[Axe Murder Incident]]
+- [[Malina‘s Trances]] - participant
+- [[Vero‘s Trances]] - participant 
+- [[Axe Murder Incident]] - part
 - [[Soldier Incident]]
 
--  [[Malina H.|Malina]] - friend 
+- [[Malina H.|Malina]] - friend 
 - [[Neele J.|Neele]] - friend 
 - [[Veronique N.|Veronique]] - friend 
 - [[Finja L.|Finja]] - friend 
