@@ -7,8 +7,9 @@ tags:
   - react_channel
 type: video
 aliases:
+  - How Did We Miss This?! | Every 2024 Moment
 ---
-# Title
+# How Did We Miss This?! | Every 2024 Moment
 
 > [!information]  
 > **Title / URL:** [How Did We Miss This?! | Every 2024 Moment](https://youtu.be/UYm19lc2aNE?si=wu8ndI-ZlRt4iDRk)
