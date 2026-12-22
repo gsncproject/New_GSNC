@@ -32,7 +32,7 @@ aliases:
 - **Something ducking behind the bed in [[SNC-025 - Queen Mary Ship (Return)|Returning to Queen Mary Room B340 | The Night That Changed Our Lives]]**
 	- Right as the light gets turned on you can see something ducking behind the bed in Room B340. At the same time something above the pillow pops up
 		- When [[Amanda Raye|Amanda]] walks into the room it seems as though she makes directly eye contact with it.
-		- Also, according to a legend, 
+		- Also, according to a legend, a father strangled his wife and one of his children (his daughter) near the bed, and left their dead bodies on the bed.
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
