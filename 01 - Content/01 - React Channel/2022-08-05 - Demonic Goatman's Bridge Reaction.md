@@ -42,7 +42,7 @@ aliases: How Did We Miss This? | Demonic Goatman's Bridge
 - **No Open-Ended Questions**
 	- THEY DO A FUCKING OPEN ENDED QUESTION.
 		- Shortly after [[Colby Brock|Colby]] makes the open-ended question, [[Sam Golbach|Sam]] gets a pain in his back.
-			- Turns out he's been scratched. [[Sam Golbach|Sam]] himself says that it f
+			- Turns out he's been scratched. [[Sam Golbach|Sam]] himself says that it felt like when he broke his back. However, that in [[SNC-030 - Villisca Axe Murder House|Our Haunted Night at Villisca Axe Murder House (SOLVED)]] [[Seth Borden|Seth]] told them that when a "demon" attaches itself to you, the pain starts in your back and goes throughout your body.
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
