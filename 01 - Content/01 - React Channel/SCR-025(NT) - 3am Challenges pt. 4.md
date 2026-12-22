@@ -7,11 +7,12 @@ tags:
   - react_channel
 type: video
 aliases:
+  - Trying 3AM Challenges In Our Haunted House
 ---
-# Title
+# Trying 3AM Challenges In Our Haunted House
 
 > [!information]  
-> **Title / URL:** []()
+> **Title / URL:** [Trying 3AM Challenges In Our Haunted House](https://youtu.be/JCCIMrLrpt8?si=W8ozxuBPWelvUQCu)
 > **Published:** 
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
 > **Reacting To:** 
