@@ -39,7 +39,8 @@ aliases:
 	- For the [[SNC-026 - Pine Barrens|We Hunted the Devil of Appalachia: It Found Us]] people have reported seeing the actual Jersey Devil in the video.
 		- At one point you can see a "misty" creature moving in front of the grass behind Josh.
 		- Both SnC think it might just be a ghost rather than the Jersey Devil.
-- **Dark blob in [[Hotel**
+- **Dark blob in [[SNC-027 - Hotel Del Coronado|The Night We‘ll Never Forget.. | Haunted Hotel Del Coronado]]**
+	- While [[Colby Brock|Colby]] was doing the Estes Method you can see a black blob in the background by the sho
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
