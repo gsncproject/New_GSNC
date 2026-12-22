@@ -18,25 +18,11 @@ type: experience
 >[!Quick Summary] 
 >Brief, neutral summary of the experience.
 
-------------------------------------------------------------------------
-
-## \### Context / Background
-
+## Context / Background 
 ### What I Observed
-
-## Record what you directly saw, heard, or experienced, without adding an explanation.
-
-### Timeline
-
-  Time   Observation
-  ------ -------------
-         
-
-## \### Equipment / Conditions
-
-## \### Other Accounts
-
-## \### My Interpretation
+### Equipment / Conditions
+## Other Accounts
+## My Interpretation
 
 ## \### Alternative Explanations
 
