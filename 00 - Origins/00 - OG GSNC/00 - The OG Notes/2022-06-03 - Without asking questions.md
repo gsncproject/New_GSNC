@@ -1,6 +1,6 @@
 #version_I #gsnc 
 
->[[Sam Golbach]] = He almost got possessed at [[2022-05-22 - Zak Bagans Haunted Museum]]
+>[[Sam Golbach]] = He almost got possessed at [[SNC-040 - Zak Bagans Haunted Museum]]
 
 [[Eleven]] 
 Get that 
