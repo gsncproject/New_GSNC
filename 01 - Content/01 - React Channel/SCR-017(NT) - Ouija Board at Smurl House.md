@@ -7,8 +7,9 @@ tags:
   - react_channel
 type: video
 aliases:
+  - We Used a OUIJA BOARD at The Conjuring House
 ---
-# Title
+# We Used a OUIJA BOARD at The Conjuring House
 
 > [!information]  
 > **Title / URL:** [We Used a OUIJA BOARD at The Conjuring House](https://youtu.be/QvLyc8RDGF0?si=y-6wMwtkky53IAKN)
