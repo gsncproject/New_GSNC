@@ -19,13 +19,14 @@ aliases:
 > **Series / Volume:** Empath
 
 > [!Quick Summary]  
-> **Main Topic:** What they missed 
+> **Main Topic:** Goatman's Bridge  
 > **Main Discussions:**
 > **Important Reactions:**
 > **Recurring References / Patterns:**
 
 ## Reaction Breakdown
 ### Main Points
+
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
