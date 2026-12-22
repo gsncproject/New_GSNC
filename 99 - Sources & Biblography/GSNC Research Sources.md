@@ -66,6 +66,7 @@
 - [Sam and Colby React: 3am Challenges pt4](https://youtu.be/JCCIMrLrpt8?si=W8ozxuBPWelvUQCu)
 - [Sam and Colby React: What Did We Miss (HellWeek24)](https://youtu.be/SxFI5XyaOOw?si=ZOSNMPfuJJywQFcS)
 - [Sam and Colby Reat: Scariest Moments of 2024](https://youtu.be/UYm19lc2aNE?si=wu8ndI-ZlRt4iDRk)
+- [Sam and Colby React: Scariest Moments of 2024 pt2](https://youtu.be/7yHvvTZ3E_g?si=RP2abWR6DKb30RYj)
 ## Other external sources
 - [PBS: Villisca Axe Murder House Documentary](https://www.pbs.org/video/the-villisca-axe-murder-house-part-1-4kexoy/)
 - [(Outside Transcript) Sam and Colby: Cression Asylum](https://iamtypist.dev/tools/youtube-transcript/SnFlIN1SW3Y)
