@@ -7,11 +7,12 @@ tags:
   - react_channel
 type: video
 aliases:
+  - We Opened FIVE Dybbuk Boxes (DRUNK)
 ---
-# Title
+# We Opened FIVE Dybbuk Boxes (DRUNK)
 
 > [!information]  
-> **Title / URL:** 
+> **Title / URL:** [We Opened FIVE Dybbuk Boxes (DRUNK)](https://youtu.be/yo9vX-pTEWs?si=PRxaITak6xN9A5vC)
 > **Published:** 
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
 > **Reacting To:** 
