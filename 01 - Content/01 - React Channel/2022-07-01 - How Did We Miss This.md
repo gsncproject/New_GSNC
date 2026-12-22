@@ -42,6 +42,7 @@ aliases:
 - **Dark blob in [[SNC-027 - Hotel Del Coronado|The Night We‘ll Never Forget.. | Haunted Hotel Del Coronado]]**
 	- While [[Colby Brock|Colby]] was doing the Estes Method you can see a black blob in the background by the shower in the bathroom.
 		- Sam remembers !!! that there was the story about [[Kate Morgan]], who tried to drown herself in the bathtub.
+			- He also recalls how they turned on the *faucet* to trigger her.
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
