@@ -69,7 +69,7 @@
 - [Sam and Colby React: Scariest Moments of 2024 pt2](https://youtu.be/7yHvvTZ3E_g?si=RP2abWR6DKb30RYj)
 - [Sam and Colby React: Haunted Places in the World](https://youtu.be/l-7OR3kJ3P8?si=dUCB9stkbKyZwIrI)
 - [Sam and Colby React: 3am Challenges pt5](https://youtu.be/HiDBeinBEVA?si=dUftHtOaejQFte6g)
-- [Sam and Colby React: ]()
+- [Sam and Colby React: What Did We Miss (Shadow Man)](https://youtu.be/V5c67vIhYZM?si=lAvU1CS5Y6NpwYuK)
 ## Other external sources
 - [PBS: Villisca Axe Murder House Documentary](https://www.pbs.org/video/the-villisca-axe-murder-house-part-1-4kexoy/)
 - [(Outside Transcript) Sam and Colby: Cression Asylum](https://iamtypist.dev/tools/youtube-transcript/SnFlIN1SW3Y)
