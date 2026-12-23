@@ -7,11 +7,12 @@ tags:
   - react_channel
 type: video
 aliases:
+  - Our Scariest Sightings in Haunted Hotels
 ---
-# Title
+# Our Scariest Sightings in Haunted Hotels
 
 > [!information]  
-> **Title / URL:** [Our Scariest Sight]()
+> **Title / URL:** [Our Scariest Sightings in Haunted Hotels](https://youtu.be/cXr1HVqq8To?si=wd2yPmkCYkfrzrnI)
 > **Published:** 
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
 > **Reacting To:** 
