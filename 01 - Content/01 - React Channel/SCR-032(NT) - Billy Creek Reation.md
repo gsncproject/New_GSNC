@@ -7,11 +7,12 @@ tags:
   - react_channel
 type: video
 aliases:
+  - 48 Hours Inside America's Most Haunted City | Sam & Colby React
 ---
-# Title
+# 48 Hours Inside America's Most Haunted City | Sam & Colby React
 
 > [!information]  
-> **Title / URL:** 
+> **Title / URL:** [48 Hours Inside America's Most Haunted City | Sam & Colby React](https://youtu.be/aSrILp8a3uk?si=HQZRTDiRcVImnREe)
 > **Published:** 
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
 > **Reacting To:** 
