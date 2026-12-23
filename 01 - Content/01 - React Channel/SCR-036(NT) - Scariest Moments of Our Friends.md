@@ -7,11 +7,12 @@ tags:
   - react_channel
 type: video
 aliases:
+  - The Scariest Moments Our Friends Experienced
 ---
-# Title
+# The Scariest Moments Our Friends Experienced
 
 > [!information]  
-> **Title / URL:** [The Scariest Moments Our Friends Experienced]()
+> **Title / URL:** [The Scariest Moments Our Friends Experienced](https://youtu.be/LjW4PFRYVVs?si=N7Cdxifamb-GPtn2)
 > **Published:** 
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
 > **Reacting To:** 
