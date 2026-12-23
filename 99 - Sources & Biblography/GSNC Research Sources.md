@@ -71,6 +71,7 @@
 - [Sam and Colby React: 3am Challenges pt5](https://youtu.be/HiDBeinBEVA?si=dUftHtOaejQFte6g)
 - [Sam and Colby React: What Did We Miss (Shadow Man)](https://youtu.be/V5c67vIhYZM?si=lAvU1CS5Y6NpwYuK)
 - [Sam and Colby React: Billy Creek Reaction](https://youtu.be/aSrILp8a3uk?si=HQZRTDiRcVImnREe)
+- [Sam and Colby React: What Did We Miss (Billy Creek)]()
 ## Other external sources
 - [PBS: Villisca Axe Murder House Documentary](https://www.pbs.org/video/the-villisca-axe-murder-house-part-1-4kexoy/)
 - [(Outside Transcript) Sam and Colby: Cression Asylum](https://iamtypist.dev/tools/youtube-transcript/SnFlIN1SW3Y)
