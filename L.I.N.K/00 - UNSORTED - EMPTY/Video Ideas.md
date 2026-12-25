@@ -3,4 +3,6 @@
 - [ ] - "My toxic trade is thinking I could survive an investigation with Sam and Colby."
 - [ ] - "I know the history of locations I've never visited."
 - [ ] - "I wonder if Sam and Colby know how many unnecessary problems they've caused in my life."
-- [ ] - "My Roman Empire is a video Sam and Colby uplo"
+- [ ] - "My Roman Empire is a video Sam and Colby uploaded six years ago."
+- [ ] - "The Sam and Colby Archive is growing. My sanity is decreasing."
+- [ ] 
