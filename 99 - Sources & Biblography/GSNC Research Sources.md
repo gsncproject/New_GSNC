@@ -75,7 +75,7 @@
 - [Sam and Colby React: Haunted Hotel Reaction](https://youtu.be/cXr1HVqq8To?si=wd2yPmkCYkfrzrnI)
 - [Sam and Colby React: 3am Challenges pt6](https://youtu.be/w2t-nAUJ8uQ?si=YwP78790VryDvbiK)
 - [Sam and Colby React: Scariest Moments of Our Friends](https://youtu.be/LjW4PFRYVVs?si=N7Cdxifamb-GPtn2)
-- [Sam and Colby React: What Did We Miss (HellWeek25)]()
+- [Sam and Colby React: What Did We Miss (HellWeek25)](https://youtu.be/mkdL3KRdRXo?si=c9EYiwDich69Jl1u)
 ## Other external sources
 - [PBS: Villisca Axe Murder House Documentary](https://www.pbs.org/video/the-villisca-axe-murder-house-part-1-4kexoy/)
 - [(Outside Transcript) Sam and Colby: Cression Asylum](https://iamtypist.dev/tools/youtube-transcript/SnFlIN1SW3Y)
