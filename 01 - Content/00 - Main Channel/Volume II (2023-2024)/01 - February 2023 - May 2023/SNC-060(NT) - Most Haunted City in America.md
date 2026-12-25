@@ -9,6 +9,7 @@ type: video
 aliases:
 ---
 # Video Title
+## Location
 
 >[!information] 
 >**Title / URL:**
@@ -23,7 +24,7 @@ aliases:
 >**Important Events:**
 >**Patterns:**
 
-# Video Title
+## Location
 
 >[!information] 
 >**Title / URL:**
