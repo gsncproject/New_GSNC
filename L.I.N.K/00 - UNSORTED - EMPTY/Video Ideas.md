@@ -6,5 +6,5 @@
 - [ ] - "My Roman Empire is a video Sam and Colby uploaded six years ago."
 - [ ] - "The Sam and Colby Archive is growing. My sanity is decreasing."
 - [ ] - "I have notes about things I don't even remember researching."
-- [ ] - "I am one upload away from opening a new Sam and Colby Archive era-
-"
+- [ ] - "I am one upload away from opening a new Sam and Colby Archive era."
+- [ ] - 
