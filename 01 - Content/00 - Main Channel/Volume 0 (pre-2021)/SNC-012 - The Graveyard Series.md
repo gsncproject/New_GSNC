@@ -107,7 +107,7 @@ Something is defo wrong with that bed.
 
 They just try around in the room and bathroom, without actually capturing anything relevant. They do hear a lot of creaks and sounds but never really know from where.
 
-# Video Title
+#
 
 >[!information] 
 >**Title / URL:**
