@@ -7,11 +7,12 @@ tags:
   - react_channel
 type: video
 aliases:
+  - Summoning a Demon in MrBeast's Abandoned City
 ---
-# Title
+# Summoning a Demon in MrBeast's Abandoned City
 
 > [!information]  
-> **Title / URL:** 
+> **Title / URL:** [Summoning a Demon in MrBeast's Abandoned City](https://youtu.be/IhMho3kDyFE?si=6xz0ls13_QYQJeq5)
 > **Published:** 
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
 > **Reacting To:** 
