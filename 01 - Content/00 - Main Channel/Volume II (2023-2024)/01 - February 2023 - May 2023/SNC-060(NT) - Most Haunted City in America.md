@@ -22,3 +22,18 @@ aliases:
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
+
+# Video Title
+
+>[!information] 
+>**Title / URL:**
+>**Published:**
+>**Featuring:**
+>**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
+>**Series / Volume:** N/A / Volume II
+
+>[!Quick Summary] 
+>**Locations:** [[the Sorrel-Weed House]]
+>**Entities / Spirits:**
+>**Important Events:**
+>**Patterns:**
