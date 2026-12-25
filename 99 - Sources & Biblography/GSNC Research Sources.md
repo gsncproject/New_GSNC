@@ -85,7 +85,7 @@
 - [Sam and Colby React: What Did We Miss (HellWeek 666)](https://youtu.be/pmKsxmOGWZI?si=cO0CKaXfRkA43I-h)
 - [Sam and Colby React: What Did We Miss (HellWeek 666) pt2](https://youtu.be/R-7fxUV5r7Q?si=eGAAD11R1wnESNNQ)
 - [Sam and Colby React: Ghost Hunting at Zak Bagans Haunted Museum](https://youtu.be/ubbDD4YeVuo?si=vEGF8UPsqDGC8djL)
-- [Sam and Colby React: S]()
+- [Sam and Colby React: Scariest Moments of 2026](https://youtu.be/15sPyDcj6TU?si=OHk9vZn5cIhB8ZTh)
 ## Other external sources
 - [PBS: Villisca Axe Murder House Documentary](https://www.pbs.org/video/the-villisca-axe-murder-house-part-1-4kexoy/)
 - [(Outside Transcript) Sam and Colby: Cression Asylum](https://iamtypist.dev/tools/youtube-transcript/SnFlIN1SW3Y)

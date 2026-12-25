@@ -11,7 +11,7 @@ aliases:
 # Title
 
 > [!information]  
-> **Title / URL:** 
+> **Title / URL:** [Scariest Sam and Colby Moments of 2026!]()
 > **Published:** 
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
 > **Reacting To:** 
