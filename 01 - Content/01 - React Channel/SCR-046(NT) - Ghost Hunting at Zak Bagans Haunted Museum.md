@@ -7,11 +7,12 @@ tags:
   - react_channel
 type: video
 aliases:
+  - Investigating Zak Bagans Haunted Museum (ft. A Fan!)
 ---
-# Title
+# Investigating Zak Bagans Haunted Museum (ft. A Fan!)
 
 > [!information]  
-> **Title / URL:** 
+> **Title / URL:** [Investigating Zak Bagans Haunted Museum (ft. A Fan!)](https://youtu.be/ubbDD4YeVuo?si=vEGF8UPsqDGC8djL)
 > **Published:** 
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
 > **Reacting To:** 
