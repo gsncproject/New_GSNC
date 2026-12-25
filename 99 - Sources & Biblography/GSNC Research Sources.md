@@ -79,6 +79,7 @@
 - [Sam and Colby React: Scariest Moments of 2025](https://youtu.be/ms9MniCf5TM?si=WLARnhOYvnvHGcOQ)
 - [Sam and Colby React: What Did We MIss (All of 2025)](https://youtu.be/yNk8mSLhRbw?si=DIDDPvODQpJHE5vA)
 - [Sam and Colby React: Ghost Hunting in MrBeast's City](https://youtu.be/IhMho3kDyFE?si=6xz0ls13_QYQJeq5)
+- [Sam and Colby React: Unexplained Disappearances](https://youtu.be/FSC92-4J-wg?si=m7Wvrdg2VZUgIWSb)
 ## Other external sources
 - [PBS: Villisca Axe Murder House Documentary](https://www.pbs.org/video/the-villisca-axe-murder-house-part-1-4kexoy/)
 - [(Outside Transcript) Sam and Colby: Cression Asylum](https://iamtypist.dev/tools/youtube-transcript/SnFlIN1SW3Y)
