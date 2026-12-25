@@ -8,3 +8,4 @@
 - [ ] - "I have notes about things I don't even remember researching."
 - [ ] - "I am one upload away from opening a new Sam and Colby Archive era."
 - [ ] - "What's something you've noticed in Sam and Colby videos that nobody talks about?"
+- [ ] - "I wonder what Sam and Colby would do if I handed them a p"
