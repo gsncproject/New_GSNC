@@ -7,11 +7,12 @@ tags:
   - react_channel
 type: video
 aliases:
+  - Unsolved Paranormal Disappearances That Make No Sense
 ---
-# Title
+# Unsolved Paranormal Disappearances That Make No Sense
 
 > [!information]  
-> **Title / URL:** 
+> **Title / URL:** [Unsolved Paranormal Disappearances That Make No Sense](https://youtu.be/FSC92-4J-wg?si=m7Wvrdg2VZUgIWSb)
 > **Published:** 
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
 > **Reacting To:** 
