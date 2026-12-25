@@ -7,11 +7,12 @@ tags:
   - react_channel
 type: video
 aliases:
+  - How Did We Miss This!? | 2025 Hell Week Reaction
 ---
-# Title
+# How Did We Miss This!? | 2025 Hell Week Reaction
 
 > [!information]  
-> **Title / URL:** [How Did We Miss This]()
+> **Title / URL:** [How Did We Miss This!? | 2025 Hell Week Reaction](https://youtu.be/mkdL3KRdRXo?si=c9EYiwDich69Jl1u)
 > **Published:** 
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
 > **Reacting To:** 
