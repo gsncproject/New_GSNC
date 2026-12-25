@@ -7,4 +7,4 @@
 - [ ] - "The Sam and Colby Archive is growing. My sanity is decreasing."
 - [ ] - "I have notes about things I don't even remember researching."
 - [ ] - "I am one upload away from opening a new Sam and Colby Archive era."
-- [ ] - 
+- [ ] - "What's something you've noticed in Sam and Colby videos that nobody talks about?"
