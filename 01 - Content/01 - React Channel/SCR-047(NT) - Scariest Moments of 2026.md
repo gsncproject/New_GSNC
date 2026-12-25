@@ -7,11 +7,12 @@ tags:
   - react_channel
 type: video
 aliases:
+  - Scariest Sam and Colby Moments of 2026!
 ---
-# Title
+# Scariest Sam and Colby Moments of 2026!
 
 > [!information]  
-> **Title / URL:** [Scariest Sam and Colby Moments of 2026!]()
+> **Title / URL:** [Scariest Sam and Colby Moments of 2026!](https://youtu.be/15sPyDcj6TU?si=OHk9vZn5cIhB8ZTh)
 > **Published:** 
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
 > **Reacting To:** 
