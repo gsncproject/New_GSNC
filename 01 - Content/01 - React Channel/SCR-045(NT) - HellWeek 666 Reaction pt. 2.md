@@ -9,7 +9,7 @@ type: video
 aliases:
   - How Did We Miss This!? | Hell Week 666 FINALE Reaction
 ---
-# Title
+# How Did We Miss This!? | Hell Week 666 FINALE Reaction
 
 > [!information]  
 > **Title / URL:** [How Did We Miss This!? | Hell Week 666 FINALE Reaction](https://youtu.be/R-7fxUV5r7Q?si=eGAAD11R1wnESNNQ)
