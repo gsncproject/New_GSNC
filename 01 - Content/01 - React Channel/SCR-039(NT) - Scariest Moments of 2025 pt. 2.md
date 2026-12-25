@@ -7,12 +7,12 @@ tags:
   - react_channel
 type: video
 aliases:
-  - How Did We Miss This?!  Every 2025 Moment
+  - How Did We Miss This?! | Every 2025 Moment
 ---
-# How Did We Miss This?!  Every 2025 Moment
+# How Did We Miss This?! | Every 2025 Moment
 
 > [!information]  
-> **Title / URL:** [How Did We Miss This?!  Every 2025 Moment](https://youtu.be/yNk8mSLhRbw?si=DIDDPvODQpJHE5vA)
+> **Title / URL:** [How Did We Miss This?! | Every 2025 Moment](https://youtu.be/yNk8mSLhRbw?si=DIDDPvODQpJHE5vA)
 > **Published:** 
 > **Featuring:** [[Sam Golbach]] / [[Colby Brock]]  
 > **Reacting To:** 
