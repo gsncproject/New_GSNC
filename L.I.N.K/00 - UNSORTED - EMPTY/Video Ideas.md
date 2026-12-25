@@ -2,4 +2,4 @@
 - [ ] - "Ranking Sam and Colby investigation videos based on how long I transcribed them."
 - [ ] - "My toxic trade is thinking I could survive an investigation with Sam and Colby."
 - [ ] - "I know the history of locations I've never visited."
-- [ ] -
+- [ ] - 
