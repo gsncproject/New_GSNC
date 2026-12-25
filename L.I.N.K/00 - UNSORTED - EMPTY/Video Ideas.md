@@ -9,4 +9,5 @@
 - [ ] - "I am one upload away from opening a new Sam and Colby Archive era."
 - [ ] - "What's something you've noticed in Sam and Colby videos that nobody talks about?"
 - [ ] - "I wonder what Sam and Colby would do if I handed them a printed copy of my entire archive."
+- [ ] - "One day Sam and Colby will come to Germany and I will become everyone's problem."
 - [ ] - 
