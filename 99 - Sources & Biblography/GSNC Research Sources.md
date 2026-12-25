@@ -82,6 +82,7 @@
 - [Sam and Colby React: Unexplained Disappearances](https://youtu.be/FSC92-4J-wg?si=m7Wvrdg2VZUgIWSb)
 - [Sam and Colby React: Haunted Conspiracy](https://youtu.be/AZ_pWJQczek?si=C6EkhdF-BX0sTtem)
 - [Sam and Colby React: 3am Challenges pt7](https://youtu.be/hI8uerdXCBo?si=ia83gKVS1Qx7DQb0)
+- [Sam and Colby React: What Did We Miss (HellWeek 666)](https://youtu.be/pmKsxmOGWZI?si=cO0CKaXfRkA43I-h)
 ## Other external sources
 - [PBS: Villisca Axe Murder House Documentary](https://www.pbs.org/video/the-villisca-axe-murder-house-part-1-4kexoy/)
 - [(Outside Transcript) Sam and Colby: Cression Asylum](https://iamtypist.dev/tools/youtube-transcript/SnFlIN1SW3Y)
