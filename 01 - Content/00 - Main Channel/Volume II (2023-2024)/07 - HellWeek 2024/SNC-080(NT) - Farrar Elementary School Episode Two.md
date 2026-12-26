@@ -1,11 +1,10 @@
 ---
 category: sam_and_colby
 last_updated: YYYY-MM-DD
-status: not_started
+status: in_progress
 tags:
   - gsnc
-  - vol_II
-  - HellWeek24
+  - hellweek24
 type: video
 aliases:
 ---
@@ -16,10 +15,10 @@ aliases:
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:** HellWeek24 / Volume II
+>**Series / Volume:**
 
 >[!Quick Summary] 
->**Locations:** [[the Farrar Elementary School]]
+>**Locations:**
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
