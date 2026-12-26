@@ -29,7 +29,7 @@ aliases: How Did We Miss This?! | Every 2026 Moment
 	- At 32:43min you can hear a little girl or woman saying "Hey", as they were using the Spirit Bridge on the second floor
 - At [[2026-05-17 - Magnolia Hotel|Confronting Axe Murderer at Haunted Magnolia Hotel]]
 	- A shadow passes by a mirror, and Sam believes its [[Quackity]] because he was just passing by that part.
-		- But then again, you can see the curtain and it doesn't have a shadow passing by, its just in the mirror. B
+		- But then again, you can see the curtain and it doesn't have a shadow passing by, its just in the mirror. But they still think it was [[Quackity]], lmao.
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
