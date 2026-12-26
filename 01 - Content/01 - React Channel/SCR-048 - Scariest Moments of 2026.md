@@ -25,7 +25,8 @@ aliases: How Did We Miss This?! | Every 2026 Moment
 
 ## Reaction Breakdown
 ### Main Points
-- At [[Haun]]
+- At [[2026-04-12 - Haunted Factory|We'll Never Come Back To This Haunted Factory. (PEOPLE CAME)]]
+- 
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
