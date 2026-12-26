@@ -7,11 +7,12 @@ tags:
   - vol_0
 type: video
 aliases:
+  - Our Unexplainable Night at Haunted Mission Inn Hotel
 ---
-# Video Title
+# Our Unexplainable Night at Haunted Mission Inn Hotel 
 
 >[!information] 
->**Title / URL:** [Our Unexplainable Night at Haun]()
+>**Title / URL:** [Our Unexplainable Night at Haunted Mission Inn Hotel](https://youtu.be/W-5cDQ6tRLM?si=xUneziF42a8XCR38)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
