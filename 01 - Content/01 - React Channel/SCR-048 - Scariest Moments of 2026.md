@@ -37,7 +37,8 @@ aliases: How Did We Miss This?! | Every 2026 Moment
 	- WHY DO THEY BRING UP [[Sallie|SALLIE]]?!?!???
 - At [[Pennhurst Asylum|The Night an Entity Attacked Us.]]
 	- Apparently you can see a little kid on the SLS Camera.
-	- You can hear someone saying "My plane" after Sam asks "Do you want to play with the plane?"
+	- You can hear someone saying "My plane" on the Spirit Box after Sam asks "Do you want to play with the plane?"
+- At [[]]
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
