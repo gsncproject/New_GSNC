@@ -44,6 +44,7 @@
 - [Sam and Colby: Queen Mary Ship Audio](https://youtu.be/MZ_QLMJMA1k?si=aDq4nd5NNChnka5U)
 - [Sam and Colby: Biltmore Hotel (1)](https://youtu.be/94O7hjS5dHg?si=e_C0IG1RKnp7ueFz)
 - [Sam and Colby: Biltmore Hotel (2)](https://youtu.be/dhbiS7ZSRpA?si=tv6TAsoZoIPd3se5)
+- [Sam and Colby: Mission Inn Hotel](https://youtu.be/W-5cDQ6tRLM?si=xUneziF42a8XCR38)
 **React Channel:**
 - [Sam and Colby React: What Did We Miss (The Attachment)](https://youtu.be/G_-qkSKLfUE?is=y2lGDumVKKKg5iZr)
 - [Sam and Colby React: What Did We Miss (HellWeek21)](https://youtu.be/ThpdP9WRPoE?si=joHukvC_Grgwbhgi)
