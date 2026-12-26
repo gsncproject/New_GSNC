@@ -44,6 +44,8 @@ aliases: How Did We Miss This?! | Every 2026 Moment
 	- A card starts moving before Sam even touches it. (debunked but alr.)
 	- Glowing eyes are caught in the tunnels of the Cresson.
 		- Sam tries to debunk with reflection.
+	- Did [[Joseph Kallinger]] kill his fourteen year old son?
+		- Spirit Box says "Fourteen"
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
