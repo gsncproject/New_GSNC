@@ -25,7 +25,7 @@ aliases: How Did We Miss This?! | Every 2026 Moment
 
 ## Reaction Breakdown
 ### Main Points
-
+- At [[Haun]]
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
