@@ -7,11 +7,12 @@ tags:
   - vol_0
 type: video
 aliases:
+  - Exploring World's LARGEST Haunted House | Winchester Mystery House
 ---
-# Video Title
+# Exploring World's LARGEST Haunted House | Winchester Mystery House
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [Exploring World's LARGEST Haunted House | Winchester Mystery House](https://youtu.be/FV2xyTwVN-w?si=upY3t1MseEI6OMbG)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
