@@ -7,11 +7,12 @@ tags:
   - vol_0
 type: video
 aliases:
+  - Our Unbelievable Ghost Experience | The Haunted Biltmore Hotel
 ---
-# Video Title
+# Our Unbelievable Ghost Experience | The Haunted Biltmore Hotel
 
 >[!information] 
->**Title / URL:** [Out Unbelievable Ghost Experience ]()
+>**Title / URL:** [Our Unbelievable Ghost Experience | The Haunted Biltmore Hotel](https://youtu.be/94O7hjS5dHg?si=e_C0IG1RKnp7ueFz)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
