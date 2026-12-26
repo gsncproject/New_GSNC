@@ -18,13 +18,14 @@ aliases: How Did We Miss This?! | Every 2026 Moment
 > **Series / Volume:** 
 
 > [!Quick Summary]  
-> **Main Topic:** 
+> **Main Topic:** Scariest Moments
 > **Main Discussions:**
 > **Important Reactions:**
 > **Recurring References / Patterns:**
 
 ## Reaction Breakdown
 ### Main Points
+
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
