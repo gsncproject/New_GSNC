@@ -34,6 +34,7 @@ aliases: How Did We Miss This?! | Every 2026 Moment
 	- Same mirror as before, there is another shadow passing by.
 - In an XPLR.club Investigation in the Boiler Room at Farrar (Holy my broke ass)
 	- At 33:23min after Sam says "That's okay", you can hear another voice say "That's okay"
+	- WHY DO THEY BRING UP [[Sallie|SALLIE]]?!?!???
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
