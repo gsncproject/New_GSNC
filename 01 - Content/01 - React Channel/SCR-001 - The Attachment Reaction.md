@@ -33,7 +33,7 @@ aliases:
 		- **History about [[Jacqueline Torin|Jackie]]:** Her full name is *Jacqueline Torin*. She is believed to be five or six years old, and is also believed to have drowned in the second class pool. You can hear her singing, laughing, giggling and calling for mommy and daddy.
 	- Sam and Colby have encountered “Mommy” in [[SNC-019 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]].
 - **Sam getting possessed(?)**
-	- In [[SNC-004 - Queen Mary Ship Audio]] Sam zones out, acting weird, whatsoever. Could he have gotten his attachment there?
+	- In [[SNC-004(NT) - Queen Mary Ship Audio]] Sam zones out, acting weird, whatsoever. Could he have gotten his attachment there?
 	- According to Colby Sam was just sitting there, rocking back and forth and just staring straight ahead.
 		- Both now assume that Sam got his attachment at [[the Queen Mary Ship]]. In addition, Sam mentions that [[Amanda Raye|Amanda]] recently said that his attachment is pre-Conjuring.
 - **[[Shadow Figures]] in Fort Henry**
@@ -59,8 +59,8 @@ aliases:
 ## Connections
 - **Related Main Channel Videos:**
 	- [[SNC-019 - Conjuring House|The Night We Talked To Demons. | REAL Conjuring House]]
-	- [[SNC-004 - Queen Mary Ship Audio]]
-	- [[SNC-002 - Queen Mary Ship (1)]]
+	- [[SNC-004(NT) - Queen Mary Ship Audio]]
+	- [[SNC-002(NT) - Queen Mary Ship (1)]]
 	- [[SNC-032 - Fort Henry|Demonic Attachment at Canada‘s Most Haunted Fortess]]
 	- [[SNC-031 - Sallie House|Our Demonic Encounter at Haunted Sallie House]]
 	- [[SNC-034(NT) - Bellaire House]]
