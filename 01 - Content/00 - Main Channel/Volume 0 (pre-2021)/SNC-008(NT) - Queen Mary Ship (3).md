@@ -11,7 +11,7 @@ aliases:
 # Video Title
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [OVERNIGHT at Haunted Queen Mary Ship (w/ KianAndJc)](https://youtu.be/59Y3NXG1AuY?si=289hs-7v3LKaIKkP)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
