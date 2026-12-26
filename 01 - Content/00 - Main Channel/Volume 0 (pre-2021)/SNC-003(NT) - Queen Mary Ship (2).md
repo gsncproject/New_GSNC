@@ -7,11 +7,12 @@ tags:
   - vol_0
 type: video
 aliases:
+  - Scariest night of our lives. | Queen Mary Room B340
 ---
-# Video Title
+# Scariest night of our lives. | Queen Mary Room B340
 
 >[!information] 
->**Title / URL:** [Scariest night of our lives. | Queen Mary ]()
+>**Title / URL:** [Scariest night of our lives. | Queen Mary Room B340](https://youtu.be/Xr2B_FrPyjA?si=MVZ09QkZ0KebClID)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
