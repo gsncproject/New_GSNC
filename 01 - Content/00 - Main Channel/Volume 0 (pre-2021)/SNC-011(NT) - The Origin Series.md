@@ -7,11 +7,12 @@ tags:
   - vol_0
 type: video
 aliases:
+  - The Origin | Full Movie
 ---
-# Video Title
+# The Origin | Full Movie
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [The Origin | Full Movie](https://youtu.be/DxUmmK0qT0k?si=M6vawnPKkHdCT76-)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
