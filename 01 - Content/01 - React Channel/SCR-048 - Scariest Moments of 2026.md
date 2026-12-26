@@ -47,7 +47,8 @@ aliases: How Did We Miss This?! | Every 2026 Moment
 	- Did [[Joseph Kallinger]] kill his fourteen year old son?
 		- Spirit Box says "Fourteen"
 - BACK TO FRIGGING MAGNOLIA
-	- Christmas Co
+	- Christmas Connection?
+		- During Estes Method it says "Christmas", and they's Christmas decor all around, lol.
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
