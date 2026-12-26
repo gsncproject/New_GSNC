@@ -38,7 +38,8 @@ aliases: How Did We Miss This?! | Every 2026 Moment
 - At [[Pennhurst Asylum|The Night an Entity Attacked Us.]]
 	- Apparently you can see a little kid on the SLS Camera.
 	- You can hear someone saying "My plane" on the Spirit Box after Sam asks "Do you want to play with the plane?"
-- At [[2026-08-02 - Cresson Sanatorium and Prison|The Night We Spoke to Evil]]
+- At [[2026-08-02 - Cresson Sanatorium and Prison|Demonic Encounter at Serial Killer Asylum]]
+	- A voice says
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**

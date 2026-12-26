@@ -8,6 +8,7 @@ tags:
 type: video
 aliases:
   - The Night We Spoke to Evil
+  - Demonic Encounter at Serial Killer Asylum
 ---
 # The Night We Spoke to Evil
 
