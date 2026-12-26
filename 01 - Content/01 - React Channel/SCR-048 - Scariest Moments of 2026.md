@@ -26,8 +26,8 @@ aliases: How Did We Miss This?! | Every 2026 Moment
 ## Reaction Breakdown
 ### Main Points
 - At [[2026-04-12 - Haunted Factory|We'll Never Come Back To This Haunted Factory. (PEOPLE CAME)]]
-	- At 32:43min you can hear a little girl or woman saying "Hey".
-- At 
+	- At 32:43min you can hear a little girl or woman saying "Hey", as they were using the Spirit Bridge on the second floor
+- At [[2026-05-17 - Magnolia Hotel|Confronting Axe Murderer at Haunted Magnolia Hotel]]
 	- 
 ## Connections
 - **Related Main Channel Videos:**
