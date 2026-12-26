@@ -7,11 +7,12 @@ tags:
   - vol_0
 type: video
 aliases:
+  - "THE STANLEY: USA's Most Haunted Hotel (Full Movie)"
 ---
-# Video Title
+# THE STANLEY: USA's Most Haunted Hotel (Full Movie)
 
 >[!information] 
->**Title / URL:** [THE STANLEY: USA's Most Haunted ]()
+>**Title / URL:** [THE STANLEY: USA's Most Haunted Hotel (Full Movie)](https://youtu.be/qOO04RwLa9M?si=bOpdCyXYW6Jj8hHB)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
