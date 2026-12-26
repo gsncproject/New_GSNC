@@ -35,6 +35,7 @@ aliases: How Did We Miss This?! | Every 2026 Moment
 - In an XPLR.club Investigation in the Boiler Room at Farrar (Holy my broke ass)
 	- At 33:23min after Sam says "That's okay", you can hear another voice say "That's okay"
 	- WHY DO THEY BRING UP [[Sallie|SALLIE]]?!?!???
+- At [[Pennhurt]]
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
