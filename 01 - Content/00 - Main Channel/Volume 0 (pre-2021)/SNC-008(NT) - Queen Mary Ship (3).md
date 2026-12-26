@@ -7,8 +7,9 @@ tags:
   - vol_0
 type: video
 aliases:
+  - OVERNIGHT at Haunted Queen Mary Ship (w/ KianAndJc)
 ---
-# Video Title
+# OVERNIGHT at Haunted Queen Mary Ship (w/ KianAndJc)
 
 >[!information] 
 >**Title / URL:** [OVERNIGHT at Haunted Queen Mary Ship (w/ KianAndJc)](https://youtu.be/59Y3NXG1AuY?si=289hs-7v3LKaIKkP)
