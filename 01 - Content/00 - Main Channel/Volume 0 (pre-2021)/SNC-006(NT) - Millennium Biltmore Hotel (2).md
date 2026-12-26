@@ -7,11 +7,12 @@ tags:
   - vol_0
 type: video
 aliases:
+  - The Terrifying Night We'll Never Forget | Haunted Biltmore Hotel
 ---
-# Video Title
+# The Terrifying Night We'll Never Forget | Haunted Biltmore Hotel
 
 >[!information] 
->**Title / URL:** []()
+>**Title / URL:** [The Terrifying Night We'll Never Forget | Haunted Biltmore Hotel](https://youtu.be/dhbiS7ZSRpA?si=tv6TAsoZoIPd3se5)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
