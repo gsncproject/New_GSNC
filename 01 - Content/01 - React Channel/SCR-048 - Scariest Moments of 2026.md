@@ -43,7 +43,7 @@ aliases: How Did We Miss This?! | Every 2026 Moment
 	- In the corner from where Celina thought she heard Sam, there is a [[Shadow Figures|shadow figure]] standing and seeminly watching them.
 	- A card starts moving before Sam even touches it. (debunked but alr.)
 	- Glowing eyes are caught in the tunnels of the Cresson.
-		- Sam 
+		- Sam tries to debunk with reflection.
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
