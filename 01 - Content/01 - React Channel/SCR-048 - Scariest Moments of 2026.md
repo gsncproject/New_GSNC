@@ -36,7 +36,7 @@ aliases: How Did We Miss This?! | Every 2026 Moment
 	- At 33:23min after Sam says "That's okay", you can hear another voice say "That's okay"
 	- WHY DO THEY BRING UP [[Sallie|SALLIE]]?!?!???
 - At [[Pennhurst Asylum|The Night an Entity Attacked Us.]]
-	- Apparently 
+	- Apparently you can see a little kid on the SLS Camera.
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
