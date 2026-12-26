@@ -11,7 +11,7 @@ aliases:
 # Video Title
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [OUIJA BOARD UNDER "SUICIDE BRIDGE" // (It Wi)]()
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
