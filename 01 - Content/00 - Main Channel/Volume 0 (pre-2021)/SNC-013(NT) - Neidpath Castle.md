@@ -8,11 +8,12 @@ tags:
   - uk_trilogy_0
 type: video
 aliases:
+  - Overnight at Haunted Queen Mary Castle (FULL MOVIE)
 ---
-# Video Title
+# Overnight at Haunted Queen Mary Castle (FULL MOVIE)
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [Overnight at Haunted Queen Mary Castle (FULL MOVIE)](https://youtu.be/9-82xvRKhA8?si=uwR8VikIVnnOfQmb)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
