@@ -24,7 +24,7 @@ aliases:
 >**Important Events:**
 >**Patterns:**
 
-## 
+## the Joe Rogan's Comedy Club
 
 >[!information] 
 >**Title / URL:**
