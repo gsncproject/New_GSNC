@@ -38,6 +38,8 @@
 - [Sam and Colby: Biltmore Hotel (Presidential Suite)](https://youtu.be/dhbiS7ZSRpA?si=fA6TxUajzNx33dTD)
 - [Sam and Colby: Farrar Day Six and Seven](https://youtu.be/oUV-u7CRyKE?si=2ve_gipF336oI-a7)
 - [Sam and Colby: The Graveyard Series](https://youtu.be/jMonTLNCGfI?si=Cz3sUb748drJu7aL)
+- [Sam and Colby: Queen Mary Ship (1)](https://youtu.be/9enn6a28dWA?si=0XqpcUsqM5OTfAM4)
+- [Sam and Colby]()
 **React Channel:**
 - [Sam and Colby React: What Did We Miss (The Attachment)](https://youtu.be/G_-qkSKLfUE?is=y2lGDumVKKKg5iZr)
 - [Sam and Colby React: What Did We Miss (HellWeek21)](https://youtu.be/ThpdP9WRPoE?si=joHukvC_Grgwbhgi)

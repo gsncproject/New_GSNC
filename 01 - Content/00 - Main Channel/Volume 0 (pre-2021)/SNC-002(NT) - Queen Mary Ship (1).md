@@ -11,7 +11,7 @@ aliases:
 # Video Title
 
 >[!information] 
->**Title / URL:** [OVERNIGHT AT HAUNTED QUEEN MARY SH]()
+>**Title / URL:** [OVERNIGHT AT HAUNTED QUEEN MARY SHIP (Caught Ghost)](https://youtu.be/9enn6a28dWA?si=0XqpcUsqM5OTfAM4)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
