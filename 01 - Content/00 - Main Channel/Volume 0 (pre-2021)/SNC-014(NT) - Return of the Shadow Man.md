@@ -6,11 +6,12 @@ tags:
   - gsnc
 type: video
 aliases:
+  - Return of the Shadow Man (SECRET ENDING)
 ---
-# Video Title
+# Return of the Shadow Man (SECRET ENDING)
 
 >[!information] 
->**Title / URL:** [Return of the Shadow Man ]()
+>**Title / URL:** [Return of the Shadow Man (SECRET ENDING)](https://youtu.be/vgs8iSpdklk?si=MviHVvZeAIG8TEoL)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]

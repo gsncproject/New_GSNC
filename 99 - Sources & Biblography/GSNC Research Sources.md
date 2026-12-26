@@ -51,6 +51,7 @@
 - [Sam and Colby: The Origin Series](https://youtu.be/DxUmmK0qT0k?si=M6vawnPKkHdCT76-)
 - [Sam and Colby: Neidpath Castle](https://youtu.be/9-82xvRKhA8?si=uwR8VikIVnnOfQmb)
 - [Sam and Colby: Return of the Shadow Man](https://youtu.be/vgs8iSpdklk?si=MviHVvZeAIG8TEoL)
+- [Sam and Colby: Winchester Mystery House (1)](https://youtu.be/FV2xyTwVN-w?si=upY3t1MseEI6OMbG)
 **React Channel:**
 - [Sam and Colby React: What Did We Miss (The Attachment)](https://youtu.be/G_-qkSKLfUE?is=y2lGDumVKKKg5iZr)
 - [Sam and Colby React: What Did We Miss (HellWeek21)](https://youtu.be/ThpdP9WRPoE?si=joHukvC_Grgwbhgi)
