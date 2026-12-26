@@ -6,12 +6,12 @@ tags:
   - gsnc
   - vol_0
 type: video
-aliases:
+aliases: OUIJA BOARD UNDER "SUICIDE BRIDGE" // (It Worked!!)
 ---
-# Video Title
+# OUIJA BOARD UNDER "SUICIDE BRIDGE" // (It Worked!!)
 
 >[!information] 
->**Title / URL:** [OUIJA BOARD UNDER "SUICIDE BRIDGE" // (It Wi)]()
+>**Title / URL:** [OUIJA BOARD UNDER "SUICIDE BRIDGE" // (It Worked!!)](https://youtu.be/mq-TFsKptlw?si=4i0q9mHP6L7MKZd4)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
