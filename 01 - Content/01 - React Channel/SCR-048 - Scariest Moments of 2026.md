@@ -41,6 +41,8 @@ aliases: How Did We Miss This?! | Every 2026 Moment
 - At [[2026-08-02 - Cresson Sanatorium and Prison|Demonic Encounter at Serial Killer Asylum]]
 	- A voice says Celina's name.
 	- In the corner from where Celina thought she heard Sam, there is a [[Shadow Figures|shadow figure]] standing and seeminly watching them.
+	- A card starts moving before Sam even touches it. (debunked but alr.)
+	- 
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
