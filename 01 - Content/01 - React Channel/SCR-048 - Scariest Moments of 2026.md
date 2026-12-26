@@ -40,7 +40,7 @@ aliases: How Did We Miss This?! | Every 2026 Moment
 	- You can hear someone saying "My plane" on the Spirit Box after Sam asks "Do you want to play with the plane?"
 - At [[2026-08-02 - Cresson Sanatorium and Prison|Demonic Encounter at Serial Killer Asylum]]
 	- A voice says Celina's name.
-	- 
+	- In the corner from where Celina thought she heard Sam, there is a [[Shadow Figures|shadow figure]] standing and seeminly watching the
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
