@@ -32,7 +32,8 @@ aliases: How Did We Miss This?! | Every 2026 Moment
 		- But then again, you can see the curtain and it doesn't have a shadow passing by, its just in the mirror. But they still think it was [[Quackity]], lmao.
 	- Sam's neck has scratches on it when they sing the ABCs'. Colby says that the spirits should "feel free to scratch him", and then the Ovilus said "Mark him"
 	- Same mirror as before, there is another shadow passing by.
-- In an XPLR.club Investigati
+- In an XPLR.club Investigation in the Boiler Room at Farrar 
+	- At 33:23min after Sam says "That's okay", you can hear another voice say "That's okay"
 ## Connections
 - **Related Main Channel Videos:**
 - **Related React Channel Videos:**
