@@ -11,6 +11,7 @@ aliases:
   - Surviving A Week at OUR Demonic School (WE BOUGHT IT) 1
 ---
 # Surviving A Week at OUR Demonic School (WE BOUGHT IT)
+## Day One 
 
 >[!information] 
 >**Title / URL:** [Surviving A Week at OUR Demonic School (WE BOUGHT IT)](https://youtu.be/TDjxWs84WMk?si=WvUnAE-h7xX98OpI)
@@ -149,4 +150,3 @@ Equipment: Light-Up Basketball, Boo-Bear, Polterscript, RemPod
 
 As they were going to sleep, Colby started hearing weird stuff and asked Sam if he had slammed the door. And Colby heard something intimidating Sam's voice.
 
-**Next Day**: Farrar Elementary School Day 2 

@@ -24,4 +24,32 @@ aliases:
 >**Important Events:**
 >**Patterns:**
 
-## 
+## the Farnsworth House 
+
+>[!information] 
+>**Title / URL:**
+>**Published:**
+>**Featuring:**
+>**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
+>**Series / Volume:** N/A / Volume II
+
+>[!Quick Summary] 
+>**Locations:** [[the Farnsworth House]]
+>**Entities / Spirits:**
+>**Important Events:**
+>**Patterns:**
+
+## the Old Orphanage 
+
+>[!information] 
+>**Title / URL:**
+>**Published:**
+>**Featuring:**
+>**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
+>**Series / Volume:** N/A / Volume II
+
+>[!Quick Summary] 
+>**Locations:** [[the Old Orphanage]]
+>**Entities / Spirits:**
+>**Important Events:**
+>**Patterns:**
