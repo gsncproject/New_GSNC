@@ -8,6 +8,7 @@ tags:
 type: video
 aliases:
   - "We Traumatized Him Forever: Haunted Magnolia Hotel (ft. Quackity)"
+  - Confronting Axe Murderer at Haunted Magnolia Hotel
 ---
 # We Traumatized Him Forever: Haunted Magnolia Hotel (ft. Quackity)
 
