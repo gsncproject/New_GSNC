@@ -42,7 +42,7 @@
 - [Sam and Colby: Suicide Bridge](https://youtu.be/mq-TFsKptlw?si=4i0q9mHP6L7MKZd4)
 - [Sam and Colby: Queen Mary Ship (2)](https://youtu.be/Xr2B_FrPyjA?si=MVZ09QkZ0KebClID)
 - [Sam and Colby: Queen Mary Ship Audio](https://youtu.be/MZ_QLMJMA1k?si=aDq4nd5NNChnka5U)
-- [Sam and Colby: Biltmore Hotel (1)]()
+- [Sam and Colby: Biltmore Hotel (1)](https://youtu.be/94O7hjS5dHg?si=e_C0IG1RKnp7ueFz)
 **React Channel:**
 - [Sam and Colby React: What Did We Miss (The Attachment)](https://youtu.be/G_-qkSKLfUE?is=y2lGDumVKKKg5iZr)
 - [Sam and Colby React: What Did We Miss (HellWeek21)](https://youtu.be/ThpdP9WRPoE?si=joHukvC_Grgwbhgi)
