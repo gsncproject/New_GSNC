@@ -8,8 +8,9 @@ tags:
   - uk_trilogy_I
 type: video
 aliases:
+  - Our Terrifying Night at Shadow Man Manor
 ---
-# Video Title
+# Our Terrifying Night at Shadow Man Manor
 
 >[!information] 
 >**Title / URL:** [Our Terrifying Night at Shadow Man Manor](https://youtu.be/VoBOBuAr6p0?si=X22WtltcKikCB3R8)

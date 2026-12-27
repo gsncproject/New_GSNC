@@ -12,7 +12,7 @@ aliases:
 # Video Title
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [A Ghost Encounter We Will Never Forget.](https://youtu.be/7AQUVGrsZIc?si=-RCcs9JkogRXoCJV)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
