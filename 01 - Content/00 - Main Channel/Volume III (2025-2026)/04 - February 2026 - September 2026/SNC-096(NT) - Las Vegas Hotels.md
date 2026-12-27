@@ -7,6 +7,7 @@ tags:
   - vol_III
 type: video
 aliases:
+  - Our Night at Scariest Hotel in Las Vegas (ft. Sturniolo Triplets)
 ---
 # Our Night at Scariest Hotel in Las Vegas (ft. Sturniolo Triplets)
 ## Location 
