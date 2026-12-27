@@ -12,7 +12,7 @@ aliases:
 ## the Bobby Mackey's Club
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [The Final Ghost Hunt at Demonic Bobby Mackey's (DEMOLISHED)](https://youtu.be/CL1OWdVULQc?si=As8dPeKqHHFs1K1g)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
