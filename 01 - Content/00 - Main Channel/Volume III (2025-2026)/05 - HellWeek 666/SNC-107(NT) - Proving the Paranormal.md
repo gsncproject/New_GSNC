@@ -4,6 +4,8 @@ last_updated: YYYY-MM-DD
 status: in_progress
 tags:
   - gsnc
+  - vol_III
+  - HellWeek666
 type: video
 aliases:
   - "Proving the Paranormal: The Conjuring Ritual (Full Movie)"
@@ -16,7 +18,7 @@ aliases:
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:** HellWeek 666
+>**Series / Volume:** HellWeek666 / Volume III
 
 >[!Quick Summary] 
 >**Locations:**
