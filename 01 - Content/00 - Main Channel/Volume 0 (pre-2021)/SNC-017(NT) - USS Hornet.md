@@ -7,11 +7,12 @@ tags:
   - vol_0
 type: video
 aliases:
+  - OVERNIGHT in USA's Most Haunted Ghost Ship (w/ Fans)
 ---
-# Video Title
+# OVERNIGHT in USA's Most Haunted Ghost Ship (w/ Fans)
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [OVERNIGHT in USA's Most Haunted Ghost Ship (w/ Fans)](https://youtu.be/r0VYOt616S0?si=hZDbRAjJYtv4_dOY)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
