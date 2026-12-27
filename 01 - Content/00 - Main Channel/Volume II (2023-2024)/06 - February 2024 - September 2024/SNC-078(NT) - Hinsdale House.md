@@ -7,11 +7,12 @@ tags:
   - vol_II
 type: video
 aliases:
+  - "The Exorcist House: A Night Turned Demonic"
 ---
-# Video Title
+# The Exorcist House: A Night Turned Demonic
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [The Exorcist House: A Night Turned Demonic](https://youtu.be/IqAiXvmCF3w?si=h9pSR1TrMhcu9Tf5)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]

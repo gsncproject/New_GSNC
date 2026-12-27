@@ -8,7 +8,7 @@ tags:
   - HellWeek24
 type: video
 aliases:
-  - Surviving A Week at OUR Demonic School (WE BOUGHT IT) 1
+  - Surviving A Week at OUR Demonic School (WE BOUGHT IT)
 ---
 # Surviving A Week at OUR Demonic School (WE BOUGHT IT)
 ## Day One 
