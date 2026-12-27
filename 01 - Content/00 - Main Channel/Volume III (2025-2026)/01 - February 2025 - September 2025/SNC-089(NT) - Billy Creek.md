@@ -8,11 +8,12 @@ tags:
   - billycreek
 type: video
 aliases:
+  - 20 YouTubers Investigated a Demonic City
 ---
-# Video Title
+# 20 YouTubers Investigated a Demonic City
 
 >[!information] 
->**Title / URL:** []()
+>**Title / URL:** [20 YouTubers Investigated a Demonic City](https://youtu.be/zaFQOU_7lKY?si=HVZWILKxhdI1TNd_)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
