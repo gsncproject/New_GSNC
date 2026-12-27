@@ -1,6 +1,6 @@
 #theory #gsnc
 
-(*This theory is completely interpreted by myself, based on what [[Adam Kimmel]] said in [[SNC-075(NT) - Indiana State Sanatorium]].*)
+(*This theory is completely interpreted by myself, based on what [[Adam Kimmel]] said in [[SNC-075 - Indiana State Sanatorium]].*)
 # Adam‘s Theory (We Are The Ghosts)
 **Related Notes**:
 - [[Stone-Tape Theory]] 
