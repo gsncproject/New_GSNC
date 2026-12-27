@@ -12,7 +12,7 @@ aliases:
 # Video Title
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [Our Horrifying Night in Haunted Prison (SCARY)](https://youtu.be/MqI8DXyET0A?si=0w8tfC6DUYDKzEUi)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
