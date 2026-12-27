@@ -112,13 +112,6 @@ They just try around in the room and bathroom, without actually capturing anythi
 
 ## Location
 
->[!information] 
->**Title / URL:**
->**Published:**
->**Featuring:**
->**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:** UK Trilogy pt. 0 / Volume 0
-
 >[!Quick Summary] 
 >**Locations:** [[the St. Andrews Church]]
 >**Entities / Spirits:**

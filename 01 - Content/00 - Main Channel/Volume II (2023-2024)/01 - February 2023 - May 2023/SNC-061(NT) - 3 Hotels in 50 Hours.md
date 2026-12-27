@@ -12,7 +12,7 @@ aliases:
 ## Location
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [S]()
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
