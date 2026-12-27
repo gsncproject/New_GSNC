@@ -8,11 +8,12 @@ tags:
   - HellWeek23
 type: video
 aliases:
+  - "Surviving A Week at The Conjuring House: The Exorcism"
 ---
-# Video Title
+# Surviving A Week at The Conjuring House: The Exorcism
 
 >[!information] 
->**Title / URL:** []()
+>**Title / URL:** [Surviving A Week at The Conjuring House: The Exorcism](https://youtu.be/KS4ZrHwmqFI?si=zuaXIckQ8uzQpQqW)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
