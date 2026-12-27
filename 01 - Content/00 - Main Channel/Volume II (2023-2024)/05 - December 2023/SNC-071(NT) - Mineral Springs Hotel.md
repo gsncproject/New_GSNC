@@ -7,11 +7,12 @@ tags:
   - vol_II
 type: video
 aliases:
+  - Horrifying Encounter at Haunted Mineral Springs Hotel
 ---
-# Video Title
+# Horrifying Encounter at Haunted Mineral Springs Hotel 
 
 >[!information] 
->**Title / URL:** 
+>**Title / URL:** [Horrifying Encounter at Haunted Mineral Springs Hotel](https://youtu.be/ucfgNP1nEPQ?si=LelTk7SHrQHUFLoc)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
