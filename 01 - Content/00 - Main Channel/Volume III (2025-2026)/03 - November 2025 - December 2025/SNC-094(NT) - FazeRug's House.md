@@ -11,7 +11,7 @@ aliases:
 # Video Title
 
 >[!information] 
->**Title / URL:** [Investigating Our Best Friend]()
+>**Title / URL:** [Investigating Our Best Friend's Haunted House (ft. )]()
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
