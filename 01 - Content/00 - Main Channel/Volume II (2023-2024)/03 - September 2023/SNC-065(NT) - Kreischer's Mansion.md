@@ -11,7 +11,7 @@ aliases:
 # Video Title
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [Most Haunted Mansion in New York: A Murder Mystery]()
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]

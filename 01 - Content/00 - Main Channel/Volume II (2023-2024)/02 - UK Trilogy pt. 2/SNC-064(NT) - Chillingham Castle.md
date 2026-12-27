@@ -8,11 +8,12 @@ tags:
   - uk_trilogy_II
 type: video
 aliases:
+  - The Demon of Chillingham Castle. (w/ Daz)
 ---
-# Video Title
+# The Demon of Chillingham Castle. (w/ Daz)
 
 >[!information] 
->**Title / URL:** [The Demon of Chillingham ]()
+>**Title / URL:** [The Demon of Chillingham Castle. (w/ Daz)](https://youtu.be/wj-tkc6I0TQ?si=RLj00hm_PA4ECmxL)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
