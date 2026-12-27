@@ -7,12 +7,13 @@ tags:
   - vol_II
 type: video
 aliases:
+  - Surviving 3 Terrifying Hotels in 50 Hours.. | Full Movie
 ---
-# Video Title
+# Surviving 3 Terrifying Hotels in 50 Hours.. | Full Movie
 ## Location
 
 >[!information] 
->**Title / URL:** [S]()
+>**Title / URL:** [Surviving 3 Terrifying Hotels in 50 Hours.. | Full Movie]()
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
@@ -25,13 +26,6 @@ aliases:
 >**Patterns:**
 
 ## Location
-
->[!information] 
->**Title / URL:**
->**Published:**
->**Featuring:**
->**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:** N/A / Volume II
 
 >[!Quick Summary] 
 >**Locations:** [[the Mizpah Hotel]]
