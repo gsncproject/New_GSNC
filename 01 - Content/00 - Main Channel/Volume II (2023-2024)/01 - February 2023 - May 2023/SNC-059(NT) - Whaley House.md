@@ -9,7 +9,7 @@ type: video
 aliases:
   - "The Whaley: USA's Most Haunted House"
 ---
-# Video Title
+# The Whaley: USA's Most Haunted House
 
 >[!information] 
 >**Title / URL:** [The Whaley: USA's Most Haunted House](https://youtu.be/EhWbcG8cf3w?si=s0cXhqHaIUFNUyRQ)

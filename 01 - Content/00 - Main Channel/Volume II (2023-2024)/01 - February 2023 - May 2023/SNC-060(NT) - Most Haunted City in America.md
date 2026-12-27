@@ -12,7 +12,7 @@ aliases:
 ## Location
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [The Most Haunted City]()
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
