@@ -8,11 +8,12 @@ tags:
   - empath
 type: video
 aliases:
+  - The Scariest Night of My Life.
 ---
-# Video Title
+# The Scariest Night of My Life.
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [The Scariest Night of My Life.](https://youtu.be/CSRy6Xxr6FQ?si=Q-v050p5C44Vg9sc)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
