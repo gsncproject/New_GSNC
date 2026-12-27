@@ -7,11 +7,12 @@ tags:
   - vol_II
 type: video
 aliases:
+  - "Most Haunted Mansion in New York: A Murder Mystery"
 ---
-# Video Title
+# Most Haunted Mansion in New York: A Murder Mystery
 
 >[!information] 
->**Title / URL:** [Most Haunted Mansion in New York: A Murder Mystery]()
+>**Title / URL:** [Most Haunted Mansion in New York: A Murder Mystery](https://youtu.be/ZD894P7mt1g?si=4H4wuJOv02itgzyT)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
