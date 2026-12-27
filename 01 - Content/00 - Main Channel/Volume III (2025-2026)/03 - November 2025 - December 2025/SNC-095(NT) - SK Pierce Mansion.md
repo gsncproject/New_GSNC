@@ -7,11 +7,12 @@ tags:
   - vol_III
 type: video
 aliases:
+  - "A Murder Mystery: Hauntings of SK Mansion (ft. Psychics)"
 ---
-# Video Title
+# A Murder Mystery: Hauntings of SK Mansion (ft. Psychics)
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [A Murder Mystery: Hauntings of SK Mansion (ft. Psychics)](https://youtu.be/hij-U_onHXg?si=m2lG9YDrW9CQwKsS)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
