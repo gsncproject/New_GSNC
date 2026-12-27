@@ -12,7 +12,7 @@ aliases:
 # Video Title
 
 >[!information] 
->**Title / URL:** [Surviving a Possession at OUR Haunted School (ft. Kallme)]()
+>**Title / URL:** [Surviving a Possession at OUR Haunted School (ft. KallmeKris & CelinaSpookyBoo)](https://youtu.be/oUV-u7CRyKE?si=HEYuwDEBVgHfQbCD)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
