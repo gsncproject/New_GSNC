@@ -12,7 +12,7 @@ aliases:
 # Video Title
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [The Scariest Night of Out Lives (ft. Kalogeras Sisters)](https://youtu.be/X9qKwma5m3M?si=X_DJwJv-XYQPq9b-)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
