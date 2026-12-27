@@ -12,7 +12,7 @@ aliases:
 # Video Title
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [Surviving the Basement of OUR Haunted School (ft. Sturniolo Triplets)](https://youtu.be/etsXknHtGUs?si=EAfq_2zU3eOFiBcl)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
