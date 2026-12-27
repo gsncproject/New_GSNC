@@ -27,7 +27,7 @@ aliases: How Did We Miss This?! | Every 2026 Moment
 ### Main Points
 - At [[SNC-098(NT) - Haunted Factory|We'll Never Come Back To This Haunted Factory. (PEOPLE CAME)]]
 	- At 32:43min you can hear a little girl or woman saying "Hey", as they were using the Spirit Bridge on the second floor
-- At [[2026-05-17 - Magnolia Hotel|Confronting Axe Murderer at Haunted Magnolia Hotel]]
+- At [[SNC-099(NT) - Magnolia Hotel|Confronting Axe Murderer at Haunted Magnolia Hotel]]
 	- A shadow passes by a mirror, and Sam believes its [[Quackity]] because he was just passing by that part.
 		- But then again, you can see the curtain and it doesn't have a shadow passing by, its just in the mirror. But they still think it was [[Quackity]], lmao.
 	- Sam's neck has scratches on it when they sing the ABCs'. Colby says that the spirits should "feel free to scratch him", and then the Ovilus said "Mark him"
@@ -35,7 +35,7 @@ aliases: How Did We Miss This?! | Every 2026 Moment
 - In an XPLR.club Investigation in the Boiler Room at Farrar (Holy my broke ass)
 	- At 33:23min after Sam says "That's okay", you can hear another voice say "That's okay"
 	- WHY DO THEY BRING UP [[Sallie|SALLIE]]?!?!???
-- At [[Pennhurst Asylum|The Night an Entity Attacked Us.]]
+- At [[SNC-100(NT) - Pennhurst Asylum|The Night an Entity Attacked Us.]]
 	- Apparently you can see a little kid on the SLS Camera.
 	- You can hear someone saying "My plane" on the Spirit Box after Sam asks "Do you want to play with the plane?"
 - At [[2026-08-02 - Cresson Sanatorium and Prison|Demonic Encounter at Serial Killer Asylum]]
