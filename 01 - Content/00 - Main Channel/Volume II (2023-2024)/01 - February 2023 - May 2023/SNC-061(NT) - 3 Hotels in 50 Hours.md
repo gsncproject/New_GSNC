@@ -35,13 +35,6 @@ aliases:
 
 ## Location
 
->[!information] 
->**Title / URL:**
->**Published:**
->**Featuring:**
->**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:** N/A / Volume II
-
 >[!Quick Summary] 
 >**Locations:** [[the Goldfield Hotel]]
 >**Entities / Spirits:**
