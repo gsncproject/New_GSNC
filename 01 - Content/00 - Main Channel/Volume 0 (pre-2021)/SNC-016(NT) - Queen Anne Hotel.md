@@ -7,11 +7,12 @@ tags:
   - vol_0
 type: video
 aliases:
+  - Confronting Dark Spirits in Terrifying Hotel Room
 ---
-# Video Title
+# Confronting Dark Spirits in Terrifying Hotel Room
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [Confronting Dark Spirits in Terrifying Hotel Room](https://youtu.be/luGuDby_WIc?si=Ml3Gs5tMIs1lF3kL)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]

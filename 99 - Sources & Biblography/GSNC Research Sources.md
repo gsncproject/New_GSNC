@@ -53,6 +53,7 @@
 - [Sam and Colby: Return of the Shadow Man](https://youtu.be/vgs8iSpdklk?si=MviHVvZeAIG8TEoL)
 - [Sam and Colby: Winchester Mystery House (1)](https://youtu.be/FV2xyTwVN-w?si=upY3t1MseEI6OMbG)
 - [Sam and Colby: Queen Anne Hotel](https://youtu.be/luGuDby_WIc?si=Ml3Gs5tMIs1lF3kL)
+- [Sam and Colby: USS Hornet]()
 **React Channel:**
 - [Sam and Colby React: What Did We Miss (The Attachment)](https://youtu.be/G_-qkSKLfUE?is=y2lGDumVKKKg5iZr)
 - [Sam and Colby React: What Did We Miss (HellWeek21)](https://youtu.be/ThpdP9WRPoE?si=joHukvC_Grgwbhgi)
