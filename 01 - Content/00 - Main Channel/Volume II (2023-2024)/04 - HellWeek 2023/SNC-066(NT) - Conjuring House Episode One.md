@@ -8,11 +8,12 @@ tags:
   - HellWeek23
 type: video
 aliases:
+  - Surviving A Week at The Real Conjuring House
 ---
-# Video Title
+# Surviving A Week at The Real Conjuring House
 
 >[!information] 
->**Title / URL:** 
+>**Title / URL:** [Surviving A Week at The Real Conjuring House](https://youtu.be/U5lR8GdcJyo?si=GANZbNwDZcrqrnm7)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]

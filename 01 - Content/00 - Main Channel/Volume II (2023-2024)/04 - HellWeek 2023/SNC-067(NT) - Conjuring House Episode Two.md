@@ -13,7 +13,7 @@ aliases:
 ## Day Two
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [Surviving A Week at The Conjuring House PT 2: The]()
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
