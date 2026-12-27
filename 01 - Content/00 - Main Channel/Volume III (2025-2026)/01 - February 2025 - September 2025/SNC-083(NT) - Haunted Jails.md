@@ -9,6 +9,7 @@ type: video
 aliases:
 ---
 # Video Title
+## Location 
 
 >[!information] 
 >**Title / URL:**
@@ -19,6 +20,14 @@ aliases:
 
 >[!Quick Summary] 
 >**Locations:** [[the Old Gilchrist County Jail]]
+>**Entities / Spirits:**
+>**Important Events:**
+>**Patterns:**
+
+## Location 
+
+>[!Quick Summary] 
+>**Locations:** [[the Old Hamilton County Jail]]
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
