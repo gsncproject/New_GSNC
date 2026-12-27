@@ -9,6 +9,7 @@ tags:
 type: video
 aliases:
   - Demonic Attachment at Canada‘s Most Haunted Fortess
+  - Dark Entity Followed Us to Haunted Castle (ft. CelinaSpookyBoo)
 ---
 # Demonic Attachment at Canada‘s Most Haunted Fortess
 
