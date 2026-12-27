@@ -7,8 +7,9 @@ tags:
   - vol_II
 type: video
 aliases:
+  - The Final Ghost Hunt at Demonic Bobby Mackey's (DEMOLISHED)
 ---
-# Video Title
+# The Final Ghost Hunt at Demonic Bobby Mackey's (DEMOLISHED)
 ## the Bobby Mackey's Club
 
 >[!information] 
