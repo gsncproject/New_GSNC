@@ -7,12 +7,13 @@ tags:
   - vol_II
 type: video
 aliases:
+  - Surviving 3 Haunted Houses in 50 Hours | Gettysburg
 ---
-# Video Title
+# Surviving 3 Haunted Houses in 50 Hours | Gettysburg
 ## the Jenny Wade House
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [Surviving 3 Haunted Houses in 50 Hours | Gettysburg](https://youtu.be/eJI6f7yTlUs?si=j_sS_jCbF3vhZy9E)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
