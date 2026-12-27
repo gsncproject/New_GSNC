@@ -56,6 +56,7 @@
 - [Sam and Colby: USS Hornet](https://youtu.be/r0VYOt616S0?si=hZDbRAjJYtv4_dOY)
 - [Sam and Colby: Lizzie Borden House](https://youtu.be/x1O_j2e2jvY?si=UVNhxpk_N6Q_JsC5)
 - [Sam and Colby: Bellaire House](https://youtu.be/uPG_ex82td8?si=mOtTQjFIXezqhhqi)
+- [Sam and Colby: WVP](https://youtu.be/XMhpjHGCTic?si=CwLQUxMrzLiVqfyp)
 **React Channel:**
 - [Sam and Colby React: What Did We Miss (The Attachment)](https://youtu.be/G_-qkSKLfUE?is=y2lGDumVKKKg5iZr)
 - [Sam and Colby React: What Did We Miss (HellWeek21)](https://youtu.be/ThpdP9WRPoE?si=joHukvC_Grgwbhgi)
