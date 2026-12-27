@@ -7,11 +7,12 @@ tags:
   - vol_III
 type: video
 aliases:
+  - "Investigating Haunted Appalachia: It Followed Us."
 ---
-# Video Title
+# Investigating Haunted Appalachia: It Followed Us.
 
 >[!information] 
->**Title / URL:** [Investigating Haunted Appalachia: It Followed Us]()
+>**Title / URL:** [Investigating Haunted Appalachia: It Followed Us.](https://youtu.be/JLY49l0kKk4?si=_4h4KIkNfiy457BD)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
