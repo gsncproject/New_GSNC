@@ -8,8 +8,9 @@ tags:
   - HellWeek22
 type: video
 aliases:
+  - We're Never Coming Back to This Haunted Plantation.
 ---
-# Video Title
+# We're Never Coming Back to This Haunted Plantation.
 
 >[!information] 
 >**Title / URL:** [We're Never Coming Back to This Haunted Plantation.](https://youtu.be/_hZ8_VGaC1Q?si=Z6JAQhPy2bw16sne)
