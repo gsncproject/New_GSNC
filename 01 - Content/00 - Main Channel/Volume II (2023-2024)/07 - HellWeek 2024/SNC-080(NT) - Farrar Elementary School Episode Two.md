@@ -8,8 +8,9 @@ tags:
   - HellWeek24
 type: video
 aliases:
+  - Surviving the Basement of OUR Haunted School (ft. Sturniolo Triplets)
 ---
-# Video Title
+# Surviving the Basement of OUR Haunted School (ft. Sturniolo Triplets)
 
 >[!information] 
 >**Title / URL:** [Surviving the Basement of OUR Haunted School (ft. Sturniolo Triplets)](https://youtu.be/etsXknHtGUs?si=EAfq_2zU3eOFiBcl)
