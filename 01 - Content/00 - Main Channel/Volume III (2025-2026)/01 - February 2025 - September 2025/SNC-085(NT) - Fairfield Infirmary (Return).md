@@ -7,11 +7,12 @@ tags:
   - vol_III
 type: video
 aliases:
+  - Our Unexplainable Night at Haunted Asylum (ft. A Stranger)
 ---
-# Video Title
+# Our Unexplainable Night at Haunted Asylum (ft. A Stranger)
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [Our Unexplainable Night at Haunted Asylum (ft. A Stranger)](https://youtu.be/lWcI9WaWcUc?si=Xmth0YCG101xMduD)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
