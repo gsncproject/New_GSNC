@@ -8,12 +8,13 @@ tags:
   - HellWeek23
 type: video
 aliases:
+  - "Surviving A Week at The Conjuring House PT 2: The Woods"
 ---
-# Video Title
+# Surviving A Week at The Conjuring House PT 2: The Woods
 ## Day Two
 
 >[!information] 
->**Title / URL:** [Surviving A Week at The Conjuring House PT 2: The]()
+>**Title / URL:** [Surviving A Week at The Conjuring House PT 2: The Woods](https://youtu.be/2dzlDYcG8Xc?si=cVzoANK5DWdUZT-6)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
@@ -26,13 +27,6 @@ aliases:
 >**Patterns:**
 
 ## Day Three 
-
->[!information] 
->**Title / URL:**
->**Published:**
->**Featuring:**
->**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:** HellWeek23 / Volume II
 
 >[!Quick Summary] 
 >**Locations:** [[the Conjuring House]]
