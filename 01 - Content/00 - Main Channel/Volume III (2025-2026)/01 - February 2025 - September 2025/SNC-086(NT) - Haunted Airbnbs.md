@@ -1,0 +1,25 @@
+---
+category: sam_and_colby
+last_updated: YYYY-MM-DD
+status: not_started
+tags:
+  - gsnc
+  - vol_III
+type: video
+aliases:
+---
+# Video Title
+## Location 
+
+>[!information] 
+>**Title / URL:**
+>**Published:**
+>**Featuring:**
+>**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
+>**Series / Volume:** N/A / Volume III
+
+>[!Quick Summary] 
+>**Locations:** [[the Henry Derby House]]
+>**Entities / Spirits:**
+>**Important Events:**
+>**Patterns:**
