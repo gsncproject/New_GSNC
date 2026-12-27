@@ -8,11 +8,11 @@ tags:
 type: video
 aliases:
 ---
-# Video Title
+# Our Night at Scariest Hotel in Las Vegas (ft. Sturniolo Triplets)
 ## Location 
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [Our Night at Scariest Hotel in Las Vegas (ft. Sturniolo Triplets)](https://youtu.be/lvU2biFigNQ?si=YlfYABYWTa9QMvt6)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
