@@ -8,11 +8,11 @@ tags:
 type: video
 aliases:
 ---
-# Video Title
+# Investigating America's Top 3 Haunted Airbnbs
 ## Location 
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [Investigating America's Top 3 Haunted Airbnbs](https://youtu.be/krH26oMLS6A?si=ZVi63Ua3kWN-WKYo)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
