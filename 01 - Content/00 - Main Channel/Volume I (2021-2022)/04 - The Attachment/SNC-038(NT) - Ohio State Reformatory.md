@@ -8,8 +8,9 @@ tags:
   - theattachment
 type: video
 aliases:
+  - Our Horrifying Night in Haunted Prison (SCARY)
 ---
-# Video Title
+# Our Horrifying Night in Haunted Prison (SCARY)
 
 >[!information] 
 >**Title / URL:** [Our Horrifying Night in Haunted Prison (SCARY)](https://youtu.be/MqI8DXyET0A?si=0w8tfC6DUYDKzEUi)
