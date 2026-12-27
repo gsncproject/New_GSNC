@@ -8,7 +8,7 @@ tags:
 type: video
 aliases:
 ---
-# Video Title
+# 
 
 >[!information] 
 >**Title / URL:**
