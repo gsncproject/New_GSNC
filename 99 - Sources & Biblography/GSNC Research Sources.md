@@ -60,6 +60,7 @@
 - [Sam and Colby: Fairfield Infirmary (1)](https://youtu.be/rbpECCalGqQ?si=ReG_5JAC-6ypwi_b)
 - [Sam and Colby: Madison Seminary](https://youtu.be/N6T0AfFOTiM?si=nafdrImk2LjBSrzA)
 - [Sam and Colby: OSR](https://youtu.be/MqI8DXyET0A?si=0w8tfC6DUYDKzEUi)
+- [Sam and Colby: Crescent Hotel](https://youtu.be/iUr0fOsIgV4?si=2Y1qeG07LRzsJGMv)
 **React Channel:**
 - [Sam and Colby React: What Did We Miss (The Attachment)](https://youtu.be/G_-qkSKLfUE?is=y2lGDumVKKKg5iZr)
 - [Sam and Colby React: What Did We Miss (HellWeek21)](https://youtu.be/ThpdP9WRPoE?si=joHukvC_Grgwbhgi)

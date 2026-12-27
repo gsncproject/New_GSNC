@@ -12,7 +12,7 @@ aliases:
 # Video Title
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [Our Unexplainable Night at Crescent Hotel (w/ KallmeKris & CelinaSpookyBoo)](https://youtu.be/iUr0fOsIgV4?si=2Y1qeG07LRzsJGMv)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
