@@ -8,11 +8,12 @@ tags:
   - theattachment
 type: video
 aliases:
+  - "The Bellaire House: A Portal to Hell..."
 ---
-# Video Title
+# The Bellaire House: A Portal to Hell...
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [The Bellaire House: A Portal to Hell...](https://youtu.be/uPG_ex82td8?si=mOtTQjFIXezqhhqi)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
