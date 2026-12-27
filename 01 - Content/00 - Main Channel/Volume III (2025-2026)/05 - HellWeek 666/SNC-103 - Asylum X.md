@@ -9,6 +9,7 @@ tags:
 type: video
 aliases:
   - "WARNING: Never Investigate Asylum X (COPS)"
+  - Investigating The Asylum No One Escapes (CHASED OUT)
 ---
 # WARNING: Never Investigate Asylum X (COPS)
 
