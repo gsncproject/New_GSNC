@@ -7,11 +7,12 @@ tags:
   - vol_III
 type: video
 aliases:
+  - We Investigated OUR Haunted House UNCUT (ft. Sturniolo Triplets)
 ---
-# Video Title
+# We Investigated OUR Haunted House UNCUT (ft. Sturniolo Triplets)
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [We Investigated OUR Haunted House UNCUT (ft. Sturniolo Triplets)](https://youtu.be/YRLzndAx08U?si=ph0oGlPkL8I1cao4)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
