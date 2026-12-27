@@ -12,7 +12,7 @@ aliases:
 # Video Title
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [We're Never Coming Back to This Haunted Plantation.](https://youtu.be/_hZ8_VGaC1Q?si=Z6JAQhPy2bw16sne)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]

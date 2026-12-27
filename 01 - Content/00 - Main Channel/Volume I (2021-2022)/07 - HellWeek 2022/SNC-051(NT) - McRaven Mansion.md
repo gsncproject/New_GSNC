@@ -8,8 +8,9 @@ tags:
   - HellWeek22
 type: video
 aliases:
+  - A Ghost Encounter We Will Never Forget.
 ---
-# Video Title
+# A Ghost Encounter We Will Never Forget.
 
 >[!information] 
 >**Title / URL:** [A Ghost Encounter We Will Never Forget.](https://youtu.be/7AQUVGrsZIc?si=-RCcs9JkogRXoCJV)
