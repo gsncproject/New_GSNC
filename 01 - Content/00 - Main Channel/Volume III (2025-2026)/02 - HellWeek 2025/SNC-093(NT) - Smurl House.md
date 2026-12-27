@@ -8,8 +8,9 @@ tags:
   - HellWeek25
 type: video
 aliases:
+  - "The NEW Conjuring House: A Night Turned Demonic"
 ---
-# Video Title
+# The NEW Conjuring House: A Night Turned Demonic
 
 >[!information] 
 >**Title / URL:** [The NEW Conjuring House: A Night Turned Demonic](https://youtu.be/zSJRUojx3dE?si=Nx5G_cKAKARjT-3W)
