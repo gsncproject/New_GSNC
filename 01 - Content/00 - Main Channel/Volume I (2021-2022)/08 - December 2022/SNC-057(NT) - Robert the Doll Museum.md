@@ -7,11 +7,12 @@ tags:
   - vol_I
 type: video
 aliases:
+  - Our Demonic Encounter with World's Most Haunted Doll
 ---
-# Video Title
+# Our Demonic Encounter with World's Most Haunted Doll
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [Our Demonic Encounter with World's Most Haunted Doll](https://youtu.be/TE1EW3ek17c?si=6bELK5SlC2vMApP-)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
