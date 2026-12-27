@@ -12,7 +12,7 @@ aliases:
 # Video Title
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [A Night ALONE in Haunted Hospital | Fairfield Infirmary]()
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
