@@ -8,8 +8,9 @@ tags:
   - HellWeek666
 type: video
 aliases:
+  - The Scariest Night of Out Lives (ft. Kalogeras Sisters)
 ---
-# Video Title
+# The Scariest Night of Out Lives (ft. Kalogeras Sisters)
 
 >[!information] 
 >**Title / URL:** [The Scariest Night of Out Lives (ft. Kalogeras Sisters)](https://youtu.be/X9qKwma5m3M?si=X_DJwJv-XYQPq9b-)
