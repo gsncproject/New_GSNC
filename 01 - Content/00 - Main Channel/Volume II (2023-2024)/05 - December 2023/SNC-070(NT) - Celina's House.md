@@ -7,11 +7,12 @@ tags:
   - vol_II
 type: video
 aliases:
+  - Investigating Our Best Friend's Haunted House
 ---
-# Video Title
+# Investigating Our Best Friend's Haunted House
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [Investigating Our Best Friend's Haunted House](https://youtu.be/iTJhFqd67u0?si=6d0rHcz9n9PjYgT2)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
