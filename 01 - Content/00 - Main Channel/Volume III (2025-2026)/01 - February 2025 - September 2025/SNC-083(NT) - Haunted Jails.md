@@ -31,3 +31,11 @@ aliases:
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
+
+## Location 
+
+>[!Quick Summary] 
+>**Locations:** [[the St. Augustine Old Jail]]
+>**Entities / Spirits:**
+>**Important Events:**
+>**Patterns:**
