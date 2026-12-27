@@ -8,11 +8,12 @@ tags:
   - theattachment
 type: video
 aliases:
+  - A Terrifying Experience at Insane Asylum (Madison Seminary)
 ---
-# Video Title
+# A Terrifying Experience at Insane Asylum (Madison Seminary)
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [A Terrifying Experience at Insane Asylum (Madison Seminary)](https://youtu.be/N6T0AfFOTiM?si=nafdrImk2LjBSrzA)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]

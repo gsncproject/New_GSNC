@@ -58,7 +58,7 @@
 - [Sam and Colby: Bellaire House](https://youtu.be/uPG_ex82td8?si=mOtTQjFIXezqhhqi)
 - [Sam and Colby: WVP](https://youtu.be/XMhpjHGCTic?si=CwLQUxMrzLiVqfyp)
 - [Sam and Colby: Fairfield Infirmary (1)](https://youtu.be/rbpECCalGqQ?si=ReG_5JAC-6ypwi_b)
-- [Sam and Co]()
+- [Sam and Colby: Madison Seminary](https://youtu.be/N6T0AfFOTiM?si=nafdrImk2LjBSrzA)
 **React Channel:**
 - [Sam and Colby React: What Did We Miss (The Attachment)](https://youtu.be/G_-qkSKLfUE?is=y2lGDumVKKKg5iZr)
 - [Sam and Colby React: What Did We Miss (HellWeek21)](https://youtu.be/ThpdP9WRPoE?si=joHukvC_Grgwbhgi)
