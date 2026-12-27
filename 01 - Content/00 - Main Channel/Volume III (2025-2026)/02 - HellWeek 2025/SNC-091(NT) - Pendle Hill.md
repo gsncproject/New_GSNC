@@ -8,11 +8,12 @@ tags:
   - HellWeek25
 type: video
 aliases:
+  - The Night We Summoned The Devil.
 ---
-# Video Title
+# The Night We Summoned The Devil.
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [The Night We Summoned The Devil.](https://youtu.be/MF1mHV9gXVw?si=0y5IAeX1oZQnlsrW)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
