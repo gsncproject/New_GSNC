@@ -8,11 +8,12 @@ tags:
   - uk_trilogy_II
 type: video
 aliases:
+  - Investigating England's Conjuring House | Ancient Ram Inn
 ---
-# Video Title
+# Investigating England's Conjuring House | Ancient Ram Inn
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [Investigating England's Conjuring House | Ancient Ram Inn](https://youtu.be/Zf5T9lpsjjQ?si=nNYGSWDVMHYGPhUF)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
