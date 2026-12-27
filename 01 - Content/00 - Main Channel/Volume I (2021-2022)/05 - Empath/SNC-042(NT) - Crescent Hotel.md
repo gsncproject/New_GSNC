@@ -8,8 +8,9 @@ tags:
   - empath
 type: video
 aliases:
+  - Our Unexplainable Night at Crescent Hotel (w/ KallmeKris & CelinaSpookyBoo)
 ---
-# Video Title
+# Our Unexplainable Night at Crescent Hotel (w/ KallmeKris & CelinaSpookyBoo)
 
 >[!information] 
 >**Title / URL:** [Our Unexplainable Night at Crescent Hotel (w/ KallmeKris & CelinaSpookyBoo)](https://youtu.be/iUr0fOsIgV4?si=2Y1qeG07LRzsJGMv)
