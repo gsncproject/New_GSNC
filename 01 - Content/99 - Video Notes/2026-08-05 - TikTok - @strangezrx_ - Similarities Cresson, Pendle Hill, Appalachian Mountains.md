@@ -1,7 +1,7 @@
 #notes #gsnc 
 
 # Similarities
-**Video(s) targeted**: [[2026-08-02 - Cresson Sanatorium and Prison]], [[SNC-091(NT) - Pendle Hill]] and [[Appalachian Mountains]]
+**Video(s) targeted**: [[2026-08-02 - Cresson Sanatorium and Prison]], [[SNC-091(NT) - Pendle Hill]] and [[SNC-101(NT) - Appalachian Mountains]]
 **TikTok Video**: https://vm.tiktok.com/ZGdCVuapx/
 
 Creator notices similarities between the Cresson video and Pendle Hill video as well as between the Cresson Video and Appalachian Mountains video.
