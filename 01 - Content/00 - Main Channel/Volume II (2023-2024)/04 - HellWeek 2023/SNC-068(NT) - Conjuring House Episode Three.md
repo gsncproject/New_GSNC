@@ -8,12 +8,13 @@ tags:
   - HellWeek23
 type: video
 aliases:
+  - "Surviving A Week at The Conjuring House PT 3: The Basement"
 ---
-# Video Title
+# Surviving A Week at The Conjuring House PT 3: The Basement
 ## Day Four
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [Surviving A Week at The Conjuring House PT 3: The Basement](https://youtu.be/jlzuDOAUId4?si=GDr1BtFdHIKgLTHp)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
@@ -26,13 +27,6 @@ aliases:
 >**Patterns:**
 
 ## Day Five
-
->[!information] 
->**Title / URL:**
->**Published:**
->**Featuring:**
->**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:** HellWeek23 / Volume II
 
 >[!Quick Summary] 
 >**Locations:** [[the Conjuring House]]
