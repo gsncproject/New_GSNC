@@ -22,3 +22,19 @@ aliases:
 >**Entities / Spirits:**
 >**Important Events:**
 >**Patterns:**
+
+## Location
+
+>[!Quick Summary] 
+>**Locations:** [[the Fort East Martello Museum]]
+>**Entities / Spirits:**
+>**Important Events:**
+>**Patterns:**
+
+## Location 
+
+>[!Quick Summary] 
+>**Locations:** [[the Warren Museum]]
+>**Entities / Spirits:**
+>**Important Events:**
+>**Patterns:**
