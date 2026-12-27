@@ -8,11 +8,12 @@ tags:
   - HellWeek22
 type: video
 aliases:
+  - Our Unexplained Night at Winchester Mystery House
 ---
-# Video Title
+# Our Unexplained Night at Winchester Mystery House
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [Our Unexplained Night at Winchester Mystery House](https://youtu.be/D4eYcNowupQ?si=sCMucXIy5SwWyUIJ)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
