@@ -6,12 +6,13 @@ tags:
   - gsnc
 type: video
 aliases:
+  - "ANNABELLE: The Haunted Doll That Cursed Me"
 ---
-# Video Title
+# ANNABELLE: The Haunted Doll That Cursed Me
 ## Location
 
 >[!information] 
->**Title / URL:** 
+>**Title / URL:** [ANNABELLE: The Haunted Doll That Cursed Me](https://youtu.be/l0X1lu66LvY?si=MZsmf9zxEMv2RG-d)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]

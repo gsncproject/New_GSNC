@@ -12,8 +12,8 @@ aliases:
 ## Location 
 
 >[!information] 
->**Title / URL:**
->**Published:**
+>**Title / URL:** [We Survived ALONE ]()
+>**Published:** 
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
 >**Series / Volume:** N/A / Volume III
