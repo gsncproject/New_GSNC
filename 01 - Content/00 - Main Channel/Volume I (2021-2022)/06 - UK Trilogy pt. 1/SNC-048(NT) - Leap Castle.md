@@ -12,7 +12,7 @@ aliases:
 # Video Title
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [Terrifying Encounter in Ireland's Most HAUNTED Castle](https://youtu.be/hIuwNbvEc9A?si=RpxNfjJG1yeeAIPQ)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]

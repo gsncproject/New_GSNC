@@ -8,11 +8,12 @@ tags:
   - uk_trilogy_I
 type: video
 aliases:
+  - This is why we believe...
 ---
-# Video Title
+# This is why we believe...
 
 >[!information] 
->**Title / URL:** [This is ]()
+>**Title / URL:** [This is why we believe...](https://youtu.be/Nqxl9A1N6Ns?si=nsOAUAMaERvzNsl6)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
