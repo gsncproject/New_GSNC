@@ -8,11 +8,12 @@ tags:
   - theattachment
 type: video
 aliases:
+  - A Night ALONE in Haunted Hospital | Fairfield Infirmary
 ---
-# Video Title
+# A Night ALONE in Haunted Hospital | Fairfield Infirmary
 
 >[!information] 
->**Title / URL:** [A Night ALONE in Haunted Hospital | Fairfield Infirmary]()
+>**Title / URL:** [A Night ALONE in Haunted Hospital | Fairfield Infirmary](https://youtu.be/rbpECCalGqQ?si=ReG_5JAC-6ypwi_b)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
