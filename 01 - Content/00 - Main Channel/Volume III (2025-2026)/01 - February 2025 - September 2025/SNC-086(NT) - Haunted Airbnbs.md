@@ -7,6 +7,7 @@ tags:
   - vol_III
 type: video
 aliases:
+  - Investigating America's Top 3 Haunted Airbnbs
 ---
 # Investigating America's Top 3 Haunted Airbnbs
 ## Location 
