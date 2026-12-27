@@ -8,8 +8,9 @@ tags:
   - uk_trilogy_I
 type: video
 aliases:
+  - Terrifying Encounter in Ireland's Most HAUNTED Castle
 ---
-# Video Title
+# Terrifying Encounter in Ireland's Most HAUNTED Castle
 
 >[!information] 
 >**Title / URL:** [Terrifying Encounter in Ireland's Most HAUNTED Castle](https://youtu.be/hIuwNbvEc9A?si=RpxNfjJG1yeeAIPQ)

@@ -12,7 +12,7 @@ aliases:
 # Video Title
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [Our Terrifying Night at Shadow Man Manor](https://youtu.be/VoBOBuAr6p0?si=X22WtltcKikCB3R8)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
