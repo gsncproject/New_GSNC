@@ -7,12 +7,13 @@ tags:
   - vol_II
 type: video
 aliases:
+  - The Most Haunted City in America (w/ Karl Jacobs & Foolish
 ---
-# Video Title
+# The Most Haunted City in America (w/ Karl Jacobs & Foolish
 ## Location
 
 >[!information] 
->**Title / URL:** [The Most Haunted City]()
+>**Title / URL:** [The Most Haunted City in America (w/ Karl Jacobs & Foolish)](https://youtu.be/XdAD87XIlAo?si=u9KTqANgB5P8Ef94)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
@@ -25,13 +26,6 @@ aliases:
 >**Patterns:**
 
 ## Location
-
->[!information] 
->**Title / URL:**
->**Published:**
->**Featuring:**
->**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:** N/A / Volume II
 
 >[!Quick Summary] 
 >**Locations:** [[the Sorrel-Weed House]]
