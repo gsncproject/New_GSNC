@@ -7,11 +7,12 @@ tags:
   - vol_III
 type: video
 aliases:
+  - The Night an Entity Attacked Us.
 ---
-# Video Title
+# The Night an Entity Attacked Us.
 
 >[!information] 
->**Title / URL:** []()
+>**Title / URL:** [The Night an Entity Attacked Us.](https://youtu.be/sAKilPm3sGw?si=Lrl87jILDzEbShQ2)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
