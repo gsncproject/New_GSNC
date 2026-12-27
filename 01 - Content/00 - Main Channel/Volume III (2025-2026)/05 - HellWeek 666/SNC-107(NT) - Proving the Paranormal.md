@@ -6,16 +6,17 @@ tags:
   - gsnc
 type: video
 aliases:
+  - "Proving the Paranormal: The Conjuring Ritual (Full Movie)"
 ---
-# Video Title
+# Proving the Paranormal: The Conjuring Ritual (Full Movie)
 ## Location 
 
 >[!information] 
->**Title / URL:** [Proving the Paranormal: The Conjuring Ritual]()
+>**Title / URL:** [Proving the Paranormal: The Conjuring Ritual (Full Movie)](https://youtu.be/HeyJaWkkrew?si=yVvbFmI4Y364OHQP)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
->**Series / Volume:**
+>**Series / Volume:** HellWeek 666
 
 >[!Quick Summary] 
 >**Locations:**
