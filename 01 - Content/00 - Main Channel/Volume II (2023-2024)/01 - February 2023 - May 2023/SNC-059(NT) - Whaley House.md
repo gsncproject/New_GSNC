@@ -7,11 +7,12 @@ tags:
   - vol_II
 type: video
 aliases:
+  - "The Whaley: USA's Most Haunted House"
 ---
 # Video Title
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [The Whaley: USA's Most Haunted House](https://youtu.be/EhWbcG8cf3w?si=s0cXhqHaIUFNUyRQ)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
