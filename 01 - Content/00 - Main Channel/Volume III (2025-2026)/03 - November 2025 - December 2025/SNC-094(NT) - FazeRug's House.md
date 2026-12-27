@@ -7,11 +7,12 @@ tags:
   - vol_III
 type: video
 aliases:
+  - Investigating Our Best Friend's Haunted House (ft. FazeRug)
 ---
-# Video Title
+# Investigating Our Best Friend's Haunted House (ft. FazeRug)
 
 >[!information] 
->**Title / URL:** [Investigating Our Best Friend's Haunted House (ft. )]()
+>**Title / URL:** [Investigating Our Best Friend's Haunted House (ft. FazeRug)](https://youtu.be/9vNnBJmtBio?si=KLqtQKpAppVPCZ52)
 >**Published:**
 >**Featuring:**
 >**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
