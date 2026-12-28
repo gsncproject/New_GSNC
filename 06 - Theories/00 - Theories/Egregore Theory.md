@@ -18,4 +18,4 @@ After researching about this hypothesis for more than an hour I have come to the
 
 This means this theory is a bust. 
 #### 2026-11-16 
-Sam Golbach came up with the same fucking idea. After I fucking rejected it.
+[[Sam Golbach]] came up with the same fucking idea. After I fucking rejected it.
