@@ -6,14 +6,15 @@ tags:
   - gsnc
 type: video
 aliases:
+  - OUIJA BOARD CHALLENGE AT "SUICIDE BRIDGE" (SOMETHING ATTACKED US!)
 ---
-# Video Title
+# OUIJA BOARD CHALLENGE AT "SUICIDE BRIDGE" (SOMETHING ATTACKED US!)
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [OUIJA BOARD CHALLENGE AT "SUICIDE BRIDGE" (SOMETHING ATTACKED US!)](https://youtu.be/Brasff0SjO4?si=MYTWauvg1QDYPUGa)
 >**Published:**
 >**Featuring:**
->**Sam / Colby:** [[Sam Golbach]] / [[Colby Brock]]
+>**Uploader:**
 >**Series / Volume:**
 
 >[!Quick Summary] 
