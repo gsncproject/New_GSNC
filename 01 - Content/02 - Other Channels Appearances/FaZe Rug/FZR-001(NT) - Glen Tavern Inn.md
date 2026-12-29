@@ -6,11 +6,12 @@ tags:
   - gsnc
 type: video
 aliases:
+  - We Stayed at the SCARIEST Hotel in America (ft. Sam & Colby)
 ---
-# Video Title
+# We Stayed at the SCARIEST Hotel in America (ft. Sam & Colby)
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [We Stayed at the SCARIEST Hotel in America (ft. Sam & Colby)](https://youtu.be/V49Z2iHo86Y?si=K0J2T_8edt9vdlXF)
 >**Published:**
 >**Featuring:**
 >**Uploader:** 
