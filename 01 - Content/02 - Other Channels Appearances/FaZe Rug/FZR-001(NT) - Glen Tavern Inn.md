@@ -14,7 +14,7 @@ aliases:
 >**Title / URL:** [We Stayed at the SCARIEST Hotel in America (ft. Sam & Colby)](https://youtu.be/V49Z2iHo86Y?si=K0J2T_8edt9vdlXF)
 >**Published:**
 >**Featuring:**
->**Uploader:** 
+>**Uploader:** [[FazeRug]]
 >**Series / Volume:**
 
 >[!Quick Summary] 
