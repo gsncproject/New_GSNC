@@ -10,7 +10,7 @@ aliases:
 # Video Title
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [We Stayed at the SCARIEST Hotel in America.. (ft. Sam & Colby)](https://youtu.be/V49Z2iHo86Y?si=rbrw2N6h0qzvCVGT)
 >**Published:**
 >**Featuring:**
 >**Uploader:** 
