@@ -10,7 +10,7 @@ aliases:
 # Video Title
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [The Night We Caught a Ghost on Camera.. (ft. Sam & Colby)](https://youtu.be/WZc8AMEgsJ8?si=v6UJE_KLm4YFfuLP)
 >**Published:**
 >**Featuring:**
 >**Uploader:** 
