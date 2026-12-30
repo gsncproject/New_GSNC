@@ -6,8 +6,9 @@ tags:
   - gsnc
 type: video
 aliases:
+  - WE WERE TRAPPED IN A HAUNTED CITY | ft. @samandcolby
 ---
-# Video Title
+# WE WERE TRAPPED IN A HAUNTED CITY | ft. @samandcolby
 
 >[!information] 
 >**Title / URL:** [WE WERE TRAPPED IN A HAUNTED CITY | ft. @samandcolby](https://youtu.be/-nTvyc6LXqk?si=vV2XT5gkm-PDVdnv)
