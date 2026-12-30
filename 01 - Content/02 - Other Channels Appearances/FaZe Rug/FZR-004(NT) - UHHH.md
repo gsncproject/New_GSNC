@@ -6,11 +6,12 @@ tags:
   - gsnc
 type: video
 aliases:
+  - The Night a Demon Scratched Me. (w/ Sam & Colby)
 ---
-# Video Title
+# The Night a Demon Scratched Me. (w/ Sam & Colby)
 
 >[!information] 
->**Title / URL:** [The Night a Demon Scratched Me. (w/ Sam and )]()
+>**Title / URL:** [The Night a Demon Scratched Me. (w/ Sam & Colby)](https://youtu.be/HE20kmWjGRA?si=n6LMBe-FG0-ErJ7G)
 >**Published:**
 >**Featuring:**
 >**Uploader:** 
