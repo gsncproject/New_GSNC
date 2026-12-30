@@ -6,11 +6,12 @@ tags:
   - gsnc
 type: video
 aliases:
+  - I had a haunted hotel sleepover with sam and colby
 ---
-# Video Title
+# I had a haunted hotel sleepover with sam and colby
 
 >[!information] 
->**Title / URL:**
+>**Title / URL:** [I had a haunted hotel sleepover with sam and colby](https://youtu.be/pYHp-vSFm7I?si=Rij5MWFneIH6qEqB)
 >**Published:**
 >**Featuring:**
 >**Uploader:** 
