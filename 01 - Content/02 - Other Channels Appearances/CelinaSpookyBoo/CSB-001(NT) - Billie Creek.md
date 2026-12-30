@@ -1,5 +1,5 @@
 ---
-category:
+category: celinaspookyboo
 last_updated: YYYY-MM-DD
 status: in_progress
 tags:

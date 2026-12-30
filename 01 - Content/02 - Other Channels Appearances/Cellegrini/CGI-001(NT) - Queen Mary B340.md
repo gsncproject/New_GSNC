@@ -1,5 +1,5 @@
 ---
-category:
+category: cellegrini
 last_updated: YYYY-MM-DD
 status: in_progress
 tags:
