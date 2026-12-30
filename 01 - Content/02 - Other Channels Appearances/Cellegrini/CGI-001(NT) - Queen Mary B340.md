@@ -6,11 +6,12 @@ tags:
   - gsnc
 type: video
 aliases:
+  - We stayed at the haunted QUEEN MARY (Room B340) | Ft. Sam & Colby
 ---
-# Video Title
+# We stayed at the haunted QUEEN MARY (Room B340) | Ft. Sam & Colby
 
 >[!information] 
->**Title / URL:** [We stayed at the haunted QUEEN MATY ]()
+>**Title / URL:** [We stayed at the haunted QUEEN MARY (Room B340) | Ft. Sam & Colby](https://youtu.be/fVV0vZ-spCM?si=62tl0orchMfhaL_b)
 >**Published:**
 >**Featuring:**
 >**Uploader:** 
