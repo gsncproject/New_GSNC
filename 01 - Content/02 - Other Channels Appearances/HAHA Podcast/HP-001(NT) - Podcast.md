@@ -1,13 +1,14 @@
 ---
-category:
+category: hahapodcast
 last_updated: YYYY-MM-DD
 status: in_progress
 tags:
   - gsnc
 type: video
 aliases:
+  - ARE GHOSTS REAL? | SAM & COLBY
 ---
-# Video Title
+# ARE GHOSTS REAL? | SAM & COLBY
 
 >[!information] 
 >**Title / URL:** [ARE GHOSTS REAL? | SAM & COLBY](https://youtu.be/g54HYfaBWXU?si=BFe6mKRGx03YIkqE)
