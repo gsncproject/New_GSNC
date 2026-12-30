@@ -6,11 +6,12 @@ tags:
   - gsnc
 type: video
 aliases:
+  - OVERNIGHT in a Haunted Cemetery (ft. Sam and Colby)
 ---
-# Video Title
+# OVERNIGHT in a Haunted Cemetery (ft. Sam and Colby)
 
 >[!information] 
->**Title / URL:** []()
+>**Title / URL:** [OVERNIGHT in a Haunted Cemetery (ft. Sam and Colby)](https://youtu.be/UDNG0BAwT5I?si=ogk_w7GZWboUwmXt)
 >**Published:**
 >**Featuring:**
 >**Uploader:** 
