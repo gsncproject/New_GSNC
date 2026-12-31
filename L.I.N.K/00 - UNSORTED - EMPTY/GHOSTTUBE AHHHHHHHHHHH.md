@@ -11,3 +11,4 @@ wissen Sie
 taschenlamp 
 nicht 
 africa
+geschäft
