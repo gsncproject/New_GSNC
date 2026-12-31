@@ -26,3 +26,6 @@ no
 telefon
 absolutely
 schrank
+incorrect
+not exactly 
+unerwartet
