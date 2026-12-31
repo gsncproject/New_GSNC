@@ -22,3 +22,5 @@ waschen
 low
 absolut
 keinesweg
+no 
+telefon
