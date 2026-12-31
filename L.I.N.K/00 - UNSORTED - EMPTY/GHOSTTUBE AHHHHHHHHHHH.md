@@ -13,3 +13,5 @@ nicht
 africa
 geschäft
 es ist im inneren
+dislike
+ich verstehe nicht 
