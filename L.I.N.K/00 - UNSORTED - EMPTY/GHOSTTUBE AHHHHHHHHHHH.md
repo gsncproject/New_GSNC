@@ -4,3 +4,7 @@ verwüsten
 statue 
 unschuldig
 komm raus 
+auf keinen Fall
+schwach
+turn it on
+wissen Sie 
