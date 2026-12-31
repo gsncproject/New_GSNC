@@ -24,3 +24,5 @@ absolut
 keinesweg
 no 
 telefon
+absolutely
+schrank
