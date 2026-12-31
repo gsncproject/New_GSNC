@@ -18,3 +18,4 @@ ich verstehe nicht
 he's hiding - (after Neele says something is watching us, and that something seems dangerous)
 es ist nicht einfach
 gebet
+waschen
