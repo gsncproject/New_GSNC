@@ -31,3 +31,9 @@ not exactly
 unerwartet
 himmel
 satisfying
+Mistress
+how? 
+I'm walking 
+how?
+
+Wer ist das?
