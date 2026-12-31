@@ -12,3 +12,4 @@ taschenlamp
 nicht 
 africa
 geschäft
+es ist im inneren
