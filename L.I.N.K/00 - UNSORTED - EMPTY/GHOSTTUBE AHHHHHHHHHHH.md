@@ -15,3 +15,5 @@ geschäft
 es ist im inneren
 dislike
 ich verstehe nicht 
+he's hiding - (after Neele says )
+es ist nicht einfach
