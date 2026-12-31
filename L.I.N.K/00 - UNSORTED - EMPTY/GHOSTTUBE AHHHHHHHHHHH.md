@@ -8,3 +8,5 @@ auf keinen Fall
 schwach
 turn it on
 wissen Sie 
+taschenlamp 
+nicht 
