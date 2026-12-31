@@ -10,3 +10,4 @@ turn it on
 wissen Sie 
 taschenlamp 
 nicht 
+africa
