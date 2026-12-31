@@ -31,9 +31,14 @@ not exactly
 unerwartet
 himmel
 satisfying
-Mistress
+mistress
 how? 
 I'm walking 
 how?
-
-Wer ist das?
+soldier 
+why are you here?
+attic 
+please come back
+wer ist das?
+ich meinte es ernst 
+slowly
